@@ -3,14 +3,8 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/((?!api/.*).*)",
+      "source": "/(.*)",
       "destination": "/index.html"
     }
-  ],
-  "functions": {
-    "api/cms.js": {
-      "maxDuration": 30,
-      "includeFiles": "backend/data/blog/**"
-    }
-  }
+  ]
 }
