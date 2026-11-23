@@ -1,5 +1,18 @@
+import fs from 'node:fs'
+import path from 'node:path'
 import react from '@vitejs/plugin-react'
 import { defineConfig, loadEnv } from 'vite'
+
+function dualDistPlugin() {
+  return {
+    name: 'dual-dist-output',
+    closeBundle() {
+      const src = path.resolve(import.meta.dirname, 'dist')
+      const dest = path.resolve(import.meta.dirname, '../dist')
+      fs.cpSync(src, dest, { recursive: true })
+    }
+  }
+}
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, import.meta.dirname, '')
@@ -11,11 +24,7 @@ export default defineConfig(({ mode }) => {
     }
   }
   return {
-    plugins: [react()],
-    build: {
-      outDir: '../dist',
-      emptyOutDir: true
-    },
+    plugins: [react(), dualDistPlugin()],
     server: { host: '127.0.0.1', port: 5174, strictPort: true, proxy },
     preview: { proxy }
   }
