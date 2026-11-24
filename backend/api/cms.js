@@ -9,7 +9,7 @@ import {
   logout,
   verifyPassword
 } from '../src/cms/auth.js'
-import { isPublished, normalizePost, publicPost } from '../src/cms/content.js'
+import { canadianBlogPost, isPublished, normalizePost, publicPost } from '../src/cms/content.js'
 import { mediaFile, optimizedFilename, optimizeUpload } from '../src/cms/images.js'
 import { MAX_SOURCE_BYTES } from '@pragmatic/shared/image-policy'
 import { BLOG_POSTS } from '../data/blogPosts.js'
@@ -93,7 +93,7 @@ export default async function handler(req, res) {
           ? res.status(200).json({ post: publicPost(post, true) })
           : res.status(404).json({ error: 'Article not found.', managed: false })
       }
-      return res.status(200).json({ posts: BLOG_POSTS, managedSlugs: [] })
+      return res.status(200).json({ posts: BLOG_POSTS.map(canadianBlogPost), managedSlugs: [] })
     }
     const db = await getDb()
     const posts = db.collection('posts')
@@ -125,7 +125,7 @@ export default async function handler(req, res) {
       return res.status(200).json({
         posts: [
           ...visible.map((p) => publicPost(p)),
-          ...BLOG_POSTS.filter(p => !overridden.has(p.slug))
+          ...BLOG_POSTS.filter(p => !overridden.has(p.slug)).map(canadianBlogPost)
         ].sort((a, b) => new Date(b.publishedAt || 0) - new Date(a.publishedAt || 0)),
         managedSlugs: managed
           .flatMap((p) => [p.slug, ...(p.aliases || [])])

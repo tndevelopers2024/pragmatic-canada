@@ -61,7 +61,7 @@ const WELLNESS_TOPICS = [
     cta: 'Take Free Assessment'
   },
   {
-    title: 'Prebiotics, Probiotics & Root-Cause Gut Health Nutrition',
+    title: 'Prebiotics, Probiotics & Gut Health Nutrition',
     to: '/gut-health',
     cta: 'Explore Gut Health'
   },
@@ -79,11 +79,6 @@ const WELLNESS_TOPICS = [
     title: 'Clinical Articles on Digestion, Metabolic Health & Supplements',
     to: '/blog',
     cta: 'Read Nutrition Blog'
-  },
-  {
-    title: 'Blood Sugar Balance & Sustainable Metabolic Nutrition',
-    to: '/more-care/diabetes',
-    cta: 'Explore Metabolic Care'
   }
 ]
 
@@ -116,7 +111,7 @@ export default function LiverDetoxPage() {
             </p>
             <div className="guide-hero-actions">
               <button type="button" className="btn btn-primary" onClick={openBook}>
-                <span>Talk to a Clinical Nutritionist</span>
+                <span>Talk to a Nutritionist</span>
                 <ArrowRight size={16} aria-hidden="true" />
               </button>
               <Link to="/gut-health-recipes" className="btn btn-secondary">
@@ -284,7 +279,7 @@ export default function LiverDetoxPage() {
         headlineHighlight="With Clinical Precision."
         text="Dealing with fatty liver, sluggish digestion, bloating, or elevated metabolic markers? Book a free discovery call with Meenu Balaji."
         primaryCtaText="Book Your Free Discovery Call"
-        secondaryCtaText="Chat on WhatsApp"
+        secondaryCtaText="Email Meenu"
       />
     </div>
   )

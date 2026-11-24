@@ -3,7 +3,7 @@ import { ArrowRight, Quote } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import { BookButton, Paragraphs, Chapter, Checklist } from './ChildNutritionPage'
 import content from '../data/moreCareContent.json'
-import { RESULTS } from '../data/site'
+import { MORE_CARE_SLUGS, RESULTS } from '../data/site'
 import meenuPhoto from '../assets/Faithfully Enhanced Portrait.png'
 import './pcos.css'
 
@@ -30,9 +30,9 @@ export default function PcosPage({ variant = 'pcos' }) {
       <figure className="pn-testimonial cn-card"><div><Quote className="pn-quote-icon" size={32} strokeWidth={1.5} aria-hidden="true" /><blockquote>{review.quote}</blockquote></div><figcaption><strong>{review.name}</strong><p>{review.role}</p></figcaption></figure>
     </Chapter>
     <Chapter title={expert.title}>
-      <div className="cn-expert"><img src={meenuPhoto} alt="Meenu Balaji, founder and clinical nutritionist" width="480" height="600" loading="lazy" /><div><p>{expert.paragraphs[0]}</p><Checklist lines={expert.paragraphs.slice(1, 10)} /><div className="pn-expert-closing"><Paragraphs lines={expert.paragraphs.slice(10)} /><Link to="/about" className="pn-text-link">About Meenu<ArrowRight size={16} aria-hidden="true" /></Link></div></div></div>
+      <div className="cn-expert"><img src={meenuPhoto} alt="Meenu Balaji, founder and nutritionist" width="480" height="600" loading="lazy" /><div><p>{expert.paragraphs[0]}</p><Checklist lines={expert.paragraphs.slice(1, 10)} /><div className="pn-expert-closing"><Paragraphs lines={expert.paragraphs.slice(10)} /><Link to="/about" className="pn-text-link">About Meenu<ArrowRight size={16} aria-hidden="true" /></Link></div></div></div>
     </Chapter>
     <Chapter tinted className="pn-closing-section"><div className="cn-consultation"><div><h2>Start with a conversation</h2><p>Discuss your goals, routines and health concerns with Meenu to find the right support.</p></div><BookButton text="Book a Free Discovery Call" /></div><p className="pn-care-note">Nutrition guidance complements your medical care. Consult your treating healthcare professional about changes to medication or treatment.</p></Chapter>
-    <Chapter title="Explore more care" className="cn-related"><nav aria-label="Other nutrition services">{Object.entries(content).filter(([slug]) => slug !== variant).map(([slug, item]) => <Link key={slug} to={`/more-care/${slug}`}>{item.label}<ArrowRight size={16} aria-hidden="true" /></Link>)}</nav></Chapter>
+    <Chapter title="Explore more care" className="cn-related"><nav aria-label="Other nutrition services">{MORE_CARE_SLUGS.filter(slug => slug !== variant).map(slug => <Link key={slug} to={`/more-care/${slug}`}>{content[slug].label}<ArrowRight size={16} aria-hidden="true" /></Link>)}</nav></Chapter>
   </div>
 }

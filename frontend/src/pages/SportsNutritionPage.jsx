@@ -1,9 +1,10 @@
 import { Link } from 'react-router-dom'
-import { Sprout, ArrowRight, CheckCircle2, Dumbbell, Utensils, Users, Award, Droplets, Clock, Pill, HeartPulse, Plane, Target } from 'lucide-react'
+import { Sprout, ArrowRight, Dumbbell, Utensils, Users, Award, Droplets, Clock, Pill, HeartPulse, Plane, Target } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import Section from '../components/Section'
 import CtaBand from '../components/CtaBand'
 import Faq from '../components/Faq'
+import ProgrammeCards from '../components/ProgrammeCards'
 import { useSeo } from '../components/Seo'
 import { useBook } from '../context/bookContext'
 import { PAGES } from '../data/site'
@@ -118,6 +119,23 @@ function OverviewContent({ page }) {
   )
 }
 
+function SportsPricingLink() {
+  return (
+    <Section width="wide" bg="white" className="sports-editorial-section sports-pricing-link">
+      <div className="sports-pricing-link-row">
+        <div>
+          <h2 className="placeholder-heading">{content.pricing.title}</h2>
+          <p className="placeholder-desc">{content.pricing.intro}</p>
+        </div>
+        <Link className="subtopic-action" to="/sports-nutrition#pricing">
+          View Programmes &amp; Pricing
+          <ArrowRight size={14} aria-hidden="true" />
+        </Link>
+      </div>
+    </Section>
+  )
+}
+
 function YouthContent({ page }) {
   return (
     <>
@@ -157,15 +175,12 @@ function YouthContent({ page }) {
           ))}
         </div>
       </Section>
-      <Section width="wide" bg="white" className="sports-editorial-section sports-youth-pricing">
-        <div className="sports-youth-pricing-row"><div><h2 className="placeholder-heading">{content.pages.competitive.pricing.intro}</h2><p className="placeholder-desc">{content.pages.competitive.pricing.notes[0]}</p></div><Link className="subtopic-action" to="/sports-nutrition/competitive-athletes">View programs & pricing<ArrowRight size={14} aria-hidden="true" /></Link></div>
-      </Section>
+      <SportsPricingLink />
     </>
   )
 }
 
 function CompetitiveContent({ page }) {
-  const openBook = useBook()
   return (
     <>
       <Section width="wide" bg="white" className="sports-editorial-section competitive-concerns">
@@ -184,21 +199,7 @@ function CompetitiveContent({ page }) {
           <article className="sports-result" key={item.title}><h3>{item.title}</h3>{item.paragraphs.map(text => <p key={text}>{text}</p>)}</article>
         ))}</div>
       </Section>
-      <ContentSection title={page.pricing.title} className="competitive-pricing">
-        <p className="placeholder-desc">{page.pricing.intro}</p>
-        <div className="gut-programs-grid sports-program-pattern">
-          {page.pricing.programs.map(program => (
-            <article className="gut-program-card" key={program.id}>
-              <h3 className="placeholder-heading">{program.title}</h3>
-              <div className="program-price-box"><p className="placeholder-desc"><strong>{program.price}</strong><br />{program.duration}</p></div>
-              <Paragraphs items={program.paragraphs} />
-              <div className="program-features-list"><ul>{program.features.map(feature => <li className="placeholder-feature" key={feature}><CheckCircle2 size={16} className="feature-check" aria-hidden="true" /><strong>{feature}</strong></li>)}</ul></div>
-              <div className="program-action"><button type="button" className="btn btn-primary" onClick={openBook} aria-label={`${page.pricing.selectLabel} ${program.title}`}>{page.pricing.selectLabel}<ArrowRight size={14} aria-hidden="true" /></button></div>
-            </article>
-          ))}
-        </div>
-        <div className="gut-pricing-footnote"><Paragraphs items={page.pricing.notes} /></div>
-      </ContentSection>
+      <SportsPricingLink />
     </>
   )
 }
@@ -211,6 +212,15 @@ export default function SportsNutritionPage({ variant = 'overview' }) {
   return (
     <div className={`sports-content-pages sports-content-${variant}`}>
       <PageHero title={route.label} blurb={route.blurb} parent={route.parent} />
+      {variant === 'overview' && (
+        <Section id="pricing" width="wide" bg="base" className="sports-editorial-section">
+          <div className="gut-section-header">
+            <h2 className="gut-sec-title">{content.pricing.title}</h2>
+            <p className="gut-sec-subtitle">{content.pricing.intro}</p>
+          </div>
+          <ProgrammeCards programmes={content.pricing.programmes} />
+        </Section>
+      )}
       <div className="sports-content-flow">
         {variant === 'overview' ? <OverviewContent page={page} /> : variant === 'youth' ? <YouthContent page={page} /> : <CompetitiveContent page={page} />}
       </div>

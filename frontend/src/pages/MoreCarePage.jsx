@@ -3,30 +3,25 @@ import { ArrowRight } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import ChildNutritionPage from './ChildNutritionPage'
 import AdhdNutritionPage from './AdhdNutritionPage'
-import DiabetesPage from './DiabetesPage'
 import PcosPage from './PcosPage'
 import Section from '../components/Section'
 import { useSeo } from '../components/Seo'
 import { useBook } from '../context/bookContext'
-import { RESULTS } from '../data/site'
+import { MORE_CARE_SLUGS, RESULTS } from '../data/site'
 import content from '../data/moreCareContent.json'
 import meenuPhoto from '../assets/Faithfully Enhanced Portrait.png'
 import './moreCare.css'
 
-const routes = Object.entries(content)
+const routes = Object.entries(content).filter(([slug]) => MORE_CARE_SLUGS.includes(slug))
 const parent = { label: 'More Care', to: '/more-care' }
 const careLabels = {
   'child-teen-nutrition': 'Growing Families',
   'adhd-nutrition': 'Neurodiversity & Focus',
-  diabetes: 'Blood Sugar Support',
-  pcos: 'Hormonal Health',
   'weight-loss': 'Sustainable Habits'
 }
 const careImages = {
   'child-teen-nutrition': { src: '/images/more-care/child-nutrition.webp', alt: 'Child eating breakfast with cereal, milk and an apple' },
   'adhd-nutrition': { src: '/images/more-care/adhd-nutrition.webp', alt: 'Child eating breakfast at the kitchen table' },
-  diabetes: { src: '/images/more-care/diabetes-nutrition.webp', alt: 'Man checking his blood glucose at home' },
-  pcos: { src: '/images/more-care/pcos-nutrition.webp', alt: 'Indian meals with rice, vegetables, dal and roti' },
   'weight-loss': { src: '/images/more-care/weight-management.webp', alt: 'Blue plate with tiles spelling weight loss' }
 }
 
@@ -42,7 +37,7 @@ function BookingButton({ label = 'Book a Free Discovery Call' }) {
 function Copy({ paragraphs }) {
   return paragraphs.map((text, index) => {
     if (/^(Book|CONTACT US|Select)/i.test(text)) return null
-    if (text.includes('Explore PCOS Nutrition Support')) return <p key={index}><Link to="/more-care/pcos" className="subtopic-action">Explore PCOS nutrition<ArrowRight size={14} aria-hidden="true" /></Link></p>
+    if (text.includes('Explore PCOS Nutrition Support')) return null
     if (text.includes('Explore Weight Management Nutrition')) return <p key={index}><Link to="/more-care/weight-loss" className="subtopic-action">Explore weight management<ArrowRight size={14} aria-hidden="true" /></Link></p>
     if (text.includes('dedicated ADHD nutrition program')) return <p className="placeholder-desc" key={index}>{text} <Link to="/more-care/adhd-nutrition" className="subtopic-action">Explore ADHD support<ArrowRight size={14} aria-hidden="true" /></Link></p>
     if (text.includes('dedicated sports nutrition program')) return <p className="placeholder-desc" key={index}>{text} <Link to="/sports-nutrition/youth-teen-athletes" className="subtopic-action">Explore young athlete support<ArrowRight size={14} aria-hidden="true" /></Link></p>
@@ -67,7 +62,7 @@ function Testimonials({ items }) {
 
 export default function MoreCarePage({ slug }) {
   const page = content[slug]
-  useSeo(page ? `${page.label} | Meenu Balaji` : 'More Care | Pragmatic Nutrition', page?.description || 'Personalised nutrition support for children, teens, diabetes, PCOS and weight management.')
+  useSeo(page ? `${page.label} | Meenu Balaji` : 'More Care | Pragmatic Nutrition', page?.description || 'Personalised nutrition support for children, teens and weight management.')
   if (!page) return <div className="care-pages">
     <PageHero title="More Care" blurb="Nutrition support for specific health needs." />
     <Section width="wide" bg="base" className="care-overview-section">
@@ -88,8 +83,6 @@ export default function MoreCarePage({ slug }) {
 
   if (slug === 'child-teen-nutrition') return <ChildNutritionPage />
   if (slug === 'adhd-nutrition' || slug === 'adhd') return <AdhdNutritionPage />
-  if (slug === 'diabetes') return <DiabetesPage />
-  if (slug === 'pcos') return <PcosPage />
   if (slug === 'weight-loss') return <PcosPage variant="weight-loss" />
 
   const testimonials = page.testimonials || RESULTS.filter(item => item.t === (page.resultCategory || 'Diabetes'))
@@ -98,7 +91,7 @@ export default function MoreCarePage({ slug }) {
     <Section width="wide" bg="white" className="care-intro">
       <div className="care-intro-grid"><div><span className="section-eyebrow">PRACTICAL, PERSONALISED NUTRITION</span><Copy paragraphs={page.intro} /><BookingButton />
         {slug === 'child-teen-nutrition' && <p className="care-jump"><Link to="/more-care/adhd-nutrition" className="subtopic-action">Looking for ADHD nutrition support?<ArrowRight size={16} aria-hidden="true" /></Link></p>}
-      </div><figure className="care-portrait"><img src={meenuPhoto} alt="Meenu Balaji, founder and clinical nutritionist" /><figcaption>Meenu Balaji · M.H.Sc. Food Science & Nutrition<br /><Link to="/about">Meet your nutritionist</Link></figcaption></figure></div>
+      </div><figure className="care-portrait"><img src={meenuPhoto} alt="Meenu Balaji, founder and nutritionist" /><figcaption>Meenu Balaji · M.H.Sc. Food Science & Nutrition<br /><Link to="/about">Meet your nutritionist</Link></figcaption></figure></div>
     </Section>
     <div className="care-flow">{page.sections.map(section => <EditorialSection key={section.title} section={section} />)}</div>
     <Testimonials items={testimonials} />

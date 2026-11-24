@@ -9,23 +9,23 @@ import './academy.css'
 
 // Prices below are shown on the source course listings; availability may change.
 const publicCourses = [
-  { title: 'Child Nutrition Webinar', description: "Nourish your child's growth and development with expert guidance.", price: '₹350', slug: 'nourishing-young-minds' },
-  { title: 'Mindful Eating Webinar', description: 'Embrace a healthier relationship with food through mindful eating.', price: '₹799', slug: 'mindful-eating-webinar' },
-  { title: 'Picky Eating Masterclass', description: 'Does thinking of meal times, makes you worried? Let us take the worry out of you and give the tried and tested method, trusted by parents around the globe.', price: '₹799', slug: 'picky-eating-masterclass' },
-  { title: 'Masterclass on Gut Health', description: 'Unlock the secrets to a thriving gut with our “Optimizing Gut Health” course. Improve your well-being by prioritizing your gut health.', price: '₹499', slug: 'optimize-gut-health' },
-  { title: 'Plant-Based Diets', description: "Are you thinking of shifting to a plant based diet (vegan/vegetarian)? Get a Nutritionist's guideline to transition. Learn how to eat healthy in a plant-based diet.", price: '₹799', slug: 'plant-based-diets' },
-  { title: 'Sports Nutrition Webinar', description: 'Knowing firsthand the basics of Sports Nutrition will give you great insights about how efficiently you can plan your meals and improve on-field performance.', price: '₹1,200', slug: 'sports-nutrition' }
+  { title: 'Child Nutrition Webinar', description: "Nourish your child's growth and development with expert guidance.", price: 'C$5.41', slug: 'nourishing-young-minds' },
+  { title: 'Mindful Eating Webinar', description: 'Embrace a healthier relationship with food through mindful eating.', price: 'C$12.35', slug: 'mindful-eating-webinar' },
+  { title: 'Picky Eating Masterclass', description: 'Does thinking of meal times, makes you worried? Let us take the worry out of you and give the tried and tested method, trusted by parents around the globe.', price: 'C$12.35', slug: 'picky-eating-masterclass' },
+  { title: 'Masterclass on Gut Health', description: 'Unlock the secrets to a thriving gut with our “Optimizing Gut Health” course. Improve your well-being by prioritizing your gut health.', price: 'C$7.71', slug: 'optimize-gut-health' },
+  { title: 'Plant-Based Diets', description: "Are you thinking of shifting to a plant based diet (vegan/vegetarian)? Get a Nutritionist's guideline to transition. Learn how to eat healthy in a plant-based diet.", price: 'C$12.35', slug: 'plant-based-diets' },
+  { title: 'Sports Nutrition Webinar', description: 'Knowing firsthand the basics of Sports Nutrition will give you great insights about how efficiently you can plan your meals and improve on-field performance.', price: 'C$18.55', slug: 'sports-nutrition' }
 ]
 
 // The second original listing contains different prices for some of the same
 // courses. Keep the lists separate rather than choosing which price is current.
 const legacyPublicCourses = [
   { title: 'Nourishing Young Minds', description: 'Join our nutrition webinar for expert tips on helping young kids develop healthy eating habits, making nutritious meals fun and easy for the whole family!', price: 'Free', slug: 'nourishing-young-minds' },
-  { title: 'Picky eating Masterclass', description: 'Does thinking of meal times, makes you worried? Let us take the worry out of you and give the tried and tested method, trusted by parents around the globe.', price: '₹799', slug: 'picky-eating-masterclass' },
-  { title: 'Plant based Diets', description: "Are you thinking of shifting to a plant based diet (vegan/vegetarian)? Get a Nutritionist's guideline to transition.", price: '₹799', slug: 'plant-based-diets' },
-  { title: 'Mindful Eating Webinar', description: 'Do you go through phases of dieting and eating more than you should? Embrace a healthier relationship with food through mindful eating.', price: '₹399', slug: 'mindful-eating-webinar' },
-  { title: 'Optimize Gut Health', description: 'Unlock the secrets to a thriving gut with our “Optimizing Gut Health” course. Improve your well-being by prioritizing your gut health.', price: '₹499', slug: 'optimize-gut-health' },
-  { title: 'Sports Nutrition', description: 'Knowing firsthand the basics of Sports Nutrition will give you great insights about how efficiently you can plan your meals and improve on-field performance.', price: '₹950', slug: 'sports-nutrition' }
+  { title: 'Picky eating Masterclass', description: 'Does thinking of meal times, makes you worried? Let us take the worry out of you and give the tried and tested method, trusted by parents around the globe.', price: 'C$12.35', slug: 'picky-eating-masterclass' },
+  { title: 'Plant based Diets', description: "Are you thinking of shifting to a plant based diet (vegan/vegetarian)? Get a Nutritionist's guideline to transition.", price: 'C$12.35', slug: 'plant-based-diets' },
+  { title: 'Mindful Eating Webinar', description: 'Do you go through phases of dieting and eating more than you should? Embrace a healthier relationship with food through mindful eating.', price: 'C$6.17', slug: 'mindful-eating-webinar' },
+  { title: 'Optimize Gut Health', description: 'Unlock the secrets to a thriving gut with our “Optimizing Gut Health” course. Improve your well-being by prioritizing your gut health.', price: 'C$7.71', slug: 'optimize-gut-health' },
+  { title: 'Sports Nutrition', description: 'Knowing firsthand the basics of Sports Nutrition will give you great insights about how efficiently you can plan your meals and improve on-field performance.', price: 'C$14.69', slug: 'sports-nutrition' }
 ]
 
 const legacyCourseOverviews = [
@@ -46,14 +46,14 @@ const registrationResources = [
 ]
 
 const professionalCourses = [
-  ['Blogging Masterclass', 'Hey there, future nutrition blogging superstar! Are you ready to dive into the exciting world of blogging and share your passion for nutrition?', 'free-blogging-masterclass', '₹299', '1 session'],
+  ['Blogging Masterclass', 'Hey there, future nutrition blogging superstar! Are you ready to dive into the exciting world of blogging and share your passion for nutrition?', 'free-blogging-masterclass', 'C$4.62', '1 session'],
   ['Free Career Counselling', 'Unlock your path to a rewarding career in nutrition with our free counselling service. Gain insights, explore opportunities and receive personalized guidance.', 'free-career-counselling', 'Free', '20 minutes'],
-  ['Mastering Gut Health', "Empower your nutrition practice with our 'Mastering Gut Health' course. Elevate your practice with cutting-edge insights and practical strategies.", 'mastering-gut-health', '₹1,499', '4 weeks'],
-  ['Basics of Gut Health', 'Learn the intricacies of gut health with modules exploring microbiome fundamentals and disorders, equipping nutritionists to optimize client well-being.', 'basics-of-gut-health', '₹1,200', '4 weeks'],
-  ['Optimizing Hormonal Health', "This advanced course is designed for practicing nutritionists aiming to specialize in women's hormone wellness.", 'optimizing-hormonal-health', '₹850', '45 minutes'],
-  ['Nutrition for Menopause', 'Gain specialized knowledge and practical tools to guide women through menopause using evidence-based nutritional strategies.', 'nutrition-for-menopause', '₹350 listed', '45 minutes'],
-  ['Interpret Medical Reports', 'Medical reports are crucial pieces of the puzzle while making lifestyle recommendations to your clients and as an expert you show how to connect the dots.', 'interpret-medical-reports', '₹799', '1.5 hours'],
-  ['Understanding CGM', "Explore cutting-edge insights into metabolic health with real-time data using CGM. Elevate your expertise as a nutritionist and improve your client's health.", 'understanding-cgm', '₹450', '2 weeks']
+  ['Mastering Gut Health', "Empower your nutrition practice with our 'Mastering Gut Health' course. Elevate your practice with cutting-edge insights and practical strategies.", 'mastering-gut-health', 'C$23.17', '4 weeks'],
+  ['Basics of Gut Health', 'Learn the intricacies of gut health with modules exploring microbiome fundamentals and disorders, equipping nutritionists to optimize client well-being.', 'basics-of-gut-health', 'C$18.55', '4 weeks'],
+  ['Optimizing Hormonal Health', "This advanced course is designed for practicing nutritionists aiming to specialize in women's hormone wellness.", 'optimizing-hormonal-health', 'C$13.14', '45 minutes'],
+  ['Nutrition for Menopause', 'Gain specialized knowledge and practical tools to guide women through menopause using evidence-based nutritional strategies.', 'nutrition-for-menopause', 'C$5.41 listed', '45 minutes'],
+  ['Interpret Medical Reports', 'Medical reports are crucial pieces of the puzzle while making lifestyle recommendations to your clients and as an expert you show how to connect the dots.', 'interpret-medical-reports', 'C$12.35', '1.5 hours'],
+  ['Understanding CGM', "Explore cutting-edge insights into metabolic health with real-time data using CGM. Elevate your expertise as a nutritionist and improve your client's health.", 'understanding-cgm', 'C$6.96', '2 weeks']
 ]
 
 const publicDetails = [
@@ -97,31 +97,31 @@ const practiceFaqs = [
 ]
 
 const practiceIncluded = [
-  ['8 live interactive sessions (30–45 mins each) with Meenu', '₹8,000'],
-  ['8 weekly assignments with personalised feedback', '₹4,000'],
-  ['Client Intake Form (customisable template)', '₹1,500'],
-  ['First Session Structure Template', '₹1,000'],
-  ['30-Day Social Media Content Calendar', '₹2,000'],
-  ['Pricing & Service Menu Framework', '₹1,500'],
-  ['Legal Templates: Consent + Disclaimer forms', '₹2,000'],
-  ['Tech Stack Checklist + Setup Walkthroughs', '₹500'],
-  ['5-Step Strategy eBook', '₹999'],
-  ['Website + Social Media Audit (1:1 session, 30 mins)', '₹1,500'],
-  ['90-Day Personalised Launch Roadmap', '₹3,000'],
-  ['6-Month Access to All Recordings', '₹2,000']
+  ['8 live interactive sessions (30–45 mins each) with Meenu', 'C$123.68'],
+  ['8 weekly assignments with personalised feedback', 'C$61.84'],
+  ['Client Intake Form (customisable template)', 'C$23.19'],
+  ['First Session Structure Template', 'C$15.46'],
+  ['30-Day Social Media Content Calendar', 'C$30.92'],
+  ['Pricing & Service Menu Framework', 'C$23.19'],
+  ['Legal Templates: Consent + Disclaimer forms', 'C$30.92'],
+  ['Tech Stack Checklist + Setup Walkthroughs', 'C$7.73'],
+  ['5-Step Strategy eBook', 'C$15.44'],
+  ['Website + Social Media Audit (1:1 session, 30 mins)', 'C$23.19'],
+  ['90-Day Personalised Launch Roadmap', 'C$46.38'],
+  ['6-Month Access to All Recordings', 'C$30.92']
 ]
 
 const practiceBonuses = [
-  ['Client Intake Form Template', 'A professionally designed, fully customisable intake form — built to gather exactly the right information before your first session, without overwhelming clients.', '₹1,500'],
-  ['5-Step Practice Growth eBook', 'Five proven strategies distilled from years of running a multi-country practice. Attract clients, retain them longer, and grow without burning out.', '₹999'],
-  ['Website & Social Audit (1:1)', 'A private 30-minute session with Meenu, 1–2 weeks after the course ends. Get direct, personalised feedback on your online presence and what to fix first.', '₹1,500'],
-  ['Legal Starter Templates', 'Consent forms, client disclaimers, and a simple service agreement — built for nutrition practice in India. Protect yourself professionally from day one.', '₹2,000'],
-  ['30-Day Content Calendar', 'A month of content ideas — mapped to your niche, pre-structured for Instagram or LinkedIn, with captions you can adapt in minutes.', '₹2,000'],
-  ['90-Day Launch Roadmap', 'A personalised, week-by-week action plan created in your final session. Leave knowing exactly what to do in month 1, 2, and 3 of your practice.', '₹3,000']
+  ['Client Intake Form Template', 'A professionally designed, fully customisable intake form — built to gather exactly the right information before your first session, without overwhelming clients.', 'C$23.19'],
+  ['5-Step Practice Growth eBook', 'Five proven strategies distilled from years of running a multi-country practice. Attract clients, retain them longer, and grow without burning out.', 'C$15.44'],
+  ['Website & Social Audit (1:1)', 'A private 30-minute session with Meenu, 1–2 weeks after the course ends. Get direct, personalised feedback on your online presence and what to fix first.', 'C$23.19'],
+  ['Legal Starter Templates', 'Consent forms, client disclaimers, and a simple service agreement — built for nutrition practice in India. Protect yourself professionally from day one.', 'C$30.92'],
+  ['30-Day Content Calendar', 'A month of content ideas — mapped to your niche, pre-structured for Instagram or LinkedIn, with captions you can adapt in minutes.', 'C$30.92'],
+  ['90-Day Launch Roadmap', 'A personalised, week-by-week action plan created in your final session. Leave knowing exactly what to do in month 1, 2, and 3 of your practice.', 'C$46.38']
 ]
 
 const professionalTestimonials = [
-  ['Jessica, Clinical Nutritionist, Goa · Interpret Medical Records', 'Amazing and very comprehensive. Gained a lot of knowledge. So thankful to Meenu. Glad I took this course.'],
+  ['Jessica, Nutritionist, Goa · Interpret Medical Records', 'Amazing and very comprehensive. Gained a lot of knowledge. So thankful to Meenu. Glad I took this course.'],
   ['Devi, Nutritionist · Mastering Gut Health', 'This course is very useful. I would recommend this to other nutritionists too. Meenu discussed in detail about different gut health issues and gave many practical tips.'],
   ['Anita, Nutritionist · Gut Health', "I'm happy that I joined the Gut health course. The weekly sessions and support by Meenu was very helpful. I understand the fine details of gut health better now"],
   ['Jaini Shah, Holistic Nutritionist & Art based Therapy practitioner', 'The module selection was amazing, so was the content. Discussing case studies added a good balance of practical and theoretical learning. Nature of the course was also flexible and on point for all the working professionals specially. Your prompt response and availability was excellent! On the whole, I think it was pretty good. Assignments were great too, not time consuming and practical.'],
@@ -168,7 +168,7 @@ function LegacyPublicCourses() {
     <Section bg="white" width="wide"><div className="academy-copy"><p>In today's fast-paced world, where health issues like diabetes, high blood pressure, and high cholesterol levels on the rise, understanding the power of food is crucial. At Pragmatic Nutrition, we believe that healthy eating is the key to nourish yourself. With extensive experience as a nutritionist, we have curated nutrition courses that cover the basics of nutrition.</p><p>Our courses are delivered through live interactive online sessions, and you will receive individual chat support throughout your learning period. Join us today and take the first step towards a healthier you!</p></div></Section>
     <Section bg="base" title="Masterclass, Webinars & Mini Courses on Healthy Eating" width="wide">
       <div className="academy-grid">{legacyPublicCourses.map(course => <article className="academy-card" key={course.slug}><h3>{course.title}</h3><p>{course.description}</p><p className="academy-course-meta"><strong>{course.price}</strong><span>1 session</span></p><CourseLink to={`/academy/online-nutrition-courses?course=${course.slug}`}>View course details</CourseLink></article>)}</div>
-      <p className="academy-note">Course listings show different prices for some sessions; this listing describes Mindful Eating as free while listing ₹399. Please confirm availability and the current price before enrolling.</p>
+      <p className="academy-note">Course listings show different prices for some sessions; this listing describes Mindful Eating as free while listing C$6.17. Please confirm availability and the current price before enrolling.</p>
     </Section>
     <Section bg="white" title="Get to Know Us" width="wide"><div className="academy-copy"><p>Welcome to Pragmatic Nutrition's Courses and Webinars, designed to empower individuals across India with practical knowledge and skills in nutrition. Whether you're eager to learn more about healthy eating habits or wish to specialize in a specific area, our courses and webinars cater to your interests and goals.</p><h3>Our Courses and Webinars</h3>{legacyCourseOverviews.map(([title, overview, experience], index) => <div key={title}><h3>{index + 1}. {title}</h3><p><strong>Overview:</strong> {overview}</p><p><strong>Experience:</strong> {experience}</p></div>)}<h3>Why Choose Online Nutrition Courses?</h3><ul><li><strong>Accessible Learning:</strong> Access courses and webinars from anywhere in the world.</li><li><strong>Expert Guidance:</strong> Learn from seasoned nutritionists and specialists in the field.</li><li><strong>Practical Application:</strong> Gain actionable insights and skills applicable to daily life.</li><li><strong>Certification:</strong> Receive a certificate upon course completion to showcase your knowledge.</li></ul><h3>Join Our Nutrition Community Today!</h3><p>Embark on your nutrition journey with our Nutrition Courses and Webinars. Whether you're a health enthusiast, a fitness professional, or simply curious about nutrition, our courses are designed to enrich your understanding and support your well-being.</p><h3>About Meenu</h3><p>With over a decade of experience as a global nutritionist, Meenu passionately enjoys working with people to achieve their health and wellness goals through personalized nutrition strategies. She has curated these programs to benefit everyone by combining her extensive knowledge with practical insights tailored to diverse lifestyles and needs.</p><Link to="/contact">Contact Us Today</Link></div></Section>
   </>
@@ -188,12 +188,12 @@ function ProfessionalCourses() {
     <Section bg="white" title="Online Courses for Nutritionists" width="wide">
       <div className="academy-copy"><p>Ready to take your nutrition expertise to the next level? Elevate your skills and boost your confidence with our range of comprehensive online courses tailored specifically for nutritionists like you.</p><p>Crafted by a seasoned Nutritionist, these courses provide flexible learning opportunities, allowing you to delve deep into the world of nutrition. Immerse yourself in engaging content, practical case studies, and the latest research, empowering yourself to make a significant impact in the dynamic field of nutrition and wellness.</p><p>If you're ready to expand your knowledge and unlock new career opportunities, explore our courses today. And if you're looking for something specific that isn't listed, don't hesitate to reach out – we're here to help you achieve your professional goals.</p><p>Disclaimer: These courses are not meant for diagnosing or curing diseases. Please discuss with a doctor for the same.</p></div>
     </Section>
-    <Section bg="white" title="Build Your Online Presence as a Nutritionist" width="wide"><div className="academy-copy"><p>Starting at ₹299.</p><p>Please confirm current course fees and availability before enrolling.</p><h3>Join Today</h3><p>What are you waiting for?</p></div></Section>
+    <Section bg="white" title="Build Your Online Presence as a Nutritionist" width="wide"><div className="academy-copy"><p>Starting at C$4.62.</p><p>Please confirm current course fees and availability before enrolling.</p><h3>Join Today</h3><p>What are you waiting for?</p></div></Section>
     <Section bg="base" title="Explore professional learning" width="wide">
       <div className="academy-grid">{professionalCourses.map(([title, description, slug, price, duration]) => <article className="academy-card" key={slug}>
         <h3>{title}</h3><p>{description}</p><p className="academy-course-meta"><strong>{price}</strong><span>{duration}</span></p><CourseLink to={`/academy/certificate-courses?course=${slug}`}>View course details</CourseLink>
-      </article>)}<article className="academy-card"><h3>Private Practice Masterclass</h3><p>Discover the key to success in building a thriving nutrition practice. Learn everything from client management to business strategies from an expert. Join now!</p><p className="academy-course-meta"><strong>₹299 listed</strong><span>30 minutes</span></p><div className="academy-card-actions"><CourseLink to="/academy/certificate-courses?course=private-practice-masterclass">View course details</CourseLink><Link className="subtopic-action" to="/academy/masterclass-registration">View masterclass registration<ArrowRight size={15} aria-hidden="true" /></Link></div></article><article className="academy-card"><h3>Build Your Private Practice</h3><p>Understand the keys to success in building your private practice. Enrol now and take the next step towards realizing aspirations.</p><p className="academy-course-meta"><strong>₹3,500 listed</strong><span>4 weeks</span></p><div className="academy-card-actions"><CourseLink to="/academy/certificate-courses?course=build-your-private-practice">View four-week course details</CourseLink><Link className="subtopic-action" to="/academy/build-your-private-practice">Explore the eight-week intensive<ArrowRight size={15} aria-hidden="true" /></Link></div></article></div>
-      <p className="academy-note">Please confirm current fees and availability before enrolling. The menopause webinar has been described as free and also listed at ₹350; the masterclass has been listed at ₹299 while its registration page describes free registration.</p>
+      </article>)}<article className="academy-card"><h3>Private Practice Masterclass</h3><p>Discover the key to success in building a thriving nutrition practice. Learn everything from client management to business strategies from an expert. Join now!</p><p className="academy-course-meta"><strong>C$4.62 listed</strong><span>30 minutes</span></p><div className="academy-card-actions"><CourseLink to="/academy/certificate-courses?course=private-practice-masterclass">View course details</CourseLink><Link className="subtopic-action" to="/academy/masterclass-registration">View masterclass registration<ArrowRight size={15} aria-hidden="true" /></Link></div></article><article className="academy-card"><h3>Build Your Private Practice</h3><p>Understand the keys to success in building your private practice. Enrol now and take the next step towards realizing aspirations.</p><p className="academy-course-meta"><strong>C$54.11 listed</strong><span>4 weeks</span></p><div className="academy-card-actions"><CourseLink to="/academy/certificate-courses?course=build-your-private-practice">View four-week course details</CourseLink><Link className="subtopic-action" to="/academy/build-your-private-practice">Explore the eight-week intensive<ArrowRight size={15} aria-hidden="true" /></Link></div></article></div>
+      <p className="academy-note">Please confirm current fees and availability before enrolling. The menopause webinar has been described as free and also listed at C$5.41; the masterclass has been listed at C$4.62 while its registration page describes free registration.</p>
     </Section>
     <Section bg="white" title="Testimonials" width="wide">
       <div className="academy-grid academy-quotes">{professionalTestimonials.map(([name, quote]) => <figure className="academy-card" key={name}><blockquote>“{quote}”</blockquote><figcaption>{name}</figcaption></figure>)}</div>
@@ -213,7 +213,7 @@ function Practice() {
   return <>
     <PageHero title="Launch Your Private Practice with Confidence" blurb="An eight-week intensive for nutritionists and dietitians building a private practice for the Indian market." parent={{ label: 'Academy', to: '/academy' }} />
     <Section bg="white" title="From qualified to practising" width="wide">
-      <div className="academy-copy"><h3>You have the degree. But you don't have a practice yet.</h3><p>You spent years learning nutrition science. But nobody taught you how to actually run a business. And that gap between “qualified” and “earning” is exactly where most nutritionists stay stuck — sometimes for years.</p><h3>Waiting for the “right time”</h3><p>You keep telling yourself you'll start once you feel more ready, more confident, more experienced. But that day never comes.</p><h3>No idea how to get clients</h3><p>Posting on Instagram but getting crickets. No referral network. No system. You're good at nutrition — not at marketing.</p><h3>Undercharging (or not charging at all)</h3><p>You feel guilty about pricing, unsure what to charge, and you've probably given too many “free consults” that went nowhere.</p><h3>Overwhelmed by the business side</h3><p>Website, tools, booking systems, content — where do you even begin? You didn't sign up for this when you studied dietetics.</p><p>The course is listed at ₹18,000, reduced from ₹25,000. Confirm current availability, price and session length before enrolling.</p><Link className="btn btn-primary" to="/contact">Ask about the course<ArrowRight size={16} aria-hidden="true" /></Link></div>
+      <div className="academy-copy"><h3>You have the degree. But you don't have a practice yet.</h3><p>You spent years learning nutrition science. But nobody taught you how to actually run a business. And that gap between “qualified” and “earning” is exactly where most nutritionists stay stuck — sometimes for years.</p><h3>Waiting for the “right time”</h3><p>You keep telling yourself you'll start once you feel more ready, more confident, more experienced. But that day never comes.</p><h3>No idea how to get clients</h3><p>Posting on Instagram but getting crickets. No referral network. No system. You're good at nutrition — not at marketing.</p><h3>Undercharging (or not charging at all)</h3><p>You feel guilty about pricing, unsure what to charge, and you've probably given too many “free consults” that went nowhere.</p><h3>Overwhelmed by the business side</h3><p>Website, tools, booking systems, content — where do you even begin? You didn't sign up for this when you studied dietetics.</p><p>The course is listed at C$278.28 reduced from C$386.50. Confirm current availability, price and session length before enrolling.</p><Link className="btn btn-primary" to="/contact">Ask about the course<ArrowRight size={16} aria-hidden="true" /></Link></div>
     </Section>
     <Section bg="base" title="What you will build" width="wide">
       <div className="academy-copy academy-build-copy"><ul><li>A niche and positioning statement</li><li>A pricing model and service packages</li><li>A client journey from intake to follow-up</li><li>A content and social media strategy</li><li>A professional website or a plan to build one</li><li>Tools and templates to run your practice</li><li>A personalised 90-day launch roadmap</li></ul></div>
@@ -222,13 +222,13 @@ function Practice() {
       <div className="academy-grid">{practiceWeeks.map(([title, description, deliverable, topics], index) => <article className="academy-card" key={title}><span>Week {index + 1}</span><h3>{title}</h3><p>{description}</p><ul>{topics.map(topic => <li key={topic}>{topic}</li>)}</ul><p><strong>Deliverable:</strong> {deliverable}</p></article>)}</div>
     </Section>
     <Section bg="base" title="Included in the intensive" width="wide">
-      <div className="academy-copy"><p>Here's what you're actually getting, and what it would cost to source each piece separately.</p><div className="academy-value-table-wrap"><table className="academy-value-table"><thead><tr><th>What's Included</th><th>Standalone Value</th></tr></thead><tbody>{practiceIncluded.map(([item, value]) => <tr key={item}><td>{item}</td><td>{value}</td></tr>)}</tbody><tfoot><tr><th>Total Value</th><td>₹28,000+</td></tr><tr><th>Your Price Today</th><td>₹18,000</td></tr></tfoot></table></div><p>The course listing describes sessions as 30–45 minutes, while its FAQ says 20–30 minutes. Please confirm the duration with the team.</p></div>
+      <div className="academy-copy"><p>Here's what you're actually getting, and what it would cost to source each piece separately.</p><div className="academy-value-table-wrap"><table className="academy-value-table"><thead><tr><th>What's Included</th><th>Standalone Value</th></tr></thead><tbody>{practiceIncluded.map(([item, value]) => <tr key={item}><td>{item}</td><td>{value}</td></tr>)}</tbody><tfoot><tr><th>Total Value</th><td>C$432.88+</td></tr><tr><th>Your Price Today</th><td>C$278.28</td></tr></tfoot></table></div><p>The course listing describes sessions as 30–45 minutes, while its FAQ says 20–30 minutes. Please confirm the duration with the team.</p></div>
     </Section>
     <Section bg="white" title="Everything you need to start — not just learn" eyebrow="INCLUDED BONUSES" width="wide">
       <div className="academy-grid">{practiceBonuses.map(([title, description, value]) => <article className="academy-card" key={title}><h3>{title}</h3><p>{description}</p><p><strong>Value:</strong> {value}</p></article>)}</div>
     </Section>
     <Section bg="white" title="Who is this for?" width="wide">
-      <div className="academy-copy academy-audience-copy"><h3>This is for you if...</h3><ul><li>You're a qualified nutritionist or dietitian who hasn't started your practice yet</li><li>You've been “getting ready to start” for months (or years)</li><li>You know your nutrition but feel lost on the business side</li><li>You want to work for yourself — not under someone else's brand forever</li><li>You're based in India and want advice that actually fits your market</li><li>You're willing to put in 3–4 hours of work per week alongside the sessions</li></ul><h3>Not the right fit if...</h3><ul><li>You're looking for more clinical nutrition education (this is business-focused)</li><li>You already have an active, earning private practice</li><li>You're not willing to do the work outside the live sessions</li><li>You want a passive, pre-recorded video course with no interaction</li></ul><h3>Meet your instructor</h3><p>Meenu has been practising as a nutritionist since 2009 — across the UK, New Zealand, and India. She's worked with thousands of clients globally and built Pragmatic Nutrition into one of Chennai's most trusted nutrition practices. She's also trained hundreds of nutritionists just like you, with a focus on practical, behaviour-based strategies that actually stick in the real world.</p><p>This course is built from what she wishes she'd known when she started — and the framework she used to navigate three very different markets.</p></div>
+      <div className="academy-copy academy-audience-copy"><h3>This is for you if...</h3><ul><li>You're a qualified nutritionist or dietitian who hasn't started your practice yet</li><li>You've been “getting ready to start” for months (or years)</li><li>You know your nutrition but feel lost on the business side</li><li>You want to work for yourself — not under someone else's brand forever</li><li>You're based in India and want advice that actually fits your market</li><li>You're willing to put in 3–4 hours of work per week alongside the sessions</li></ul><h3>Not the right fit if...</h3><ul><li>You're looking for more nutrition education (this is business-focused)</li><li>You already have an active, earning private practice</li><li>You're not willing to do the work outside the live sessions</li><li>You want a passive, pre-recorded video course with no interaction</li></ul><h3>Meet your instructor</h3><p>Meenu has been practising as a nutritionist since 2009 — across the UK, New Zealand, and India. She's worked with thousands of clients globally and built Pragmatic Nutrition into one of Chennai's most trusted nutrition practices. She's also trained hundreds of nutritionists just like you, with a focus on practical, behaviour-based strategies that actually stick in the real world.</p><p>This course is built from what she wishes she'd known when she started — and the framework she used to navigate three very different markets.</p></div>
     </Section>
     <Section bg="base" title="Frequently asked questions" width="wide">
       <div className="academy-copy">{practiceFaqs.map(([question, answer]) => <details className="academy-faq" key={question}><summary>{question}</summary><p>{answer}</p></details>)}</div>
@@ -272,8 +272,8 @@ function findCourse(variant, slug) {
   }
   if (variant === 'professional') {
     const extraCourses = {
-      'build-your-private-practice': ['Build Your Private Practice', 'Understand the keys to success in building your private practice. Enrol now and take the next step towards realizing aspirations.', 'build-your-private-practice', '₹3,500 listed', '4 weeks'],
-      'private-practice-masterclass': ['Private Practice Masterclass', 'Discover the key to success in building a thriving nutrition practice. Learn everything from client management to business strategies from an expert.', 'private-practice-masterclass', '₹299 listed', '30 minutes']
+      'build-your-private-practice': ['Build Your Private Practice', 'Understand the keys to success in building your private practice. Enrol now and take the next step towards realizing aspirations.', 'build-your-private-practice', 'C$54.11 listed', '4 weeks'],
+      'private-practice-masterclass': ['Private Practice Masterclass', 'Discover the key to success in building a thriving nutrition practice. Learn everything from client management to business strategies from an expert.', 'private-practice-masterclass', 'C$4.62 listed', '30 minutes']
     }
     const entry = professionalCourses.find(([, , courseSlug]) => courseSlug === slug) || extraCourses[slug] || null
     if (!entry) return null
@@ -324,7 +324,7 @@ function CourseDetails({ course, variant }) {
       parent={{ label: catalogLabel, to: catalogPath }}
       primaryCta={{ label: `Browse ${catalogLabel}`, to: catalogPath }}
       secondaryCta={{ label: 'Explore Academy Overview', to: '/academy', icon: 'GraduationCap' }}
-      waMessage="Hi Meenu, I am looking for a specific nutrition course in Pragmatic Nutrition Academy."
+      emailMessage="Hi Meenu, I am looking for a specific nutrition course in Pragmatic Nutrition Academy."
       trustItems={[
         'Taught by Meenu Balaji, M.H.Sc',
         'Live & Recorded Online Access',
@@ -355,7 +355,7 @@ function CourseDetails({ course, variant }) {
         to: catalogPath,
         icon: 'GraduationCap'
       }}
-      waMessage={`Hi Meenu, I would like enrolment details for the "${course.title}" course.`}
+      emailMessage={`Hi Meenu, I would like enrolment details for the "${course.title}" course.`}
       trustItems={[
         `Listed Fee: ${course.price}`,
         `Format: ${course.duration}`,
@@ -444,10 +444,10 @@ function CourseDetails({ course, variant }) {
           <p className="academy-note">This page outlines the four-week foundation course from the professional catalogue. Looking for live 8-week mentorship? <Link to="/academy/build-your-private-practice">Explore the eight-week intensive</Link>.</p>
         )}
         {variant === 'professional' && course.slug === 'nutrition-for-menopause' && (
-          <p className="academy-note">The listing describes this webinar as free while also showing ₹350. Please confirm the current fee with the team before enrolling.</p>
+          <p className="academy-note">The listing describes this webinar as free while also showing C$5.41. Please confirm the current fee with the team before enrolling.</p>
         )}
         {variant === 'public-legacy' && course.slug === 'mindful-eating-webinar' && (
-          <p className="academy-note">This listing describes the Mindful Eating Webinar as free while also showing ₹399 (and ₹799 on the updated catalogue). Please confirm the current fee with the team.</p>
+          <p className="academy-note">This listing describes the Mindful Eating Webinar as free while also showing C$6.17 (and C$12.35 on the updated catalogue). Please confirm the current fee with the team.</p>
         )}
         <div className="academy-detail-footer-links">
           {rich?.relatedLink && (

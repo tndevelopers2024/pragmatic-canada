@@ -115,7 +115,7 @@ export default function AdhdNutritionPage() {
       <Chapter className="cn-intro-section">
         <div className="cn-intro">
           <div>
-            <p className="cn-eyebrow">ROOT-CAUSE, EVIDENCE-BASED NUTRITION</p>
+            <p className="cn-eyebrow">EVIDENCE-INFORMED NUTRITION</p>
             <p className="cn-intro-copy">{a[0].lines[0].text}</p>
             <p className="placeholder-desc" style={{ marginBottom: '24px' }}>
               {a[0].lines[1].text}
@@ -131,10 +131,10 @@ export default function AdhdNutritionPage() {
         </div>
       </Chapter>
 
-      {/* Understanding the Root Cause vs Restriction */}
+      {/* Everyday eating patterns */}
       <Chapter tinted id="root-cause">
         <div className="cn-section-heading">
-          <p className="cn-eyebrow">A ROOT-CAUSE PERSPECTIVE</p>
+          <p className="cn-eyebrow">FOOD & EVERYDAY ROUTINES</p>
           <h2>{a[1].title}</h2>
         </div>
         <div className="cn-reading">
@@ -402,14 +402,6 @@ export default function AdhdNutritionPage() {
         <nav aria-label="Other nutrition services">
           <Link to="/more-care/child-teen-nutrition">
             Child &amp; Teen Nutrition
-            <ArrowRight size={16} aria-hidden="true" />
-          </Link>
-          <Link to="/more-care/diabetes">
-            Diabetes
-            <ArrowRight size={16} aria-hidden="true" />
-          </Link>
-          <Link to="/more-care/pcos">
-            PCOS
             <ArrowRight size={16} aria-hidden="true" />
           </Link>
           <Link to="/more-care/weight-loss">

@@ -28,6 +28,60 @@
       208
     ]
   },
+  "pricing": {
+    "title": "Sports Nutrition & Athletic Performance Programmes",
+    "intro": "Evidence-led nutrition support for training, performance, recovery and competition preparation.",
+    "programmes": [
+      {
+        "title": "Sports Performance Foundations",
+        "price": "C$375",
+        "duration": "3 months · 12 weeks",
+        "features": [
+          "40-minute initial video consultation",
+          "15-minute video review every 10 days",
+          "Individualised sports nutrition assessment",
+          "Training-related energy and dietary requirements",
+          "Carbohydrate and protein guidance",
+          "Hydration and recovery fundamentals",
+          "Personalised meal and fuelling strategy",
+          "WhatsApp support when required"
+        ]
+      },
+      {
+        "title": "Sports Performance Progress",
+        "price": "C$650",
+        "duration": "6 months · 24 weeks",
+        "features": [
+          "40-minute initial video consultation",
+          "15-minute video review every 10 days",
+          "Detailed assessment of sport, training schedule and performance goals",
+          "Training-day and rest-day nutrition planning",
+          "Pre-training, during-training and post-training fuelling",
+          "Recovery nutrition and hydration strategies",
+          "Competition preparation guidance",
+          "Ongoing dietary adjustments based on training demands",
+          "WhatsApp support when required"
+        ]
+      },
+      {
+        "title": "Advanced Sports Performance & Recovery Programme",
+        "price": "C$850",
+        "duration": "6 months · 24 weeks",
+        "features": [
+          "40-minute initial comprehensive video consultation",
+          "15-minute video review every 10 days",
+          "Detailed sports nutrition and lifestyle assessment",
+          "Individualised fuelling strategies for different training phases",
+          "Carbohydrate periodisation and protein distribution",
+          "Competition-day nutrition and hydration planning",
+          "Recovery strategies and dietary adequacy review",
+          "5 guided yoga sessions",
+          "2 personalised fitness sessions",
+          "WhatsApp support when required"
+        ]
+      }
+    ]
+  },
   "pages": {
     "overview": {
       "path": "/sports-nutrition",
@@ -308,91 +362,6 @@
             ]
           }
         ]
-      },
-      "pricing": {
-        "title": "Sports Nutrition plan",
-        "intro": "Choose the Level of Support That Matches Your Season",
-        "notes": [
-          "*Prices apply to online consultations in India. In-person consultation fees differ.",
-          "Overseas clients: Personalized nutrition plans start from USD 110 per month."
-        ],
-        "programs": [
-          {
-            "id": "fuel-focus",
-            "title": "Fuel & Focus Plan",
-            "price": "₹8,500",
-            "paragraphs": [
-              "Monthly performance nutrition for competitive athletes."
-            ],
-            "duration": "Valid for one month",
-            "features": [
-              "Initial 45-min video consultation",
-              "20-min video calls every 10 days",
-              "Customized, sport-specific meal plans",
-              "Pre/post workout fueling guidance",
-              "Snacking & hydration strategies",
-              "Ongoing WhatsApp support (Mon–Sat)"
-            ]
-          },
-          {
-            "id": "competition-ready",
-            "title": "Competition Ready",
-            "price": "₹24,500",
-            "paragraphs": [
-              "High-impact nutrition coaching for elite athletes preparing for competition. Premium long-term plan for committed sports families"
-            ],
-            "duration": "Valid for 3 months",
-            "features": [
-              "Initial 45-min video consultation",
-              "Weekly performance video review calls (20 min each)",
-              "Fully customized sports meal plans + fueling routines",
-              "Tournament & travel nutrition support",
-              "Supplement check (if needed)",
-              "Guidance via WhatsApp + performance tracking"
-            ]
-          },
-          {
-            "id": "six-month",
-            "title": "6-Month Performance Nutrition Support",
-            "price": "₹45,000",
-            "paragraphs": [
-              "Athletes preparing for a defined competition season, international tour, or qualification phase.",
-              "This option focuses on executing nutrition precisely through one major training and competition."
-            ],
-            "duration": "Valid for 6 months",
-            "features": [
-              "Pre-competition fueling and body composition stability",
-              "Training load with specific macro planning",
-              "Competition and multi-day event fueling strategies",
-              "Recovery optimisation during peak training",
-              "Hydration and electrolyte planning for climate and travel",
-              "Indian food-first execution with performance intent"
-            ]
-          },
-          {
-            "id": "annual",
-            "title": "Elite Performance Annual Plan",
-            "price": "₹100,000",
-            "paragraphs": [
-              "Elite competitors preparing for key international events where recovery, muscle repair, and fuel timing matter."
-            ],
-            "duration": "Valid for 12 months",
-            "features": [
-              "Nutrition periodised across all training phases",
-              "Pre and post-competition fuelling strategies- International",
-              "Recovery optimisation across high training loads",
-              "Travel, climate, and time zone nutrition planning",
-              "Long-term body composition and performance stability",
-              "Indian food-first execution for international competition",
-              "Full genomics panel- fitness, nutrigenomics, GI & more",
-              "Multi-day tournament nutrition, including travel, time zone",
-              "WhatsApp support Monday to Saturday with same-day response",
-              "Supplement strategy reviewed against bloodwork and genomics",
-              "Annual bloodwork review integrated into plan updates"
-            ]
-          }
-        ],
-        "selectLabel": "Select"
       },
       "faqs": [
         {

@@ -58,7 +58,7 @@ export default function BlogPostPage() {
   const loading = state.loadedSlug !== decodedSlug
 
   const title = article?.title || postMeta?.title || ''
-  const category = article?.category || postMeta?.category || 'Clinical Nutrition'
+  const category = article?.category || postMeta?.category || 'Nutrition'
   const categorySlug = article?.categorySlug || postMeta?.categorySlug || 'gut-health'
   const excerpt = article?.excerpt || postMeta?.excerpt || ''
   const readTime = article?.readTime || postMeta?.readTime || '6 min read'
@@ -123,7 +123,7 @@ export default function BlogPostPage() {
           to: `/blog/categories/${categorySlug}`,
           icon: 'BookOpen'
         }}
-        waMessage={`Hi Meenu, I read your article "${title}" and would like to book a consultation.`}
+        emailMessage={`Hi Meenu, I read your article "${title}" and would like to book a consultation.`}
         trustItems={[
           `By ${article?.author || 'Meenu Balaji, M.H.Sc'}`,
           readTime,

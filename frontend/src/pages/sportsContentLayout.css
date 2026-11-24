@@ -25,16 +25,11 @@
   margin-inline: auto;
 }
 
-.sports-content-pages .sports-program-pattern {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
 .sports-content-pages .sports-testimonial-copy {
   width: 100%;
 }
 
-.sports-content-pages .sports-testimonial-copy .placeholder-desc,
-.sports-content-pages .gut-pricing-footnote .placeholder-desc {
+.sports-content-pages .sports-testimonial-copy .placeholder-desc {
   max-width: none;
 }
 
@@ -171,22 +166,22 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-.sports-content-youth .sports-youth-pricing-row {
+.sports-content-pages .sports-pricing-link-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 32px;
 }
 
-.sports-content-youth .sports-youth-pricing-row > div {
+.sports-content-pages .sports-pricing-link-row > div {
   flex: 1;
 }
 
-.sports-content-youth .sports-youth-pricing-row > a {
+.sports-content-pages .sports-pricing-link-row > a {
   flex-shrink: 0;
 }
 
-.sports-content-youth .sports-youth-pricing {
+.sports-content-pages .sports-content-flow > .sports-pricing-link:last-child {
   padding-block: 40px;
 }
 
@@ -214,15 +209,14 @@
     grid-row: auto;
   }
 
-  .sports-content-youth .sports-youth-pricing-row {
+  .sports-content-pages .sports-pricing-link-row {
     flex-direction: column;
     align-items: flex-start;
     gap: 12px;
   }
 
   .sports-content-pages .sports-content-intro-grid,
-  .sports-content-pages .sports-content-expert-grid,
-  .sports-content-pages .sports-program-pattern {
+  .sports-content-pages .sports-content-expert-grid {
     grid-template-columns: 1fr;
     gap: 24px;
   }
@@ -283,15 +277,6 @@
 .competitive-concerns-image { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 18px; }
 .competitive-concerns-list p { margin: 0; padding: 17px 0; border-top: 1px solid #d5e2dd; color: var(--color-text-secondary); font-size: .95rem; line-height: 1.6; }
 .sports-content-competitive .competitive-results-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.sports-content-competitive .competitive-pricing .gut-section-header { margin-bottom: 24px; }
-.sports-content-competitive .competitive-pricing > div > div > .placeholder-desc { max-width: none; text-align: center; margin-bottom: 40px; }
-.sports-content-competitive .competitive-pricing .gut-program-card { border-radius: 20px; padding: clamp(26px, 3vw, 42px); }
-.sports-content-competitive .program-features-list li.placeholder-feature { display: flex; flex-direction: row; align-items: flex-start; gap: 12px; }
-.sports-content-competitive .program-features-list li .feature-check { flex: 0 0 16px; margin-top: 4px; }
-.sports-content-pages .sports-content-flow > .competitive-pricing:last-child { padding-bottom: 40px; }
-.sports-content-competitive .gut-pricing-footnote { margin-top: 40px; }
-.sports-content-competitive .gut-pricing-footnote .placeholder-desc { margin: 0; font-size: .9rem; line-height: 1.6; }
-.sports-content-competitive .gut-pricing-footnote .placeholder-desc + .placeholder-desc { margin-top: 10px; }
 .sports-content-competitive > .faq-section { padding-top: 48px; }
 @media (max-width: 768px) {
   .competitive-concerns-layout { grid-template-columns: 1fr; gap: 28px; }

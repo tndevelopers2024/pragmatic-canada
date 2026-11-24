@@ -16,16 +16,14 @@ import {
   Compass,
   FileText,
   User,
-  Phone,
   Mail,
   Check,
   Info
 } from 'lucide-react'
 import PageHero from '../components/PageHero'
-import WhatsAppIcon from '../components/WhatsAppIcon'
 import { useSeo } from '../components/Seo'
 import { useBook } from '../context/bookContext'
-import { GOALS, wa } from '../data/site'
+import { GOALS, emailLink } from '../data/site'
 import Section from '../components/Section'
 import { symptomScore } from '../data/quizScore'
 
@@ -129,7 +127,6 @@ export default function GutAssessmentPage() {
   const [diagnosedConditions, setDiagnosedConditions] = useState([])
   const [formData, setFormData] = useState({
     name: '',
-    phone: '',
     email: '',
     goal: GOALS[0]
   })
@@ -235,7 +232,7 @@ export default function GutAssessmentPage() {
     setDietType(DIET_TYPES[0])
     setAgeGroup(AGE_GROUPS[0])
     setDiagnosedConditions([])
-    setFormData({ name: '', phone: '', email: '', goal: GOALS[0] })
+    setFormData({ name: '', email: '', goal: GOALS[0] })
     setStep(1)
     setIsCalculated(false)
     window.scrollTo({ top: 0, behavior: 'smooth' })
@@ -535,7 +532,7 @@ export default function GutAssessmentPage() {
                       <span className="step-tag-pill">STEP 3 OF 3</span>
                       <h2 className="step-main-heading">View Your Symptom Summary</h2>
                       <p className="step-sub-desc">
-                        Enter your details if you wish, then view a summary based on your answers. Your name, goal and summary are included only if you choose to open the WhatsApp link.
+                        Enter your details if you wish, then view a summary based on your answers. Your name, goal and summary are included only if you choose to open the email draft.
                       </p>
                     </div>
                   </div>
@@ -564,22 +561,6 @@ export default function GutAssessmentPage() {
                     </div>
 
                     <div className="form-field-group">
-                      <label htmlFor="user-phone" className="input-label">
-                        <Phone size={15} />
-                        <span>WhatsApp Number (Optional)</span>
-                      </label>
-                      <input
-                        id="user-phone"
-                        type="tel"
-                        inputMode="tel"
-                        className="clinical-text-input"
-                        placeholder="e.g. 9876543210"
-                        value={formData.phone}
-                        onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      />
-                    </div>
-
-                    <div className="form-field-group span-full">
                       <label htmlFor="user-email" className="input-label">
                         <Mail size={15} />
                         <span>Email Address (Optional)</span>
@@ -615,7 +596,7 @@ export default function GutAssessmentPage() {
 
                     <div className="privacy-assurance-note span-full">
                       <ShieldCheck size={15} className="shield-icon" aria-hidden="true" />
-                      <span>Your answers remain in this browser. The WhatsApp link shares your name, goal and summary; your phone number, email and other answers are not included.</span>
+                      <span>Your answers remain in this browser. The email draft includes only your name, goal and summary.</span>
                     </div>
 
                     <div className="wizard-action-footer dual-button-footer span-full">
@@ -697,7 +678,7 @@ export default function GutAssessmentPage() {
                     </div>
                     <div className="avatar-meta">
                       <h4 className="specialist-name">Meenu Balaji, M.H.Sc.</h4>
-                      <span className="specialist-role">Chief Clinical Nutritionist • 14+ Yrs</span>
+                      <span className="specialist-role">Chief Nutritionist • 14+ Yrs</span>
                     </div>
                   </div>
                   <p className="specialist-philosophy">
@@ -861,14 +842,12 @@ export default function GutAssessmentPage() {
               <div className="report-actions-toolbar">
                 <a
                   className="btn-action-wa"
-                  href={wa(
+                  href={emailLink(
                     `Hi Meenu, I just completed the Gut Health Assessment Quiz! My self-report quiz summary is ${score}/100 (${emotionTier.label}). Primary Goal: ${formData.goal}. Name: ${formData.name}. I would love to review my symptoms with you.`
                   )}
-                  target="_blank"
-                  rel="noreferrer"
                 >
-                  <WhatsAppIcon size={19} />
-                  <span>Discuss Report on WhatsApp with Meenu</span>
+                  <Mail size={19} aria-hidden="true" />
+                  <span>Email Meenu About Your Report</span>
                 </a>
 
                 <button

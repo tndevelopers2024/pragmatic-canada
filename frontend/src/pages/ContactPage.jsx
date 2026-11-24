@@ -12,14 +12,13 @@ import PageHero from '../components/PageHero'
 import { useSeo } from '../components/Seo'
 import { useBook } from '../context/bookContext'
 import SocialLinks from '../components/SocialLinks'
-import WhatsAppIcon from '../components/WhatsAppIcon'
-import { PHONE, EMAIL, ADDRESS, HPR_ID, MAJOR_LOCATIONS, wa } from '../data/site'
+import { EMAIL, LOCATION, HPR_ID, MAJOR_LOCATIONS, emailLink } from '../data/site'
 import './contact.css'
 
 export default function ContactPage() {
   useSeo(
     'Contact Pragmatic Nutrition | Get Expert Nutrition Advice & Support',
-    "Don't hesitate to reach out! Get in touch with Meenu Balaji, M.H.Sc for clinical gut health, sports nutrition, and personalized diet support in Chennai and online worldwide."
+    'Email Meenu Balaji, M.H.Sc, in Vancouver, BC about gut health, sports nutrition and personalised online nutrition support.'
   )
 
   const openBook = useBook()
@@ -31,8 +30,7 @@ export default function ContactPage() {
   const [formData, setFormData] = useState({
     name: '',
     email: '',
-    phone: '',
-    concern: interest ? 'Other Clinical Nutrition Query' : 'Gut Health (IBS, Bloating, Acidity, GERD)',
+    concern: interest ? 'Other Nutrition Query' : 'Gut Health (IBS, Bloating, Acidity, GERD)',
     mode: 'Online Video Call',
     message: interest ? `I would like to enquire about ${interest}.` : ''
   })
@@ -62,8 +60,8 @@ export default function ContactPage() {
     }
   }
 
-  const inquiryWaUrl = wa(
-    `Hi Meenu, I would like to inquire about a consultation.\nName: ${formData.name}\nPhone: ${formData.phone}\nEmail: ${formData.email}\nConcern: ${formData.concern}\nPreferred mode: ${formData.mode}\nMessage: ${formData.message || 'I would like to consult with you.'}`
+  const inquiryEmailUrl = emailLink(
+    `Hi Meenu, I would like to inquire about a consultation.\nName: ${formData.name}\nEmail: ${formData.email}\nConcern: ${formData.concern}\nPreferred mode: ${formData.mode}\nMessage: ${formData.message || 'I would like to consult with you.'}`
   )
 
   return (
@@ -81,35 +79,15 @@ export default function ContactPage() {
             <div className="contact-info-col">
               <div className="contact-badge-pill">
                 <Globe2 size={15} aria-hidden="true" />
-                <span>India &amp; International Consultations</span>
+                <span>Online Consultations</span>
               </div>
 
               <h2 className="contact-heading">We are here to support your health journey</h2>
               <p className="contact-subhead">
-                Whether you need specialized gut recovery, athletic fuelling, child nutrition, or sustainable habit building, you can reach out directly via WhatsApp, call, or email.
+                For enquiries about gut health, sports nutrition, child nutrition or building sustainable habits, email Meenu or use the form on this page.
               </p>
 
               <div className="contact-cards-list">
-                {/* Phone & WhatsApp */}
-                <div className="contact-channel-card">
-                  <div className="contact-channel-icon whatsapp">
-                    <WhatsAppIcon size={22} />
-                  </div>
-                  <div className="contact-channel-body">
-                    <span className="contact-channel-label">Direct WhatsApp</span>
-                    <a
-                      href={wa('Hi Meenu, I would like to inquire about nutrition consultations.')}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="contact-channel-value"
-                    >
-                      Chat on WhatsApp
-                    </a>
-                    <p className="contact-channel-note">Phone: <a href={`tel:${PHONE.replace(/\s/g, '')}`}>{PHONE}</a></p>
-                    <p className="contact-channel-note">Fastest response time for appointments &amp; quick queries</p>
-                  </div>
-                </div>
-
                 {/* Email */}
                 <div className="contact-channel-card">
                   <div className="contact-channel-icon email">
@@ -120,21 +98,18 @@ export default function ContactPage() {
                     <a href={`mailto:${EMAIL}`} className="contact-channel-value">
                       {EMAIL}
                     </a>
-                    <p className="contact-channel-note">For comprehensive medical records &amp; corporate inquiries</p>
+                    <p className="contact-channel-note">For consultation and business enquiries</p>
                   </div>
                 </div>
 
-                {/* Clinic Address */}
+                {/* Location */}
                 <div className="contact-channel-card">
                   <div className="contact-channel-icon map">
                     <MapPin size={22} aria-hidden="true" />
                   </div>
                   <div className="contact-channel-body">
-                    <span className="contact-channel-label">Clinic Location</span>
-                    <address className="contact-channel-value not-italic">
-                      {ADDRESS}
-                    </address>
-                    <p className="contact-channel-note">In-person consultations available by prior appointment</p>
+                    <span className="contact-channel-label">Based in</span>
+                    <span className="contact-channel-value">{LOCATION}</span>
                   </div>
                 </div>
 
@@ -170,20 +145,8 @@ export default function ContactPage() {
                   <div className="contact-success-state">
                     <h3>Thank you, your message has been sent</h3>
                     <p>
-                      Meenu's team will get back to you by email or phone shortly.
+                      Meenu's team will reply by email.
                     </p>
-                    <div className="contact-success-fallback">
-                      <p>Need a faster reply? You can also continue the conversation on WhatsApp.</p>
-                      <a
-                        href={inquiryWaUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="btn btn-primary"
-                      >
-                        <WhatsAppIcon size={16} />
-                        Chat on WhatsApp
-                      </a>
-                    </div>
                     <button
                       type="button"
                       className="btn btn-secondary contact-reset-btn"
@@ -200,33 +163,18 @@ export default function ContactPage() {
                     </div>
 
                     <form className="contact-form" onSubmit={handleSubmit}>
-                      <div className="contact-form-row">
-                        <label className="contact-field-group">
-                          <span className="contact-field-label">Your Name *</span>
-                          <input
-                            type="text"
-                            name="name"
-                            required
-                            placeholder="e.g. Priya Sharma"
-                            value={formData.name}
-                            onChange={handleChange}
-                            className="contact-input"
-                          />
-                        </label>
-
-                        <label className="contact-field-group">
-                          <span className="contact-field-label">Phone / WhatsApp Number *</span>
-                          <input
-                            type="tel"
-                            name="phone"
-                            required
-                            placeholder="e.g. +91 98765 43210"
-                            value={formData.phone}
-                            onChange={handleChange}
-                            className="contact-input"
-                          />
-                        </label>
-                      </div>
+                      <label className="contact-field-group">
+                        <span className="contact-field-label">Your Name *</span>
+                        <input
+                          type="text"
+                          name="name"
+                          required
+                          autoComplete="name"
+                          value={formData.name}
+                          onChange={handleChange}
+                          className="contact-input"
+                        />
+                      </label>
 
                       <label className="contact-field-group">
                         <span className="contact-field-label">Email Address *</span>
@@ -234,7 +182,7 @@ export default function ContactPage() {
                           type="email"
                           name="email"
                           required
-                          placeholder="e.g. priya@example.com"
+                          autoComplete="email"
                           value={formData.email}
                           onChange={handleChange}
                           className="contact-input"
@@ -258,7 +206,7 @@ export default function ContactPage() {
                             <option value="Type 2 Diabetes / Pre-diabetes">Type 2 Diabetes / Pre-diabetes</option>
                             <option value="PCOS / Hormonal Health">PCOS / Hormonal Health</option>
                             <option value="Sustainable Weight Management">Sustainable Weight Management</option>
-                            <option value="Other Clinical Nutrition Query">Other Clinical Nutrition Query</option>
+                            <option value="Other Nutrition Query">Other Nutrition Query</option>
                           </select>
                         </label>
 
@@ -271,8 +219,7 @@ export default function ContactPage() {
                             className="contact-select"
                           >
                             <option value="Online Video Call">Online Video Call (Zoom / Google Meet)</option>
-                            <option value="In-Clinic Visit (Chennai)">In-Clinic Visit (Guindy, Chennai)</option>
-                            <option value="WhatsApp Messaging">WhatsApp Messaging</option>
+                            <option value="Email">Email</option>
                           </select>
                         </label>
                       </div>
@@ -304,8 +251,8 @@ export default function ContactPage() {
                       {status === 'error' && (
                         <p role="alert" style={{ color: '#b42318', fontSize: '0.9rem', margin: 0 }}>
                           {errorMsg}{' '}
-                          <a href={inquiryWaUrl} target="_blank" rel="noopener noreferrer">
-                            Send via WhatsApp instead
+                          <a href={inquiryEmailUrl}>
+                            Open an email draft
                           </a>
                         </p>
                       )}

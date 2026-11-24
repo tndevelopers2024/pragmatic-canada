@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useParams, Link, Navigate } from 'react-router-dom'
 import {
+  Mail,
   CheckCircle2,
   ArrowRight,
   Activity,
@@ -11,13 +12,11 @@ import {
 import { useSeo } from '../components/Seo'
 import Section from '../components/Section'
 import CtaBand from '../components/CtaBand'
-import WhatsAppIcon from '../components/WhatsAppIcon'
 import { useBook } from '../context/bookContext'
-import { wa } from '../data/site'
+import { emailLink } from '../data/site'
 import {
   SUB_PAGES_DATA,
-  THREE_PHASE_ROADMAP,
-  PROGRAMS
+  THREE_PHASE_ROADMAP
 } from '../data/gutHealthData'
 
 export default function GutConditionPage({ conditionSlug }) {
@@ -33,10 +32,6 @@ export default function GutConditionPage({ conditionSlug }) {
   if (!condition) {
     return <Navigate to="/gut-health" replace />
   }
-
-  // Find the recommended program tier
-  const recommendedProgram =
-    PROGRAMS.find((p) => p.id === condition.recommendedTier) || PROGRAMS[1]
 
   // Get sibling conditions for cross-navigation
   const siblingSlugs = Object.keys(SUB_PAGES_DATA).filter((s) => s !== slug)
@@ -80,13 +75,11 @@ export default function GutConditionPage({ conditionSlug }) {
                 </Link>
 
                 <a
-                  href={wa(`Hi Meenu, I want to discuss a clinical plan for ${condition.title}.`)}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={emailLink(`Hi Meenu, I want to discuss a clinical plan for ${condition.title}.`)}
                   className="gut-hero-wa-btn"
                 >
-                  <WhatsAppIcon size={18} />
-                  <span>WhatsApp Meenu</span>
+                  <Mail size={18} aria-hidden="true" />
+                  <span>Email Meenu</span>
                 </a>
               </div>
 
@@ -122,13 +115,13 @@ export default function GutConditionPage({ conditionSlug }) {
         </div>
       </header>
 
-      {/* 2. ROOT CAUSES BREAKDOWN */}
+      {/* 2. FACTORS INFLUENCING DIGESTIVE COMFORT */}
       <Section width="wide" bg="base" className="condition-root-causes-section">
         <div className="gut-section-header">
-          <span className="gut-sec-eyebrow">CLINICAL ETIOLOGY</span>
-          <h2 className="gut-sec-title">What Is Actually Driving Your Symptoms?</h2>
+          <span className="gut-sec-eyebrow">DIGESTIVE WELLNESS</span>
+          <h2 className="gut-sec-title">Factors That Can Affect Digestive Comfort</h2>
           <p className="gut-sec-subtitle">
-            Digestive distress isn't random. Understanding the underlying biochemical and motility factors is the first step toward lasting healing.
+            Several factors may affect digestive comfort. Discuss persistent symptoms with a qualified healthcare professional.
           </p>
         </div>
 
@@ -147,7 +140,7 @@ export default function GutConditionPage({ conditionSlug }) {
       <Section width="wide" bg="alt" className="condition-protocol-section">
         <div className="gut-section-header">
           <span className="gut-sec-eyebrow">EVIDENCE-BASED NUTRITION</span>
-          <h2 className="gut-sec-title">The Food-First Clinical Protocol</h2>
+          <h2 className="gut-sec-title">Food-First Nutrition Guidance</h2>
           <p className="gut-sec-subtitle">
             We modify your home cooking methods, spice ratios, and meal timing to soothe your gut while keeping meals satisfying and culturally familiar.
           </p>
@@ -189,63 +182,15 @@ export default function GutConditionPage({ conditionSlug }) {
         </div>
       </Section>
 
-      {/* 5. RECOMMENDED PROGRAM PACKAGE */}
-      <Section width="wide" bg="alt" className="condition-recommended-package-section">
-        <div className="gut-section-header">
-          <span className="gut-sec-eyebrow">RECOMMENDED PROTOCOL</span>
-          <h2 className="gut-sec-title">Recommended Clinical Program For This Condition</h2>
-          <p className="gut-sec-subtitle">
-            Based on clinical timelines for gut mucosal repair and symptom resolution, here is our targeted care package.
-          </p>
-        </div>
-
-        <div className="condition-package-card-wrap">
-          <div className="condition-package-card">
-            <div className="package-card-left">
-              <span className="package-tier-badge">{recommendedProgram.badge || 'RECOMMENDED CLINICAL PROGRAM'}</span>
-              <h3 className="package-title">{recommendedProgram.title}</h3>
-              <p className="package-ideal">
-                <strong>Designed for:</strong> {recommendedProgram.idealFor}
-              </p>
-
-              <div className="package-features-block">
-                <strong>Program Inclusions:</strong>
-                <ul>
-                  {recommendedProgram.features.map((f, i) => (
-                    <li key={i}>
-                      <CheckCircle2 size={16} className="feature-check" />
-                      <span>{f}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-            <div className="package-card-right">
-              <div className="package-price-tag">
-                <span className="tag-currency">{recommendedProgram.currency}</span>
-                <span className="tag-amount">{recommendedProgram.price}</span>
-                <span className="tag-duration">{recommendedProgram.duration}</span>
-              </div>
-
-              <button
-                type="button"
-                className="clinical-btn-primary w-full"
-                onClick={openBook}
-              >
-                <span>Book Free Discovery Call</span>
-                <ArrowRight size={16} />
-              </button>
-
-              <p className="package-note">
-                Need a different program? Explore all our{' '}
-                <Link to="/gut-health#pricing" className="text-leaf underline">
-                  Gut Health Programs
-                </Link>
-                .
-              </p>
-            </div>
-          </div>
+      <Section id="digestive-programmes" width="wide" bg="alt" title="Explore Digestive Wellness Programmes">
+        <div className="condition-programme-actions">
+          <Link to="/gut-health#pricing" className="clinical-btn-primary">
+            <span>View Programmes &amp; Pricing</span>
+            <ArrowRight size={16} aria-hidden="true" />
+          </Link>
+          <button type="button" className="gut-hero-secondary-btn" onClick={openBook}>
+            Book Free Discovery Call
+          </button>
         </div>
       </Section>
 
@@ -329,8 +274,8 @@ export default function GutConditionPage({ conditionSlug }) {
         headlineHighlight="Book Your Discovery Call."
         text="Speak directly with Meenu Balaji to review your symptoms and get a clear, clinical roadmap tailored to your body and lifestyle."
         primaryCtaText="Book Free 10-Min Discovery Call"
-        secondaryCtaText="Chat on WhatsApp"
-        trustStatement="Evidence-Led Nutrition • Chennai Clinic & Global Online"
+        secondaryCtaText="Email Meenu"
+        trustStatement="Evidence-Led Nutrition • Based in Vancouver, BC • Online Consultations"
       />
     </div>
   )

@@ -1,7 +1,6 @@
 import { useState } from 'react'
-import { Plus, ArrowRight } from 'lucide-react'
-import WhatsAppIcon from './WhatsAppIcon'
-import { FAQ, wa } from '../data/site'
+import { Mail, Plus, ArrowRight } from 'lucide-react'
+import { FAQ, emailLink } from '../data/site'
 import Section from './Section'
 
 export default function Faq({
@@ -44,15 +43,13 @@ export default function Faq({
 
           <div className="faq-support-card">
             <h4>Have a specific medical or dietary question?</h4>
-            <p>Send a note directly to Meenu on WhatsApp to ask a question.</p>
+            <p>Send a note directly to Meenu by email.</p>
             <a
               className="btn-editorial-text btn-no-underline"
-              href={wa('Hi Meenu, I have a question about your gut health & sports nutrition consultations.')}
-              target="_blank"
-              rel="noreferrer"
+              href={emailLink('Hi Meenu, I have a question about your gut health & sports nutrition consultations.')}
             >
-              <WhatsAppIcon size={16} />
-              <span>Ask Meenu on WhatsApp</span>
+              <Mail size={16} aria-hidden="true" />
+              <span>Email Meenu</span>
               <ArrowRight size={14} strokeWidth={2.25} aria-hidden="true" />
             </a>
           </div>

@@ -118,7 +118,7 @@ export default function ProfessionalCredentials() {
             <div className="credentials-image-frame">
               <img
                 src={credentialsVisual}
-                alt="Clinical nutrition textbooks, peer-reviewed journals, and health dashboard"
+                alt="Nutrition textbooks, peer-reviewed journals, and health dashboard"
                 className="credentials-image"
                 loading="lazy"
               />
@@ -136,7 +136,7 @@ export default function ProfessionalCredentials() {
                 <ShieldCheck size={18} className="badge-icon-gold" />
                 <div>
                   <strong>Harvard CME &amp; ISSA Certified</strong>
-                  <span>Evidence-Based Clinical Practice</span>
+                  <span>Evidence-Informed Nutrition Practice</span>
                 </div>
               </div>
             </div>

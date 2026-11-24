@@ -16,7 +16,7 @@ const clientStories = [
   { category: 'High Cholesterol · Delhi', outcome: 'Cholesterol normal. Pre-diabetes reversed. 3 months.', quote: 'My cholesterol was high and I was pre-diabetic. After changing my diet, cholesterol reduced and I reversed the pre-diabetic change.', name: 'Payal', role: 'Delhi · Metabolic Health' },
   { category: 'Fatty Liver · Kolkata', outcome: 'Fatty liver resolved. “I’m glad I found Meenu.”', quote: "I do not have fatty liver anymore. She helped with diet and her recipes are tasty too — I didn't feel like I was on a diet at all.", name: 'Atul', role: 'Kolkata · Fatty Liver' },
   { category: 'Weight Loss · Chennai', outcome: '14 kg lost in 12 weeks — eating out every day.', quote: 'I had to eat out every day, but she gave me helpful tips with simple homemade foods. I would recommend Meenu to anyone who wants to lose weight.', name: 'Ankit', role: 'Chennai · Media Design' },
-  { category: 'Gut & Acidity · Chennai', outcome: 'Severe acidity resolved in 3 months. Feel so much lighter.', quote: "It was a great relief to know I don't have to give up on any food. The changes were minimal and easy. Worth every rupee.", name: 'Shoba', role: 'Chennai · Gut Recovery Plan' }
+  { category: 'Gut & Acidity · Chennai', outcome: 'Severe acidity resolved in 3 months. Feel so much lighter.', quote: "It was a great relief to know I don't have to give up on any food. The changes were minimal and easy.", name: 'Shoba', role: 'Chennai · Gut Recovery Plan' }
 ]
 const features = [
   ...Array.from({ length: 5 }, (_, i) => ({ title: s[3].lines[i * 2].text, description: s[3].lines[i * 2 + 1].text })),
@@ -48,7 +48,7 @@ function DiabetesResults() {
       </ul>
       <div className="dn-results-stats" aria-label="Practice statistics">
         <div><strong>4500+</strong><span>Clients across India &amp; abroad</span></div>
-        <div><strong>14+</strong><span>Years of clinical nutrition practice</span></div>
+        <div><strong>14+</strong><span>Years of nutrition practice</span></div>
         <div><strong>98%</strong><span>Client-reported success rate</span></div>
         <div><strong>3+</strong><span>Countries with active clients</span></div>
       </div>
@@ -100,7 +100,7 @@ export default function DiabetesPage() {
       <p className="dn-related-note">{s[11].lines[13].text}</p>
     </Chapter>
     <Chapter title={s[12].title} tinted>
-      <div className="cn-expert"><img src={meenuPhoto} alt="Meenu Balaji, clinical nutritionist" width="480" height="600" loading="lazy" /><div><h3>{s[5].lines[5].text}</h3><p>{s[5].lines[6].text}</p><p>{s[12].lines[0].text}</p><Checklist lines={s[12].lines.slice(1, 10)} /><div className="dn-reading-notes"><Paragraphs lines={s[12].lines.slice(10)} /></div></div></div>
+      <div className="cn-expert"><img src={meenuPhoto} alt="Meenu Balaji, nutritionist" width="480" height="600" loading="lazy" /><div><h3>{s[5].lines[5].text}</h3><p>{s[5].lines[6].text}</p><p>{s[12].lines[0].text}</p><Checklist lines={s[12].lines.slice(1, 10)} /><div className="dn-reading-notes"><Paragraphs lines={s[12].lines.slice(10)} /></div></div></div>
       <div className="cn-consultation"><div><h3>{s[6].title}</h3><p>{s[6].lines[0].text}</p></div><BookButton text={s[6].lines[1].text} /></div>
     </Chapter>
     <FaqChapter document={document} prefix="dn" />

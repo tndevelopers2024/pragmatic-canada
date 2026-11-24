@@ -8,11 +8,15 @@ import WhyPragmatic from '../components/WhyPragmatic'
 import GutAssessmentSection from '../components/GutAssessmentSection'
 import Faq from '../components/Faq'
 import CtaBand from '../components/CtaBand'
+import { RESULTS } from '../data/site'
+
+const HOMEPAGE_TESTIMONIAL_CATEGORIES = ['All', 'Gut Health', 'Sports Nutrition', 'Weight Loss']
+const HOMEPAGE_TESTIMONIALS = RESULTS.filter((item) => HOMEPAGE_TESTIMONIAL_CATEGORIES.includes(item.t))
 
 export default function Home() {
   useSeo(
-    'Best Online Nutritionist in India for Gut Health & Sports Nutrition | Meenu Balaji',
-    'Clinical nutritionist, 14+ years across India, UK & NZ. Evidence-based care for IBS, bloating and digestion, plus performance nutrition for teen and elite athletes.'
+    'Gut Health & Sports Nutrition in Vancouver, BC | Meenu Balaji',
+    'Pragmatic Nutrition is based in Vancouver, BC. Meenu Balaji, M.H.Sc., offers nutrition support for digestive wellness, athletic performance and everyday health.'
   )
 
   return (
@@ -27,7 +31,10 @@ export default function Home() {
       <CoreAreas />
 
       {/* 4. Social Proof: Champions & Elite Athletes (Performance That Speaks) */}
-      <Champions ctaButtonText="Book A Free Discovery Call" />
+      <Champions
+        description="Practical performance nutrition informed by experience supporting competitive athletes across different stages of training and competition."
+        ctaButtonText="Book a Sports Nutrition Consultation"
+      />
 
       {/* 5. Clinical Philosophy: The Pragmatic Approach */}
       <WhyPragmatic />
@@ -40,7 +47,13 @@ export default function Home() {
       <GutAssessmentSection />
 
       {/* 9. Social Proof: Verified Patient Clinical Outcomes */}
-      <ResultsFilter eyebrow="REAL CLIENTS REAL OUTCOMES" heading="What People Say" headingHighlight="About Working with Meenu" />
+      <ResultsFilter
+        eyebrow="REAL CLIENTS REAL OUTCOMES"
+        heading="What People Say"
+        headingHighlight="About Working with Meenu"
+        categories={HOMEPAGE_TESTIMONIAL_CATEGORIES}
+        items={HOMEPAGE_TESTIMONIALS}
+      />
 
       {/* 11. FAQ: Common Inquiries & Clarity */}
       <Faq tight />
@@ -52,7 +65,7 @@ export default function Home() {
         headlineHighlight="Built Around You."
         text="Personalised care, evidence-led protocols, and expert guidance designed around your goals."
         primaryCtaText="Book Your Free Discovery Call"
-        secondaryCtaText="Chat on WhatsApp"
+        secondaryCtaText="Email Meenu"
         trustStatement="Personalised care • Evidence-led • Available globally"
       />
     </>

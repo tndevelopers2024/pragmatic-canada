@@ -111,7 +111,7 @@ export default function ChildNutritionPage() {
             <span className="cn-eyebrow">SPECIALIZED CARE</span>
             <h2>ADHD Nutrition for Children &amp; Adolescents</h2>
             <p>
-              Looking for dedicated nutrition support for focus, mood, sensory eating, and appetite challenges related to ADHD? We provide root-cause, evidence-based nutrition strategies tailored to Indian family routines and school schedules.
+              Looking for dedicated nutrition support for focus, mood, sensory eating, and appetite challenges related to ADHD? We provide personalised, evidence-informed nutrition strategies tailored to Indian family routines and school schedules.
             </p>
             <div className="cn-adhd-banner-actions">
               <Link to="/more-care/adhd-nutrition" className="btn btn-primary">
@@ -136,8 +136,6 @@ export default function ChildNutritionPage() {
     <Chapter title="More Care" className="cn-related">
       <nav aria-label="Other nutrition services">
         <Link to="/more-care/adhd-nutrition">ADHD Nutrition<ArrowRight size={16} aria-hidden="true" /></Link>
-        <Link to="/more-care/diabetes">Diabetes<ArrowRight size={16} aria-hidden="true" /></Link>
-        <Link to="/more-care/pcos">PCOS<ArrowRight size={16} aria-hidden="true" /></Link>
         <Link to="/more-care/weight-loss">Weight Loss<ArrowRight size={16} aria-hidden="true" /></Link>
       </nav>
     </Chapter>

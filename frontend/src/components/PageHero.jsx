@@ -1,5 +1,6 @@
 import { Link, useLocation } from 'react-router-dom'
 import {
+  Mail,
   Activity,
   ArrowRight,
   Award,
@@ -14,9 +15,8 @@ import {
   Trophy,
   Utensils
 } from 'lucide-react'
-import WhatsAppIcon from './WhatsAppIcon'
 import { useBook } from '../context/bookContext'
-import { wa } from '../data/site'
+import { emailLink } from '../data/site'
 import { resolvePageHero } from '../data/pageHeroes'
 
 const ICON_MAP = {
@@ -47,8 +47,8 @@ export default function PageHero({
   breadcrumb,
   primaryCta,
   secondaryCta,
-  waMessage,
-  waLabel = 'WhatsApp Meenu',
+  emailMessage,
+  emailLabel = 'Email Meenu',
   trustItems,
   image,
   media,
@@ -74,7 +74,7 @@ export default function PageHero({
     config?.badge ||
     (typeof resolvedTitle === 'string'
       ? resolvedTitle.split(':')[0].toUpperCase()
-      : 'PRAGMATIC CLINICAL NUTRITION')
+      : 'PRAGMATIC NUTRITION')
   const resolvedBreadcrumb =
     breadcrumb ||
     config?.breadcrumb ||
@@ -95,9 +95,9 @@ export default function PageHero({
 
   const SecondaryIcon = ICON_MAP[resolvedSecondary.icon] || Activity
 
-  const resolvedWaMessage =
-    waMessage ||
-    config?.waMessage ||
+  const resolvedEmailMessage =
+    emailMessage ||
+    config?.emailMessage ||
     `Hi Meenu, I would like to discuss ${typeof resolvedTitle === 'string' ? resolvedTitle.split(':')[0] : 'a personalised nutrition plan'}.`
 
   const resolvedTrustItems =
@@ -118,13 +118,13 @@ export default function PageHero({
   const resolvedImageAlt =
     imageAlt ||
     config?.imageAlt ||
-    (typeof resolvedTitle === 'string' ? resolvedTitle : 'Pragmatic Clinical Nutrition')
+    (typeof resolvedTitle === 'string' ? resolvedTitle : 'Pragmatic Nutrition')
 
   const resolvedImageCaption =
     imageCaption ||
     config?.imageCaption ||
     resolvedTrustItems[1] ||
-    'Evidence-Based Clinical Nutrition'
+    'Evidence-Based Nutrition'
 
   const resolvedImagePosition = imagePosition || config?.imagePosition || 'center center'
 
@@ -183,13 +183,11 @@ export default function PageHero({
               </Link>
 
               <a
-                href={wa(resolvedWaMessage)}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={emailLink(resolvedEmailMessage)}
                 className="gut-hero-wa-btn"
               >
-                <WhatsAppIcon size={18} />
-                <span>{waLabel}</span>
+                <Mail size={18} aria-hidden="true" />
+                <span>{emailLabel}</span>
               </a>
             </div>
 

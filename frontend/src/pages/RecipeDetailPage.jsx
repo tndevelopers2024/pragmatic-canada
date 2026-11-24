@@ -51,7 +51,7 @@ export default function RecipeDetailPage() {
           to: '/gut-health-recipes',
           icon: 'Utensils'
         }}
-        waMessage={`Hi Meenu, I tried the ${recipe.title} recipe and would like a personalised gut-friendly nutrition plan.`}
+        emailMessage={`Hi Meenu, I tried the ${recipe.title} recipe and would like a personalised gut-friendly nutrition plan.`}
         trustItems={[
           `Prep: ${recipe.prepTime} • Cook: ${recipe.cookTime}`,
           `Yields ${recipe.serves}`,
@@ -323,7 +323,7 @@ export default function RecipeDetailPage() {
         headlineHighlight="Tailored to Your Digestion?"
         text="Book a free discovery call with Meenu Balaji to build an Indian food-first gut recovery plan tailored to your exact symptoms."
         primaryCtaText="Book Your Free Discovery Call"
-        secondaryCtaText="Chat on WhatsApp"
+        secondaryCtaText="Email Meenu"
       />
     </div>
   )

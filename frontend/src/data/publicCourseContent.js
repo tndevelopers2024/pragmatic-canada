@@ -42,7 +42,7 @@ export const publicCourseContent = {
       }
     ],
     instructor: [
-      'Meenu Balaji is a seasoned nutritionist with a focus on child nutrition and sports nutrition. Based in India, Meenu has extensive experience working with children and athletes worldwide.',
+      'Meenu Balaji is a seasoned nutritionist with a focus on child nutrition and sports nutrition. Based in Vancouver, BC, Meenu has extensive experience working with children and athletes worldwide.',
       'In New Zealand, she developed sports nutrition plans for school kids and recreational athletes, tailoring her recommendations to their specific needs and goals. She also worked closely with parents of picky eaters, providing practical strategies to encourage healthy eating habits.',
       "Meenu continued to support families in the UK through online webinars and one-on-one sessions, offering personalized nutrition guidance and addressing unique family concerns. Her expertise in child nutrition and ability to connect with parents make her a trusted resource for families seeking to optimize their children's health and well-being."
     ],
@@ -53,7 +53,7 @@ export const publicCourseContent = {
       ],
       [
         'Is the webinar free to attend?',
-        'The original live webinar was offered free of charge, while another catalogue listing shows ₹350 for the child nutrition session. Please contact us to confirm current availability and pricing.'
+        'The original live webinar was offered free of charge, while another catalogue listing shows C$5.41 for the child nutrition session. Please contact us to confirm current availability and pricing.'
       ],
       [
         'How can I register for the webinar?',

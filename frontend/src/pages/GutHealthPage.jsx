@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
+  Mail,
   CheckCircle2,
   ArrowRight,
   ShieldCheck,
@@ -24,12 +25,13 @@ import {
 import { useSeo } from '../components/Seo'
 import Section from '../components/Section'
 import CtaBand from '../components/CtaBand'
-import WhatsAppIcon from '../components/WhatsAppIcon'
+import GutAssessmentSection from '../components/GutAssessmentSection'
+import ProgrammeCards from '../components/ProgrammeCards'
 import { useBook } from '../context/bookContext'
-import { wa } from '../data/site'
+import { emailLink } from '../data/site'
 import {
   GUT_HERO,
-  PROGRAMS,
+  DIGESTIVE_WELLNESS_PROGRAMMES,
   EIGHT_PILLARS,
   CLINICAL_DIFFERENTIATORS,
   WHO_IS_THIS_FOR,
@@ -50,8 +52,8 @@ const ICON_MAP = {
 
 export default function GutHealthPage() {
   useSeo(
-    'Best Gut Health Nutritionist in India | Meenu Balaji, M.H.Sc',
-    'Clinical gut health nutritionist with 14+ years experience. Personalised evidence-based plans for IBS, SIBO, bloating, acidity & gut healing using real Indian food.'
+    'Gut Health Nutrition in Vancouver, BC | Meenu Balaji, M.H.Sc.',
+    'Gut health nutritionist with 14+ years experience. Personalised evidence-based plans for IBS, SIBO, bloating, acidity & gut healing using real Indian food.'
   )
 
   const openBook = useBook()
@@ -98,14 +100,12 @@ export default function GutHealthPage() {
                 </Link>
 
                 <a
-                  href={wa('Hi Meenu, I would like to consult with you regarding gut health.')}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={emailLink('Hi Meenu, I would like to consult with you regarding gut health.')}
                   className="gut-hero-wa-btn"
-                  aria-label="Chat on WhatsApp with Meenu Balaji"
+                  aria-label="Email Meenu Balaji"
                 >
-                  <WhatsAppIcon size={18} />
-                  <span>WhatsApp</span>
+                  <Mail size={18} aria-hidden="true" />
+                  <span>Email Meenu</span>
                 </a>
               </div>
 
@@ -195,16 +195,18 @@ export default function GutHealthPage() {
         </div>
       </header>
 
+      <GutAssessmentSection />
+
       {/* 3. WHO IS THIS GUT HEALTH PROGRAM FOR? */}
       <Section width="wide" bg="base" className="gut-overview-section" id="who-it-is-for">
         <div className="gut-section-header">
-          <span className="gut-sec-eyebrow">CLINICAL GUT RESTORATION</span>
+          <span className="gut-sec-eyebrow">DIGESTIVE WELLNESS</span>
           <h2 className="gut-sec-title">Who Is This Gut Health Program For?</h2>
         </div>
 
         <div className="gut-lead-box">
           <p className="lead gut-lead-text">
-            Persistent bloating, IBS-type symptoms, SIBO, acid reflux, constipation, diarrhoea, and food intolerances can feel overwhelming, especially after trying multiple diets, supplements, or quick-fix remedies. The problem is rarely a lack of willpower. It is almost always a lack of clarity about what is actually driving your gut issues.
+            Persistent bloating, IBS-type symptoms, SIBO, acid reflux, constipation, diarrhoea, and food intolerances can feel overwhelming, especially after trying multiple diets, supplements, or quick-fix remedies. A nutrition consultation can help you review your eating patterns and discuss practical next steps.
           </p>
         </div>
 
@@ -218,7 +220,7 @@ export default function GutHealthPage() {
             </div>
             <h3 className="approach-card-title">Holistic, Behaviour-First Approach</h3>
             <p className="approach-card-desc">
-              At Pragmatic Nutrition, we take a holistic, behaviour-first approach. Rather than prescribing a generic diet chart, we focus on understanding why your digestion reacts the way it does, and design practical strategies that fit real life, including your work schedule, family routine, and Indian eating habits.
+              At Pragmatic Nutrition, we take a holistic, behaviour-first approach. We consider your digestive comfort, food preferences, work schedule and family routines when developing practical nutrition strategies.
             </p>
           </div>
 
@@ -229,9 +231,9 @@ export default function GutHealthPage() {
               </div>
               <span className="approach-badge">TARGETED SCIENCE</span>
             </div>
-            <h3 className="approach-card-title">Advanced Gut Testing & Targeted Support</h3>
+            <h3 className="approach-card-title">Review of Existing Reports</h3>
             <p className="approach-card-desc">
-              When clinically appropriate, we use advanced gut testing including GI-MAP, stool microbiome analysis, and SIBO breath testing to identify root causes with precision. Targeted supplement and probiotic support is used selectively, reviewed regularly, and never recommended as a default. All nutrition strategies are adapted to Indian food culture, alongside lifestyle and stress-gut modulation tools that support long-term healing.
+              Where appropriate, Meenu can review relevant existing reports as part of a nutrition consultation. Guidance focuses on eating patterns, food tolerance and dietary adequacy.
             </p>
           </div>
 
@@ -244,7 +246,7 @@ export default function GutHealthPage() {
             </div>
             <h3 className="approach-card-title">Online & In-Clinic Consultations</h3>
             <p className="approach-card-desc">
-              Online consultations are available across India and internationally for clients in the USA, UK, Australia, and the Middle East. In-person appointments are available at our Chennai clinic.
+              Pragmatic Nutrition is based in Vancouver, BC. Consultations are available online.
             </p>
           </div>
         </div>
@@ -257,7 +259,7 @@ export default function GutHealthPage() {
             </div>
             <h3 className="method-card-title">Why This Program Works</h3>
             <p className="method-card-desc">
-              Every program follows a structured three-phase journey: Reset, Restore, and Rebuild, so your gut has time to heal progressively rather than being overwhelmed all at once. We use a hybrid model combining online and in-clinic support, lab test interpretation with data-backed tracking, gut-friendly Indian meal plans, and behaviour-based guidance that delivers sustainable results within weeks, not months of guesswork.
+              Every program follows a structured three-phase journey: Reset, Restore, and Rebuild, so your gut has time to heal progressively rather than being overwhelmed all at once. We use a hybrid model combining online support, lab test interpretation with data-backed tracking, gut-friendly Indian meal plans, and behaviour-based guidance that delivers sustainable results within weeks, not months of guesswork.
             </p>
             <div className="method-phases-pills">
               <div className="method-phase-pill">
@@ -277,36 +279,29 @@ export default function GutHealthPage() {
             </div>
           </div>
 
-          {/* Every Gut Health Program Includes */}
+          {/* Shared programme inclusions */}
           <div className="gut-inclusions-card">
             <div className="method-card-badge-wrap">
               <span className="method-tag method-tag-alt">WHAT’S INCLUDED</span>
             </div>
-            <h3 className="inclusions-card-title">Every Gut Health Program Includes</h3>
-            <p className="inclusions-card-desc">
-              Each program comes with an online initial assessment via video call, a personalised gut health plan with recipes, follow-up support over WhatsApp or email, ongoing symptom tracking with plan adjustments, and evidence-driven nutrition guidance rooted in digestive physiology and behavioural science.
-            </p>
+            <h3 className="inclusions-card-title">Included in Every Digestive Wellness Programme</h3>
             
             <div className="inclusions-pill-grid">
               <div className="inclusion-item">
                 <CheckCircle2 size={16} className="inclusion-check" />
-                <span>Online initial assessment via video call</span>
+                <span>40-minute initial video consultation</span>
               </div>
               <div className="inclusion-item">
                 <CheckCircle2 size={16} className="inclusion-check" />
-                <span>Personalised gut health plan with recipes</span>
+                <span>15-minute video review every 10 days</span>
               </div>
               <div className="inclusion-item">
                 <CheckCircle2 size={16} className="inclusion-check" />
-                <span>Follow-up support over WhatsApp or email</span>
+                <span>Personalised dietary guidance</span>
               </div>
               <div className="inclusion-item">
                 <CheckCircle2 size={16} className="inclusion-check" />
-                <span>Ongoing symptom tracking with plan adjustments</span>
-              </div>
-              <div className="inclusion-item">
-                <CheckCircle2 size={16} className="inclusion-check" />
-                <span>Evidence-driven nutrition guidance rooted in digestive physiology & behavioural science</span>
+                <span>WhatsApp support when required</span>
               </div>
             </div>
           </div>
@@ -316,68 +311,12 @@ export default function GutHealthPage() {
       {/* 7. PROGRAMS & PRICING */}
       <Section width="wide" bg="white" className="gut-programs-section" id="pricing">
         <div className="gut-section-header">
-          <span className="gut-sec-eyebrow">TRANSPARENT CLINICAL CARE</span>
-          <h2 className="gut-sec-title">Personalized Gut Health Programs & Pricing</h2>
-          <p className="gut-sec-subtitle">
-            Each program includes an initial video assessment, a personalised gut health plan with recipes, follow-up support and symptom tracking. Review frequency varies by plan.
-          </p>
+          <h2 className="gut-sec-title">Digestive Wellness Programmes</h2>
         </div>
 
-        <div className="gut-programs-grid">
-          {PROGRAMS.map((prog) => (
-            <div
-              key={prog.id}
-              className={`gut-program-card ${prog.popular ? 'popular-card' : ''}`}
-            >
-              {prog.badge && (
-                <div className="program-badge-wrap">
-                  <span className="program-badge">{prog.badge}</span>
-                </div>
-              )}
-
-              <h3 className="program-title">{prog.title}</h3>
-              <p className="program-ideal-text">
-                <strong>Target:</strong> {prog.idealFor}
-              </p>
-
-              <div className="program-price-box">
-                <span className="price-currency">{prog.currency}</span>
-                <span className="price-number">{prog.price}</span>
-                {prog.priceSub && <span className="price-sub">{prog.priceSub}</span>}
-                <span className="price-duration">{prog.duration}</span>
-              </div>
-
-              <div className="program-features-list">
-                <strong className="features-head">What is included:</strong>
-                <ul>
-                  {prog.features.map((feat, idx) => (
-                    <li key={idx}>
-                      <CheckCircle2 size={16} className="feature-check" />
-                      <span>{feat}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <div className="program-action">
-                <button
-                  type="button"
-                  className={`program-select-btn ${prog.popular ? 'btn-popular' : ''}`}
-                  onClick={openBook}
-                >
-                  <span>{prog.ctaText}</span>
-                  <ArrowRight size={16} />
-                </button>
-              </div>
-            </div>
-          ))}
-        </div>
+        <ProgrammeCards programmes={DIGESTIVE_WELLNESS_PROGRAMMES} />
 
         <div className="gut-pricing-footnote">
-          <p>
-            * Prices apply to online consultations across India. In-person consultation fees at our Chennai clinic differ.
-            Overseas clients: personalised nutrition plans start from USD $99 per month.
-          </p>
           <p className="disclaimer-subtext">
             These programs provide nutrition and health coaching support and do not replace medical advice. Please consult your physician for medical conditions or medication changes.
           </p>
@@ -385,7 +324,7 @@ export default function GutHealthPage() {
 
         <div className="gut-pricing-subnote">
           <h4 className="subnote-heading">Best Gut Health Programs</h4>
-          <p>Online consultations are available in Chennai, across India, and internationally. International clients are supported through health coaching–based programs.</p>
+          <p>Pragmatic Nutrition is based in Vancouver, BC and offers online consultations. International clients are supported through health coaching–based programs.</p>
         </div>
       </Section>
 
@@ -427,7 +366,7 @@ export default function GutHealthPage() {
               <MessageCircle size={22} className="pillar-icon" />
             </div>
             <h3 className="pillar-title">Ongoing Online Support</h3>
-            <p className="pillar-desc">Stay supported between consultations through email or WhatsApp for guidance, clarification, and timely course-correction when symptoms or questions arise.</p>
+            <p className="pillar-desc">Stay supported between consultations by email for guidance, clarification, and timely course-correction when symptoms or questions arise.</p>
           </article>
           <article className="gut-pillar-card">
             <div className="pillar-icon-box">
@@ -465,7 +404,7 @@ export default function GutHealthPage() {
         <div className="differentiators-card">
           <div className="diff-header">
             <span className="gut-sec-eyebrow">CLINICAL EXCELLENCE</span>
-            <h2 className="diff-title">What makes someone the best gut health nutritionist in India?</h2>
+            <h2 className="diff-title">What to look for in a gut health nutritionist</h2>
             <p className="diff-lead">
               The best gut health nutritionist is someone who:
             </p>
@@ -521,10 +460,10 @@ export default function GutHealthPage() {
             </p>
 
             <p className="gut-meet-p">
-              Meenu is a trusted gut health nutritionist in Chennai with 14+ years of global experience (UK, NZ and India) and has worked with 4500+ clients. She offers personalized, evidence-based plans to help with IBS, bloating, food sensitivities, and microbiome balance.
+              Meenu is based in Vancouver, BC, with 14+ years of global experience (UK, NZ and India) and has worked with 4500+ clients. She offers personalized, evidence-based plans to help with IBS, bloating, food sensitivities, and microbiome balance.
             </p>
 
-            <p className="gut-meet-p">Available for in-person and online consultations, she supports your journey to better digestion and overall wellness.</p>
+            <p className="gut-meet-p">Through online consultations, she supports your journey to better digestion and overall wellness.</p>
             <p className="gut-meet-p">My approach combines nutrition science, digestive physiology, microbiome testing, and behavioral nutrition to create lasting, measurable improvement.</p>
 
             <div className="gut-meet-actions">
@@ -554,7 +493,7 @@ export default function GutHealthPage() {
                 <li>Peer Reviewer, European Journal of Nutrition</li>
                 <li>14+ Years Global Practice (India, UK, NZ)</li>
                 <li>4,500+ clients</li>
-                <li>Chennai Clinic (Guindy / OMR) + Global Online</li>
+                <li>Vancouver, BC • Online consultations</li>
               </ul>
             </div>
           </div>
@@ -601,7 +540,7 @@ export default function GutHealthPage() {
           <span className="gut-sec-eyebrow">COMMON QUESTIONS</span>
           <h2 className="gut-sec-title">Frequently Asked Questions</h2>
           <p className="gut-sec-subtitle">
-            Clear answers regarding our gut health consultations, in-person clinic visits, testing, and food protocols.
+            Clear answers regarding our online gut health consultations, testing, and food protocols.
           </p>
         </div>
 
@@ -640,7 +579,7 @@ export default function GutHealthPage() {
       <Section width="wide" bg="base" className="gut-disclaimer-section">
         <div className="gut-disclaimer-box">
           <h3 className="disclaimer-title">Medical Disclaimer</h3>
-          <p>The guidance and content provided by Pragmatic Nutrition are intended for general educational and wellness purposes only. While Meenu Balaji is a qualified nutritionist practicing in India, these services are not a substitute for medical care, diagnosis, or treatment in any country.</p>
+          <p>The guidance and content provided by Pragmatic Nutrition are intended for general educational and wellness purposes only. These services are not a substitute for medical care, diagnosis, or treatment in any country.</p>
           <p>If you have any pre-existing medical conditions or are under medical treatment, please consult your doctor, registered dietitian, or a licensed healthcare provider in your country before starting any nutrition or wellness program.</p>
         </div>
       </Section>
@@ -649,11 +588,11 @@ export default function GutHealthPage() {
       <CtaBand
         eyebrow="TAKE THE FIRST STEP"
         headline="Ready to End Chronic Gut Discomfort?"
-        headlineHighlight="Start With Real Clinical Care."
-        text="Book a free 10-minute discovery call with Meenu Balaji to map your symptoms and understand the right protocol for your digestive recovery."
+        headlineHighlight="Start With Personalised Nutrition."
+        text="Book a free discovery call with Meenu Balaji to discuss your nutrition goals and available support."
         primaryCtaText="Book Your Free Discovery Call"
-        secondaryCtaText="Chat on WhatsApp"
-        trustStatement="Available at Chennai Clinic & Online Across India and Globally"
+        secondaryCtaText="Email Meenu"
+        trustStatement="Based in Vancouver, BC • Online consultations"
       />
     </div>
   )

@@ -23,7 +23,7 @@ export default function MeetMeenu({ profile, variant }) {
           <div className="meenu-portrait-frame">
             <Photo
               src={meenuPhoto}
-              label="Meenu Balaji - Registered Clinical Nutritionist"
+              label="Meenu Balaji - Nutritionist"
               className="meenu-photo"
               aspectRatio="4/5"
             >
@@ -54,7 +54,7 @@ export default function MeetMeenu({ profile, variant }) {
           </span>
           <h2 className="meenu-heading">
             {isHome
-              ? <>Leading Nutritionist in India for <em>Gut Health &amp; Sports Nutrition</em></>
+              ? <>Vancouver, BC Nutritionist for <em>Gut Health &amp; Sports Nutrition</em></>
               : profile
                 ? <>{profile.headingStart} <span className="nowrap-text"><em>{profile.headingEnd}</em></span></>
                 : <>Clinical Care Grounded in <span className="nowrap-text"><em>Real&#8209;Life Practice</em></span></>}
@@ -70,7 +70,7 @@ export default function MeetMeenu({ profile, variant }) {
                   Yet gut symptoms keep returning, children’s food and behaviour feel overwhelming, or training results don’t match effort.
                 </p>
                 <p className="body-meenu">
-                  I’m Meenu Balaji, a clinical nutritionist in India with 14+ years of clinical practice across gut health, child nutrition, and sports nutrition. I specialise in closing the gap between knowing and doing, using science, behaviour change, and realistic food strategies. I am a certified peer reviewer for the European Journal of Nutrition and hold ICAR JRF and UGC NET JRF.
+                  I’m Meenu Balaji, a nutritionist based in Vancouver, BC, with 14+ years of clinical practice across gut health, child nutrition, and sports nutrition. I specialise in closing the gap between knowing and doing, using science, behaviour change, and realistic food strategies. I am a certified peer reviewer for the European Journal of Nutrition and hold ICAR JRF and UGC NET JRF.
                 </p>
                 <p className="body-meenu">
                   Pragmatic Nutrition is built for real life: non-extreme, flexible, and focused on long-term outcomes rather than quick fixes.
@@ -129,7 +129,7 @@ export default function MeetMeenu({ profile, variant }) {
           <div className="meenu-badges-grid" aria-label="Credentials and achievements">
             <div className="credential-badge">
               <CheckCircle2 size={15} strokeWidth={2.5} className="badge-bullet text-primary" />
-              <span>Registered Clinical Nutritionist (14+ Years)</span>
+              <span>14+ Years of Professional Nutrition Practice</span>
             </div>
             <div className="credential-badge">
               <CheckCircle2 size={15} strokeWidth={2.5} className="badge-bullet text-primary" />
@@ -156,7 +156,7 @@ export default function MeetMeenu({ profile, variant }) {
               <span>{profile || isHome ? 'Talk to Meenu' : 'Talk to Meenu Balaji'}</span>
               <ArrowRight size={15} strokeWidth={2.25} aria-hidden="true" />
             </button>
-            <span className="meenu-trust-note">Personal 1-on-1 consultations via Video &amp; WhatsApp</span>
+            <span className="meenu-trust-note">Personal 1-on-1 video consultations</span>
           </div>
         </div>
       </div>

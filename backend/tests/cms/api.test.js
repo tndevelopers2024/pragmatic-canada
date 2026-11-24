@@ -6,6 +6,7 @@ import { MongoMemoryServer } from 'mongodb-memory-server'
 import { app } from '../../src/app.js'
 import { closeDb, getDb } from '../../src/cms/db.js'
 import { hashPassword } from '../../src/cms/auth.js'
+import { canadianBlogPost } from '../../src/cms/content.js'
 import { BLOG_POSTS } from '../../data/blogPosts.js'
 import { readBundledPosts, migrateBundledPosts } from '../../src/cms/migration.js'
 
@@ -261,7 +262,7 @@ test('complete migration preserves source content and never overwrites existing 
     assert.equal(saved.status, 'published')
     const publicArticle = await request('posts', { admin: false, slug: source.slug })
     assert.equal(publicArticle.response.status, 200)
-    assert.equal(publicArticle.data.post.contentHtml, source.contentHtml)
+    assert.equal(publicArticle.data.post.contentHtml, canadianBlogPost(source).contentHtml)
   }
   const retained = await db.collection('posts').findOne({ slug: articles[0].slug })
   assert.equal(retained.status, 'archived')

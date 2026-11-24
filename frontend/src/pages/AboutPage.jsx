@@ -54,16 +54,16 @@ const P = ({ children }) => <p>{children}</p>
 
 const ABOUT_FAQS = [
   [
-    'Who is the best nutritionist for gut health in Chennai/India?',
+    'What should I look for in a gut health nutritionist?',
     <>
       <P>Look for a nutritionist with relevant qualifications, clinical experience, and a clear evidence-led approach to digestive health. Gut symptoms such as bloating, constipation, acidity or IBS can have different contributing factors, so a good approach should consider your symptoms, food patterns, lifestyle, health history and individual needs rather than relying on a standardised diet. It should also focus on practical changes that can be sustained in everyday life.</P>
-      <P>Meenu Balaji, M.H.Sc., has 14+ years of experience across India, the UK, and New Zealand, with an evidence-led, root-cause approach to gut health built around Indian food patterns.</P>
+      <P>Meenu Balaji, M.H.Sc., has 14+ years of experience across India, the UK, and New Zealand, with an evidence-led, personalised approach to gut health built around Indian food patterns.</P>
     </>
   ],
   [
-    'Do you offer online consultations outside India?',
+    'Do you offer online consultations?',
     <>
-      <P>Yes. Online consultations are available across India and internationally, including for clients in the UK, Canada, Australia, New Zealand, and Ireland.</P>
+      <P>Yes. Pragmatic Nutrition is based in Vancouver, BC, and offers online consultations.</P>
       <P>For international clients, sessions are delivered as health and lifestyle coaching, evidence-based guidance and behaviour change support.</P>
     </>
   ],
@@ -74,8 +74,8 @@ const ABOUT_FAQS = [
   [
     'How is your gut-health approach different from others?',
     <>
-      <P>Rather than simply removing foods, the approach considers the full picture, including digestion, symptoms, food tolerance, eating patterns, relevant investigations, and lifestyle factors that may drive persistent issues.</P>
-      <P>It is a functional approach that targets root causes such as digestion, bile flow, and microbiome balance, rather than just removing trigger foods, blending traditional Indian foods with functional nutrition science.</P>
+      <P>The approach considers digestive comfort, food tolerance, eating patterns and daily routines.</P>
+      <P>Meenu uses that information to develop practical nutrition guidance around the foods you eat.</P>
     </>
   ],
   [
@@ -105,8 +105,8 @@ const ABOUT_FAQS = [
 
 export default function AboutPage() {
   useSeo(
-    'Meenu Balaji| Gut & Sports Nutritionist | Pragmatic Nutrition, Chennai India',
-    'Meenu Balaji, M.H.Sc, is a clinical gut-health and sports-nutrition specialist in Chennai with 14+ years across India, the UK, and New Zealand. Book a free call'
+    'Meenu Balaji | Gut & Sports Nutritionist | Pragmatic Nutrition, Vancouver, BC',
+    'Meenu Balaji, M.H.Sc, is based in Vancouver, BC, with 14+ years of nutrition practice across India, the UK and New Zealand.'
   )
 
   return (

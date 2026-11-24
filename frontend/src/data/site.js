@@ -1,14 +1,14 @@
-export const WA_NUMBER = '919790425908'
-export const PHONE = '+91 75500 69612'
 export const EMAIL = 'meenu@pragmaticnutritionist.com'
-export const ADDRESS = 'Five Furlong Road, Guindy, Chennai- 600032'
+export const LOCATION = 'Vancouver, BC'
 export const HPR_ID = '99-1467-6526-4626'
 export const MAJOR_LOCATIONS = 'Chennai, Bengaluru, Hyderabad, Mumbai, Delhi NCR, Pune, Coimbatore, Kochi, Trivandrum, Madurai, Trichy, Salem, UK, Canada, Australia, New Zealand and Ireland'
 
-export const wa = (t = 'Hi Meenu, I would like to consult with you.') =>
-  `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(t)}`
+export const emailLink = (body, subject = 'Nutrition enquiry') =>
+  `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
 
 const c = (label, to, blurb) => ({ label, to, blurb })
+
+export const MORE_CARE_SLUGS = ['child-teen-nutrition', 'adhd-nutrition', 'weight-loss']
 
 // Single source of truth: drives the menu, footer, routes and placeholder pages.
 export const MENU = [
@@ -21,7 +21,7 @@ export const MENU = [
       c('IBS & Bloating', '/gut-health/ibs-bloating', 'Calm IBS and bloating with food-first plans.'),
       c('Acidity & GERD', '/gut-health/acidity-gerd', 'Reduce acidity and reflux without giving up food you love.'),
       c('Constipation & Digestion', '/gut-health/constipation-digestion', 'Get digestion regular and comfortable.'),
-      c('SIBO & Gluten Intolerance', '/gut-health/sibo-gluten-intolerance', 'Diagnosis-aware plans for SIBO and gluten issues.'),
+      c('SIBO & Gluten Intolerance', '/gut-health/sibo-gluten-intolerance', 'Personalised nutrition support for SIBO and gluten intolerance.'),
       c('Gut Health Recipes', '/gut-health-recipes', 'Dietitian-crafted gluten-free, plant-based and gut-friendly recipes.')
     ]
   },
@@ -40,9 +40,7 @@ export const MENU = [
     blurb: 'Nutrition support for specific health needs.',
     children: [
       c('Child & Teen Nutrition', '/more-care/child-teen-nutrition', 'Nutrition for growing kids, growth milestones and picky eating.'),
-      c('ADHD Nutrition for Children', '/more-care/adhd-nutrition', 'Root-cause nutrition support for children and teens with ADHD.'),
-      c('Diabetes', '/more-care/diabetes', 'Steady blood sugar with practical Indian meals.'),
-      c('PCOS', '/more-care/pcos', 'Hormone-friendly eating for PCOS.'),
+      c('ADHD Nutrition for Children', '/more-care/adhd-nutrition', 'Personalised nutrition support for children and teens with ADHD.'),
       c('Weight Loss', '/more-care/weight-loss', 'Sustainable weight loss without crash diets.')
     ]
   },
@@ -82,13 +80,13 @@ export const PAGES = [...MENU, ...EXTRA]
 
 export const HERO = {
   gut: {
-    badge: 'GUT HEALTH & CLINICAL NUTRITION',
+    badge: 'GUT HEALTH & PERSONALISED NUTRITION',
     h: 'Meenu Balaji-Best Online Nutritionist in India for Gut Health and Sports Nutrition',
     sub: 'From Gut recovery to peak performance: personalised plans built on real clinical expertise',
     p: 'No generic charts, no extreme diets. A nutrition plan built around Indian food, your symptoms, and your goals.',
     img: 'Photo: Clinical Gut Health Consultation',
     cta: 'Talk to A Nutritionist',
-    waCta: 'Whatsapp Meenu',
+    emailCta: 'Email Meenu',
     to: '/gut-health-checker'
   },
   sports: {
@@ -98,7 +96,7 @@ export const HERO = {
     p: 'Nutrition support for athletes competing at National & International events. Training nutrition, match-day fuelling, recovery, and growth-safe youth athlete protocols.',
     img: 'Photo: Elite Athlete Performance Fuelling',
     cta: 'Talk to A Nutritionist',
-    waCta: 'Whatsapp Meenu',
+    emailCta: 'Email Meenu',
     to: '/sports-nutrition'
   }
 }
@@ -133,21 +131,31 @@ export const ATHLETES = [
 export const CORE_AREAS = [
   {
     id: 'gut-health',
-    title: 'Gut Health',
-    subtitle: 'Digestive Recovery & Clinical Care',
-    desc: "Understand what's driving your symptoms and build a sustainable nutrition program. Digestive enzymes, acidity, GERD, IBS, bloating, constipation, SIBO & gluten intolerance.",
-    linkText: 'EXPLORE GUT HEALTH',
-    to: '/gut-health',
-    badge: 'ROOT-CAUSE PROTOCOLS'
+    title: 'GUT HEALTH & DIGESTIVE WELLNESS',
+    desc: 'Personalised nutrition support focused on digestive comfort, food tolerance, dietary diversity and sustainable eating patterns.',
+    topics: [
+      'Digestive wellness',
+      'Fibre and dietary diversity',
+      'Food tolerance',
+      'Gut microbiome-supportive eating',
+      'Practical dietary strategies',
+    ],
+    linkText: 'Explore Gut Health',
+    to: '/gut-health'
   },
   {
     id: 'sports-nutrition',
     title: 'Sports Nutrition',
-    subtitle: 'Youth & Elite Athletic Performance',
-    desc: 'Performance nutrition for athletes competing in national and international events. Youth athletes. Competitive athletes. Training nutrition. Recovery. Competition prep.',
-    linkText: 'EXPLORE SPORTS NUTRITION',
-    to: '/sports-nutrition',
-    badge: 'PODIUM-PROVEN'
+    desc: 'Nutrition strategies for youth and adult athletes, with attention to training demands, growth, energy availability, recovery and competition preparation.',
+    topics: [
+      'Youth and adolescent athlete nutrition',
+      'Swimming and endurance nutrition',
+      'Training fuelling',
+      'Competition preparation',
+      'Recovery and hydration',
+    ],
+    linkText: 'Explore Sports Nutrition',
+    to: '/sports-nutrition'
   }
 ]
 
@@ -191,7 +199,7 @@ export const RESULTS = [
     big: 'Acidity & severe gut issues resolved',
     metric: '12 Weeks',
     metricLabel: 'Custom Gut Protocol',
-    quote: 'Consulted Meenu for severe acidity and gut issues. She gave a tailor-made 12-week plan around my preferences, the changes were minimal but the results were remarkable. Worth every rupee.',
+    quote: 'Consulted Meenu for severe acidity and gut issues. She gave a tailor-made 12-week plan around my preferences, the changes were minimal but the results were remarkable.',
     p: 'Tailor-made 12-week gut plan, Chennai'
   },
   {
@@ -232,7 +240,7 @@ export const RESULTS = [
 export const WHY_PRAGMATIC = [
   {
     title: 'Symptom-led, not template-led',
-    desc: 'Your symptoms tell us where to start. Bloating, fatigue, irregular cycles, poor focus. We trace these back to root causes, not just manage them on the surface.'
+    desc: 'We start by listening to your concerns and learning about your food preferences and daily routines. Together, we identify practical nutrition changes that fit your life.'
   },
   {
     title: 'Behaviour coaching that actually holds',
@@ -283,7 +291,7 @@ export const STEPS = [
     'Schedule a free 15 minute video call with us.'
   ],
   [
-    'Health Assessment & Root Cause Analysis',
+    'Nutrition Assessment & Goal Setting',
     'We understand your health goals, medical history and suggest the right nutrition program for you (12/24 weeks or Annual plan).'
   ],
   [
@@ -299,7 +307,7 @@ export const FAQ = [
   ],
   [
     'Are consultations available online?',
-    'Yes. Online consultations are available across India and internationally via video calls and continuous WhatsApp check-ins.'
+    'Yes. Pragmatic Nutrition is based in Vancouver, BC and offers online consultations. Email Meenu to get in touch.'
   ],
   [
     'How soon will I see measurable results?',
@@ -343,8 +351,6 @@ export const FOOTER_NAV = [
       { label: 'Gut Health Nutrition', to: '/gut-health' },
       { label: 'Sports Nutrition', to: '/sports-nutrition' },
       { label: 'Child & Teen Nutrition', to: '/more-care/child-teen-nutrition' },
-      { label: 'Diabetes Nutrition', to: '/more-care/diabetes' },
-      { label: 'PCOS Nutrition', to: '/more-care/pcos' },
       { label: 'Weight Management', to: '/more-care/weight-loss' },
       { label: 'Free Gut Assessment', to: '/gut-health-checker' }
     ]
@@ -359,7 +365,6 @@ export const LEGAL_LINKS = [
 
 export const SOCIAL_LINKS = [
   { label: 'YouTube', kind: 'youtube', url: 'https://www.youtube.com/@pragmaticnutrition' },
-  { label: 'WhatsApp', kind: 'whatsapp', url: 'https://wa.me/919790425908' },
   { label: 'Instagram', kind: 'instagram', url: 'https://www.instagram.com/meenubalaji_nutritionist/' },
   { label: 'Facebook', kind: 'facebook', url: 'https://www.facebook.com/Pragmaticnutritionist' },
   { label: 'LinkedIn', kind: 'linkedin', url: 'https://www.linkedin.com/in/meenu-balaji/' },

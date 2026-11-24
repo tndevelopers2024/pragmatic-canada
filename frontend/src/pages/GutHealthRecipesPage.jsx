@@ -122,9 +122,9 @@ export default function GutHealthRecipesPage() {
         eyebrow="PERSONALISED GUT NUTRITION"
         headline="Need a Meal Plan Built"
         headlineHighlight="For Your Specific Gut?"
-        text="Every gut responds differently. Work 1-on-1 with Meenu Balaji for personalised Indian meal plans, recipes, and root-cause symptom relief."
+        text="Every gut responds differently. Work 1-on-1 with Meenu Balaji for personalised meal guidance, recipes, and practical ways to support digestive comfort."
         primaryCtaText="Book Your Free Discovery Call"
-        secondaryCtaText="Chat on WhatsApp"
+        secondaryCtaText="Email Meenu"
       />
     </div>
   )

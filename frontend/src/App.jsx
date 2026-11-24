@@ -1,6 +1,6 @@
 import { lazy, Suspense, useEffect } from 'react'
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
-import { PAGES } from './data/site'
+import { BrowserRouter, Navigate, Routes, Route, useLocation } from 'react-router-dom'
+import { MORE_CARE_SLUGS, PAGES } from './data/site'
 import { BookProvider } from './context/Book'
 import ScrollProgress from './components/ScrollProgress'
 import NoiseOverlay from './components/NoiseOverlay'
@@ -23,7 +23,6 @@ import SectionPage from './pages/SectionPage'
 import SportsNutritionPage from './pages/SportsNutritionPage'
 import MoreCarePage from './pages/MoreCarePage'
 import ProgramsPricingPage from './pages/ProgramsPricingPage'
-import PricingCataloguePage from './pages/PricingCataloguePage'
 import BlogPage from './pages/BlogPage'
 import BlogPostPage from './pages/BlogPostPage'
 import NotFound from './components/NotFound'
@@ -105,7 +104,7 @@ function PublicSite() {
             <Route path="/more-care" element={<MoreCarePage />} />
             <Route path="/programs-pricing" element={<ProgramsPricingPage />} />
             <Route path="/nutrition-plans" element={<ProgramsPricingPage />} />
-            <Route path="/pricing-plans/list" element={<PricingCataloguePage />} />
+            <Route path="/pricing-plans/list" element={<Navigate to="/programs-pricing#initial-pricing" replace />} />
             <Route path="/signature-nutrition-program" element={<SignaturePage />} />
             <Route path="/blog" element={<BlogPage />} />
             <Route path="/blog/page/:pageNum" element={<BlogPage />} />
@@ -119,7 +118,6 @@ function PublicSite() {
             <Route path="/post/:slug" element={<BlogPostPage />} />
             <Route path="/adhd-nutritionist-children" element={<MoreCarePage slug="adhd-nutrition" />} />
             <Route path="/child-nutritionist-india" element={<MoreCarePage slug="child-teen-nutrition" />} />
-            <Route path="/best-diabetes-nutritionist-india" element={<MoreCarePage slug="diabetes" />} />
             {['/academy/build-your-private-practice', '/nutrition-private-practice'].map(path => <Route key={path} path={path} element={<AcademyPage variant="practice" />} />)}
             {['/academy/masterclass-registration', '/nutritionist-practice-masterclass-registration'].map(path => <Route key={path} path={path} element={<AcademyPage variant="registration" />} />)}
             {['/academy/certificate-courses', '/nutritionist-certificate-courses', '/online-courses-for-nutritionists'].map(path => <Route key={path} path={path} element={<AcademyPage variant="professional" />} />)}
@@ -128,7 +126,7 @@ function PublicSite() {
             {['/academy/courses-masterclasses/:courseSlug', '/online-nutrition-course/:courseSlug'].map(path => <Route key={path} path={path} element={<AcademyPage variant="public" />} />)}
             {['/academy/online-nutrition-courses', '/online-nutrition-courses'].map(path => <Route key={path} path={path} element={<AcademyPage variant="public-legacy" />} />)}
             {['/academy/online-nutrition-courses/:courseSlug', '/online-nutrition-courses/:courseSlug'].map(path => <Route key={path} path={path} element={<AcademyPage variant="public-legacy" />} />)}
-            {['child-teen-nutrition', 'adhd-nutrition', 'adhd', 'diabetes', 'pcos', 'weight-loss'].map(slug => <Route key={slug} path={`/more-care/${slug}`} element={<MoreCarePage slug={slug} />} />)}
+            {[...MORE_CARE_SLUGS, 'adhd'].map(slug => <Route key={slug} path={`/more-care/${slug}`} element={<MoreCarePage slug={slug} />} />)}
             {PAGES.filter(p => p.to !== '/academy' && p.to !== '/book-a-call' && p.to !== '/blog' && p.to !== '/programs-pricing' && p.to !== '/contact' && p.to !== '/nutrition-plans' && p.to !== '/gluten-free-diet' && p.to !== '/liver-detox-foods' && !p.to.startsWith('/gut-health') && !p.to.startsWith('/sports-nutrition') && !p.to.startsWith('/more-care') && !['/academy/build-your-private-practice', '/academy/certificate-courses', '/academy/courses-masterclasses', '/academy/masterclass-registration', '/academy/online-nutrition-courses'].includes(p.to) && p.to !== '/results' && p.to !== '/terms' && p.to !== '/privacy' && p.to !== '/refund').map((p) => (
               <Route key={p.to} path={p.to} element={element(p)} />
             ))}

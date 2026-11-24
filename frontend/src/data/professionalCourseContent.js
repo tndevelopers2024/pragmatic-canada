@@ -1,6 +1,6 @@
 // Complete emoji-free details from the original individual professional course pages.
 const STANDARD_INSTRUCTOR_BIO = [
-  'Meenu Balaji started working as a Clinical Nutritionist in 2009. Over 14+ years she has practised across India, the UK, and New Zealand and worked with 4,500+ clients worldwide. She has trained 350+ nutritionists and dietitians, combining academic rigour with real-world patient counselling techniques.'
+  'Meenu Balaji started working as a Nutritionist in 2009. Over 14+ years she has practised across India, the UK, and New Zealand and worked with 4,500+ clients worldwide. She has trained 350+ nutritionists and dietitians, combining academic rigour with real-world patient counselling techniques.'
 ]
 
 export const professionalCourseContent = {
@@ -211,7 +211,7 @@ export const professionalCourseContent = {
       }
     ],
     instructor: [
-      'Meenu Balaji is driven by a passion for clinical digestive physiology, encouraging critical thinking and root-cause problem solving through real-world case studies from 14+ years of global clinical practice.'
+      'Meenu Balaji is driven by a passion for clinical digestive physiology, encouraging critical thinking and case-based reasoning through real-world case studies from 14+ years of global clinical practice.'
     ]
   },
 
@@ -224,7 +224,7 @@ export const professionalCourseContent = {
       {
         heading: 'What Your 1-on-1 Session Covers',
         items: [
-          'Diverse career pathways available in clinical nutrition, sports nutrition, research, and corporate wellness in India and internationally',
+          'Diverse career pathways available in nutrition counselling, sports nutrition, research, and corporate wellness in India and internationally',
           'Optimal next steps for advancing your qualifications and achieving your professional goals',
           'Resources and realistic expectations for studying or practising nutrition abroad',
           'Practical foundations for establishing an independent nutrition practice in India'
@@ -271,7 +271,7 @@ export const professionalCourseContent = {
       {
         heading: 'Why Take This Masterclass?',
         paragraphs: [
-          'Whether you are a recent nutrition graduate or an experienced clinician ready to branch out independently, this masterclass gives you a clear starting checklist. Note: the professional catalogue lists this session at ₹299 while the live masterclass registration page offers complimentary registration when cohorts open — contact us to confirm the next session.'
+          'Whether you are a recent nutrition graduate or an experienced clinician ready to branch out independently, this masterclass gives you a clear starting checklist. Note: the professional catalogue lists this session at C$4.62 while the live masterclass registration page offers complimentary registration when cohorts open — contact us to confirm the next session.'
         ]
       }
     ],
@@ -403,14 +403,14 @@ export const professionalCourseContent = {
           'Free Customizable Client Intake Form to streamline onboarding before session one',
           '5-Step Practice Growth Strategy eBook',
           'Free Basic Website & Social Media Audit (additional 30-minute 1-on-1 review session)',
-          'Comprehensive Final Report & Next-Step Roadmap (total standalone value over ₹15,000)',
+          'Comprehensive Final Report & Next-Step Roadmap (total standalone value over C$231.90)',
           'Format: Interactive 20–30 minute sessions with weekly goals and assignments (allow ~4 hours/week for implementation; 6-month course validity).'
         ]
       }
     ],
     instructor: STANDARD_INSTRUCTOR_BIO,
     relatedLink: {
-      label: 'Want Deeper 8-Week Live Mentorship? Compare the 8-Week Intensive (₹18,000)',
+      label: 'Want Deeper 8-Week Live Mentorship? Compare the 8-Week Intensive (C$278.28)',
       to: '/academy/build-your-private-practice'
     }
   }

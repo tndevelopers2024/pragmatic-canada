@@ -1,7 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
-import { X, ArrowLeft, ArrowRight, CheckCircle2, Circle } from 'lucide-react'
-import WhatsAppIcon from './WhatsAppIcon'
-import { GOALS, wa } from '../data/site'
+import { Mail, X, ArrowLeft, ArrowRight, CheckCircle2, Circle } from 'lucide-react'
+import { GOALS, emailLink } from '../data/site'
 
 export default function BookingModal({ onClose }) {
   const [step, setStep] = useState(0)
@@ -104,7 +103,7 @@ export default function BookingModal({ onClose }) {
           {step === 1 && (
             <div className="modal-step-pane">
               <h3 id="modal-step-title" className="modal-heading">Select a preferred time slot</h3>
-              <p className="modal-sub">Choose a preferred time for your free discovery call ({timeZone}). These are suggestions, not live availability; the team will confirm a time with you on WhatsApp.</p>
+              <p className="modal-sub">Choose a preferred time for your free discovery call ({timeZone}). These are suggestions, not live availability; the team will confirm a time with you by email.</p>
 
               <div className="modal-slots-grid">
                 {allSlots.map((timeSlot) => (
@@ -140,7 +139,7 @@ export default function BookingModal({ onClose }) {
           {step === 2 && (
             <div className="modal-step-pane">
               <h3 id="modal-step-title" className="modal-heading">Request your discovery call</h3>
-              <p className="modal-sub">Review the details, then send your request on WhatsApp. Your call is not booked until the team confirms it.</p>
+              <p className="modal-sub">Review the details, then send your request by email. Your call is not booked until the team confirms it.</p>
 
               <div className="booking-summary-card">
                 <div className="summary-row">
@@ -174,14 +173,12 @@ export default function BookingModal({ onClose }) {
               <div className="modal-action-row">
                 <a
                   className={`btn btn-wa btn-block btn-no-underline modal-wa-cta ${!name.trim() ? 'disabled' : ''}`}
-                  href={name.trim() ? wa(`Hi Meenu, I would like to request a free discovery call.\n• Goal: ${service || 'Gut Health'}\n• Preferred time: ${slot} (${timeZone})\n• Name: ${name}`) : undefined}
+                  href={name.trim() ? emailLink(`Hi Meenu, I would like to request a free discovery call.\n• Goal: ${service || 'Gut Health'}\n• Preferred time: ${slot} (${timeZone})\n• Name: ${name}`) : undefined}
                   aria-disabled={!name.trim()}
-                  target="_blank"
-                  rel="noreferrer"
                   style={{ pointerEvents: name.trim() ? 'auto' : 'none', opacity: name.trim() ? 1 : 0.45 }}
                 >
-                  <WhatsAppIcon size={18} />
-                  <span>Request on WhatsApp</span>
+                  <Mail size={18} aria-hidden="true" />
+                  <span>Send Request by Email</span>
                 </a>
                 <button type="button" className="btn btn-ghost btn-block modal-back-btn" onClick={() => setStep(1)}>
                   <ArrowLeft size={15} strokeWidth={2.5} />

@@ -77,10 +77,10 @@ export default function BlogPage() {
   useSeo(
     activeCategoryObj
       ? `${activeCategoryObj.label} Articles | Pragmatic Nutrition Blog`
-      : 'Clinical Nutrition Blog | Meenu Balaji, M.H.Sc',
+      : 'Nutrition Blog | Meenu Balaji, M.H.Sc',
     activeCategoryObj
       ? `Read ${activeCategoryObj.count} evidence-based clinical guides on ${activeCategoryObj.label.toLowerCase()} by Meenu Balaji, M.H.Sc.`
-      : `Explore evidence-based clinical nutrition articles on gut health, sports nutrition, child nutrition, PCOS, diabetes, and Indian whole-food protocols by Meenu Balaji, M.H.Sc.`
+      : `Explore evidence-based nutrition articles on gut health, sports nutrition, child nutrition, PCOS, diabetes, and Indian whole-food protocols by Meenu Balaji, M.H.Sc.`
   )
 
   function handleCategorySelect(slug) {

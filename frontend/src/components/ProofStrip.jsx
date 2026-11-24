@@ -20,12 +20,12 @@ export default function ProofStrip() {
         <div className="section-divider-row" aria-hidden="true">
           <span className="divider-label">TRACK RECORD.</span>
           <span className="divider-line" />
-          <span className="divider-label">CLINICAL IMPACT.</span>
+          <span className="divider-label">NUTRITION PRACTICE.</span>
         </div>
 
         {/* 4-column counter grid matching editorial wellness reference */}
         <Reveal className="proof-stats-grid">
-          <Counter to={14} suffix="+" label="Years of Clinical Practice" />
+          <Counter to={14} suffix="+" label="Years of Nutrition Practice" />
           <Counter to={4500} suffix="+" label="Clients" />
           <Counter to={350} suffix="+" label="Nutritionists Trained" />
           <Counter to={3} suffix=" Countries" label="India • UK • New Zealand" />

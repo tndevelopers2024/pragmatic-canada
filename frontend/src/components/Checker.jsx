@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import {
+  Mail,
   CheckCircle2,
   Clock,
   ArrowRight,
@@ -7,15 +8,14 @@ import {
   RotateCcw,
   Sparkles
 } from 'lucide-react'
-import WhatsAppIcon from './WhatsAppIcon'
-import { QUIZ, GOALS, wa } from '../data/site'
+import { QUIZ, GOALS, emailLink } from '../data/site'
 import Section from './Section'
 
 export default function Checker() {
   const [i, setI] = useState(0)
   const [pts, setPts] = useState([])
   const [sent, setSent] = useState(false)
-  const [f, setF] = useState({ name: '', phone: '', goal: GOALS[0] })
+  const [f, setF] = useState({ name: '', email: '', goal: GOALS[0] })
 
   const done = i >= QUIZ.length
   const total = pts.reduce((a, b) => a + b, 0)
@@ -186,14 +186,14 @@ export default function Checker() {
                       </div>
 
                       <div className="input-group">
-                        <label htmlFor="chk-phone">WHATSAPP NUMBER</label>
+                        <label htmlFor="chk-email">EMAIL ADDRESS</label>
                         <input
-                          id="chk-phone"
-                          type="tel"
-                          inputMode="tel"
-                          placeholder="e.g. 9876543210"
-                          value={f.phone}
-                          onChange={(e) => setF({ ...f, phone: e.target.value })}
+                          id="chk-email"
+                          type="email"
+                          autoComplete="email"
+                          placeholder="e.g. name@example.com"
+                          value={f.email}
+                          onChange={(e) => setF({ ...f, email: e.target.value })}
                         />
                       </div>
 
@@ -213,7 +213,7 @@ export default function Checker() {
                       <div className="form-action-row">
                         <button
                           className="btn btn-primary btn-block"
-                          disabled={!f.name.trim() || f.phone.trim().length < 8}
+                          disabled={!f.name.trim() || f.email.indexOf('@') < 1}
                           onClick={() => setSent(true)}
                         >
                           <span>Receive Report</span>
@@ -239,16 +239,14 @@ export default function Checker() {
                     </div>
                     <h4>THANK YOU, {f.name.toUpperCase()}!</h4>
                     <p className="success-desc">
-                      Your gut index is <strong>{score}/100</strong>. Connect directly on WhatsApp with Meenu to review your results and get recommended meal tweaks.
+                      Your gut index is <strong>{score}/100</strong>. Email Meenu to review your results and get recommended meal tweaks.
                     </p>
                     <a
                       className="btn btn-wa btn-block btn-no-underline"
-                      href={wa(`Hi Meenu, I just completed the Gut Health Checker! My gut score is ${score}/100. Primary goal: ${f.goal}. I would love to discuss a food-first plan.`)}
-                      target="_blank"
-                      rel="noreferrer"
+                      href={emailLink(`Hi Meenu, I just completed the Gut Health Checker! My gut score is ${score}/100. Primary goal: ${f.goal}. I would love to discuss a food-first plan.`)}
                     >
-                      <WhatsAppIcon size={18} />
-                      <span>Share Results on WhatsApp</span>
+                      <Mail size={18} aria-hidden="true" />
+                      <span>Share Results by Email</span>
                     </a>
                   </div>
                 )}

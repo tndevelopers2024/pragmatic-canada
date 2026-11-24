@@ -46,17 +46,14 @@ export default function WhoIsThisFor() {
               </div>
             </div>
 
-            {/* 3. PCOS & metabolic conditions */}
+            {/* 3. Thyroid conditions */}
             <div className="who-for-card">
               <div className="who-for-check-icon" aria-hidden="true">
                 <CheckCircle2 size={20} strokeWidth={2.4} />
               </div>
               <div className="who-for-card-content">
                 <p>
-                  Are managing{' '}
-                  <Link to="/more-care/pcos" className="inline-topic-link">PCOS</Link>,{' '}
-                  <span className="inline-highlight-text">thyroid conditions</span>, or other{' '}
-                  <Link to="/more-care/diabetes" className="inline-topic-link">diabetes</Link>.
+                  Are managing <span className="inline-highlight-text">thyroid conditions</span>.
                 </p>
               </div>
             </div>

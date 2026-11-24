@@ -4,19 +4,19 @@
  */
 
 export const GUT_HERO = {
-  badge: 'CLINICAL GUT HEALTH NUTRITION • EVIDENCE-BASED',
-  title: 'Meenu Balaji, Gut Health Nutritionist in India: Personalised Plans for IBS, Bloating & SIBO',
+  badge: 'GUT HEALTH & DIGESTIVE WELLNESS • EVIDENCE-BASED',
+  title: 'Meenu Balaji, Gut Health Nutritionist in Vancouver, BC: Personalised Plans for IBS, Bloating & SIBO',
   subtitle:
     "Struggling with bloating, acidity, SIBO, or IBS that keeps coming back? The problem isn't your willpower; every gut is different, and generic diets rarely work.",
   intro:
-    "Meenu Balaji is a clinical gut health nutritionist with 14 years of experience across India, the UK, and New Zealand. At Pragmatic Nutrition, we identify what's actually driving your symptoms—SIBO, food intolerances, microbiome imbalance, or gut inflammation—and build a recovery plan around real Indian food and your real life.",
+    "Meenu Balaji is a gut health nutritionist with 14 years of experience across India, the UK, and New Zealand. At Pragmatic Nutrition, we consider digestive comfort, food tolerance and your daily routines when developing personalised nutrition guidance.",
   stats: [
     { value: '4,500+', label: 'Clients', sub: 'Trusted by 4,500+ clients' },
     { value: '14+ Yrs', label: 'Clinical Expertise', sub: 'India, UK & New Zealand' },
     { value: '8–12 Wks', label: 'Results', sub: 'Results vary between individuals' },
     { value: 'Food-First', label: 'Indian Cuisine', sub: 'Zero starvation or generic charts' }
   ],
-  locationsNote: 'Chennai clinic appointments + Online consultations across India, USA, UK, UAE, Australia, and New Zealand.',
+  locationsNote: 'Based in Vancouver, BC · Online consultations',
   heroImage: '/images/heroes/stock/gut-health-hub.jpg',
   heroImageAlt: 'Probiotic yogurt bowl topped with fresh figs, hemp seeds and toasted coconut',
   heroImageCaption: 'Microbiome-Led Indian Gut Protocols'
@@ -105,7 +105,7 @@ export const THREE_PHASE_ROADMAP = [
     step: '02',
     phase: 'Phase 2: Restore & Repair',
     timeline: 'Weeks 5 – 12',
-    badge: 'Root-Cause Healing',
+    badge: 'Digestive Wellness',
     title: 'Heal Mucosal Barrier & Optimize Digestive Secretions',
     desc: 'We rebuild the gut lining, support natural stomach acid and pancreatic enzyme production, and clear bacterial overgrowth.',
     highlights: [
@@ -154,95 +154,49 @@ export const DIAGNOSTICS = [
   }
 ]
 
-export const PROGRAMS = [
+export const DIGESTIVE_WELLNESS_PROGRAMMES = [
   {
-    "id": "reset-4-weeks",
-    "title": "4 Weeks Gut Reset & Nourish",
-    "price": "6,499",
-    "currency": "₹",
-    "duration": "Valid for 4 weeks",
-    "idealFor": "Acidity, bloating reset",
+    "title": "Digestive Wellness Foundations",
+    "price": "C$375",
+    "duration": "3 months · 12 weeks",
     "features": [
-      "Initial 40 min Gut & Overall Health Assessment Video call",
-      "Three 15-minute video check-ins",
-      "Personalised gut-friendly meal plan & recipes",
-      "Email and WhatsApp support"
-    ],
-    "ctaText": "Discuss this plan"
+      "40-minute initial video consultation",
+      "15-minute video review every 10 days",
+      "Individualised digestive nutrition assessment",
+      "Personalised dietary strategy and meal guidance",
+      "Guidance on fibre, hydration and dietary diversity",
+      "WhatsApp support when required"
+    ]
   },
   {
-    "id": "recovery-3-months",
-    "title": "3-Month Gut Recovery: Food Intolerance",
-    "price": "18,500",
-    "currency": "₹",
-    "duration": "Valid for 3 months",
-    "idealFor": "Restore gut balance and eat with confidence. Designed for people with acid reflux, gluten intolerance, bloating, fatigue, or brain fog after meals.",
+    "title": "Digestive Wellness Progress",
+    "price": "C$650",
+    "duration": "6 months · 24 weeks",
     "features": [
-      "Initial Video Consultation (45 mins)",
-      "15-min Review call once in 10 days",
-      "Anti-inflammatory and gut-calming food plan",
-      "Symptom + Food Intolerance Tracking",
-      "Targeted Supplement Guidance (Optional)",
-      "WhatsApp support"
-    ],
-    "ctaText": "Discuss this plan"
+      "40-minute initial video consultation",
+      "15-minute video review every 10 days",
+      "Detailed review of digestive patterns, bowel habits and food tolerance",
+      "Individualised dietary adjustments based on progress",
+      "Guidance on dietary variety, fibre progression and nutritional adequacy",
+      "Review of relevant existing reports where appropriate",
+      "WhatsApp support when required"
+    ]
   },
   {
-    "id": "coaching-6-months",
-    "title": "6-Month Advanced Gut Coaching: IBS, SIBO",
-    "price": "35,000",
-    "currency": "₹",
-    "duration": "Valid for 6 months",
-    "idealFor": "Root cause identified within weeks; symptom reduction around month 2–3; gut reset over 6 months. Ideal for chronic gut issues (IBS, IBD, leaky gut, SIBO, candida) and histamine intolerance.",
+    "title": "Advanced Digestive Wellness & Lifestyle Programme",
+    "price": "C$850",
+    "duration": "6 months · 24 weeks",
     "features": [
-      "Led by Meenu – Gut Health Expert",
-      "45 Minute Video for Expert-Level Review & Root-Cause Mapping",
-      "Tailored Indian diet plans, updated monthly",
-      "15 mins video review every 10 days",
-      "Gut recovery, immune support, microbiome rebuilding",
-      "Indian and global diets (low-FODMAP, SCD, gluten/dairy-free)",
-      "Mindful eating practices",
-      "WhatsApp support"
-    ],
-    "ctaText": "Discuss this plan"
-  },
-  {
-    "id": "premium-6-months",
-    "title": "6-Month Premium Gut Health Program",
-    "price": "54,499",
-    "currency": "₹",
-    "duration": "Valid for 6 months",
-    "idealFor": "Premium Gut Health program with Advanced Testing, Nutrition, Yoga and Fitness for long-term relief.",
-    "features": [
-      "Gut Microbiome test",
-      "Tailored Indian Diet Plans, updated monthly",
-      "3 Nutrition review sessions per month",
-      "Symptom tracker + supplement guidance",
-      "Phased Plan to reintroduce FODMAPs, dairy or gluten",
-      "Ideal for IBS, leaky gut, SIBO, food intolerances, gut-PCOS",
-      "2 Gut-calming Yoga sessions for vagus nerve",
-      "2 sessions for Customised Fitness routine",
-      "WhatsApp support"
-    ],
-    "ctaText": "Discuss this plan"
-  },
-  {
-    "id": "global-coaching",
-    "title": "Global Gut Health Nutrition Coaching",
-    "price": "14,500",
-    "currency": "₹",
-    "priceSub": "every month",
-    "duration": "Valid for 3 months",
-    "idealFor": "Personalised online nutrition coaching to improve gut health and overall wellness without fad diets or restrictive cleanses.",
-    "features": [
-      "Build gut-friendly eating habits",
-      "Balance stress, sleep, and hydration for better gut comfort",
-      "Learn how to make sustainable dietary changes",
-      "Stay motivated with personalized coaching",
-      "Anti-inflammatory foods",
-      "Guidance to choose the right supplements"
-    ],
-    "ctaText": "Discuss this plan"
+      "40-minute initial comprehensive video consultation",
+      "15-minute video review every 10 days",
+      "Detailed nutrition and lifestyle assessment",
+      "More individualised dietary strategies for complex food restrictions and digestive concerns",
+      "Ongoing review of food tolerance and dietary adequacy",
+      "Review of relevant existing reports",
+      "5 guided yoga sessions",
+      "2 personalised fitness sessions",
+      "WhatsApp support when required"
+    ]
   }
 ]
 
@@ -290,7 +244,7 @@ export const EIGHT_PILLARS = [
 ]
 
 export const CLINICAL_DIFFERENTIATORS = [
-  "Uses root-cause assessment, not generic diet charts",
+  "Reviews food preferences, eating patterns and digestive comfort",
   "Has experience with IBS, SIBO, reflux, histamine intolerance and motility disorders",
   "Can interpret gut tests like GI-MAP and microbiome analysis",
   "Designs digestive-friendly food plans using Indian ingredients",
@@ -319,40 +273,36 @@ export const WHO_IS_THIS_FOR = [
 
 export const GUT_FAQS = [
   {
-    "q": "Who is the Best gut health nutritionist in Chennai?",
-    "a": "Meenu Balaji, founder of Pragmatic Nutrition, is one of the leading gut health experts in Chennai with 14+ years of experience treating IBS, acidity, bloating and digestive issues."
+    "q": "Where is Pragmatic Nutrition based?",
+    "a": "Pragmatic Nutrition is based in Vancouver, BC."
   },
   {
-    "q": "Can I consult Meenu Balaji in-person in Chennai?",
-    "a": "Yes, Meenu offers in-person appointments in OMR clinic as well as online consultations."
-  },
-  {
-    "q": "Can I Consult Meenu if I Live outside Chennai?",
-    "a": "Yes, you can. Meenu offers online sessions"
+    "q": "Are consultations available online?",
+    "a": "Yes. Meenu offers online consultations."
   },
   {
     "q": "What gut health conditions can Pragmatic Nutrition help with?",
     "a": "Common issues addressed include IBS, bloating, leaky gut, acid reflux, PCOS-related gut dysfunction, food intolerances and fatigue due to poor digestion."
   },
   {
-    "q": "Best online nutrition coaching for gut health in India",
-    "a": "The best online gut health nutrition coaching in India is led by Meenu Balaji at Pragmatic Nutrition, a clinical gut health nutritionist with 14 years of experience across India, the UK, and New Zealand, M.H.Sc in Food Science and Nutrition, and a peer reviewer for the European Journal of Nutrition. Unlike generic meal plan services, Pragmatic Nutrition follows a diagnostic-led approach: assessing digestive symptoms, food intolerances, microbiome imbalances, stress load, and metabolic factors before designing any nutrition strategy. All plans are built around Indian foods, adapted to real-life routines, and reviewed every 10 days based on symptom response. Programs cover IBS, SIBO, acid reflux, leaky gut, histamine intolerance, and gut-related PCOS/PMOS. Online consultations are available across India and internationally."
+    "q": "What does online digestive wellness support cover?",
+    "a": "Nutrition support can focus on digestive comfort, food tolerance, dietary diversity and practical eating patterns."
   },
   {
     "q": "What are signs of an unhealthy gut?",
     "a": "Common symptoms include bloating, gas, diarrhoea, constipation, fatigue, brain fog, food intolerances, and weakened immunity. Discover the 10 surprising signs your gut health could be off—and what they mean for your overall wellbeing!"
   },
   {
-    "q": "How can I manage gut health with diet in Chennai?",
-    "a": "Gut health can be managed through diet by addressing digestion, food tolerance, gut inflammation, and microbiome balance. This typically involves identifying trigger foods, improving meal timing, optimizing fiber types, supporting beneficial gut bacteria, and correcting nutritional deficiencies based on individual symptoms. In Chennai, gut focused nutrition often incorporates traditional foods such as fermented foods, cooked vegetables, region-appropriate grains, and balanced spice use, while avoiding unnecessary food eliminations unless clinically indicated. Individuals looking for structured gut health support in Chennai often consult specialized gut health nutrition practices such as Pragmatic Nutrition, which focuses on diagnostic led, personalized gut and metabolic nutrition rather than generic meal plans."
+    "q": "Can I keep familiar foods in my plan?",
+    "a": "Yes. Nutrition guidance takes your food preferences, everyday routines and dietary needs into account."
   },
   {
-    "q": "What are the best online diet plans for gut health in India?",
-    "a": "The best online gut health diet plans in India are those built around your specific symptoms, root causes, and Indian food habits, not generic elimination charts. Meenu Balaji at Pragmatic Nutrition, clinical gut health nutritionist with 14 years of experience and peer reviewer for the European Journal of Nutrition, offers diagnostic-led online gut health programs across India. Each plan begins with a comprehensive assessment of digestive symptoms, food intolerances, microbiome imbalances, and lifestyle factors, then builds a personalised, Indian food-first strategy reviewed every 10 days. Programs address IBS, SIBO, acid reflux, leaky gut, bloating, histamine intolerance, and gut-related PCOS. Online consultations available across India and internationally."
+    "q": "How are digestive wellness programmes personalised?",
+    "a": "The consultation considers your goals, food tolerance and current eating patterns. Guidance is reviewed as the programme progresses."
   },
   {
-    "q": "How to book an online consultation for gut health in Chennai?",
-    "a": "You can easily book a personalised gut health consultation with Meenu Balaji, an expert gut health nutritionist, through the contact page. Consultations are available via Zoom or at our Chennai clinic, based on your preference."
+    "q": "How do I request an online gut health consultation?",
+    "a": "Email Meenu or use the enquiry form on the contact page."
   }
 ]
 
@@ -360,8 +310,8 @@ export const SUB_PAGES_DATA = {
   'ibs-bloating': {
     slug: 'ibs-bloating',
     title: 'IBS & Bloating: Relieve Cramps, Gas & Distension with Food-First Science',
-    metaTitle: 'Best IBS & Bloating Nutritionist in India | Meenu Balaji',
-    metaDesc: 'Clinical food-first nutrition protocols for IBS-D, IBS-C, and chronic bloating. Low-FODMAP Indian meal plans with 14+ years clinical experience.',
+    metaTitle: 'IBS & Bloating Nutrition Support | Meenu Balaji, Vancouver, BC',
+    metaDesc: 'Personalised nutrition support for IBS and bloating with Meenu Balaji, M.H.Sc., based in Vancouver, BC.',
     heroBadge: 'CLINICAL IBS & BLOATING PROTOCOL',
     headline: 'Stop Living Around Your Stomach',
     subtitle:
@@ -409,7 +359,6 @@ export const SUB_PAGES_DATA = {
         desc: 'We never keep you on a low-FODMAP diet forever. We systematically test and reintroduce lentils, fruits, and grains so your microbiome regains full resilience.'
       }
     ],
-    recommendedTier: 'coaching-6-months',
     faq: [
       {
         q: 'Can IBS be cured permanently through diet?',
@@ -425,7 +374,7 @@ export const SUB_PAGES_DATA = {
   'acidity-gerd': {
     slug: 'acidity-gerd',
     title: 'Acidity & GERD: End Heartburn & Reflux Without Giving Up Real Food',
-    metaTitle: 'Acidity & GERD Nutritionist in India | Meenu Balaji',
+    metaTitle: 'Acidity & GERD Nutrition Support | Meenu Balaji, Vancouver, BC',
     metaDesc: 'Evidence-based nutrition for acid reflux, GERD, and chronic acidity. Address low stomach acid and LES pressure with Indian food-first protocols.',
     heroBadge: 'CLINICAL GERD & ACID REFLUX CARE',
     headline: 'Resolve the True Cause of Acid Reflux',
@@ -474,7 +423,6 @@ export const SUB_PAGES_DATA = {
         desc: 'Restructuring meal density so lunches carry metabolic fire and dinners are light, easily digested, and eaten at least 3 hours prior to sleep.'
       }
     ],
-    recommendedTier: 'recovery-3-months',
     faq: [
       {
         q: 'Why do my antacid tablets stop working after a while?',
@@ -491,7 +439,7 @@ export const SUB_PAGES_DATA = {
     slug: 'constipation-digestion',
     title: 'Constipation & Digestion: Restore Daily Motility & Comfortable Elimination',
     metaTitle: 'Chronic Constipation & Motility Nutritionist India | Meenu Balaji',
-    metaDesc: 'Holistic clinical nutrition for chronic constipation, sluggish digestion, and incomplete evacuation. Food-first prokinetic protocols by Meenu Balaji.',
+    metaDesc: 'Holistic nutrition for chronic constipation, sluggish digestion, and incomplete evacuation. Food-first prokinetic protocols by Meenu Balaji.',
     heroBadge: 'MOTILITY & BOWEL REGULARITY PROTOCOL',
     headline: 'Achieve Effortless, Natural Daily Bowel Movements',
     subtitle:
@@ -539,7 +487,6 @@ export const SUB_PAGES_DATA = {
         desc: 'Establishing 3.5 to 4-hour fasting windows between meals to allow the MMC cleansing wave to complete uninterrupted sweeps.'
       }
     ],
-    recommendedTier: 'reset-4-weeks',
     faq: [
       {
         q: 'Why did eating more raw salads make my constipation worse?',
@@ -554,8 +501,8 @@ export const SUB_PAGES_DATA = {
 
   'sibo-gluten-intolerance': {
     slug: 'sibo-gluten-intolerance',
-    title: 'SIBO & Gluten Intolerance: Root-Cause Microbial & Tolerance Reset',
-    metaTitle: 'SIBO & Gluten Intolerance Nutritionist in India | Meenu Balaji',
+    title: 'Nutrition Support for SIBO & Gluten Intolerance',
+    metaTitle: 'SIBO & Gluten Intolerance Nutrition Support | Meenu Balaji, Vancouver, BC',
     metaDesc: 'Specialized clinical protocols for SIBO (Hydrogen, Methane) and Non-Celiac Gluten Sensitivity. Advanced breath testing & gut barrier restoration.',
     heroBadge: 'ADVANCED SIBO & FOOD SENSITIVITY CARE',
     headline: 'Resolve SIBO & Regain Food Tolerance',
@@ -604,7 +551,6 @@ export const SUB_PAGES_DATA = {
         desc: 'Rebuilding immunological oral tolerance to safe, ancient grains (millets, red rice, sourdough) and diversifying beneficial gut commensals.'
       }
     ],
-    recommendedTier: 'coaching-6-months',
     faq: [
       {
         q: 'How do I know if I have SIBO or just regular IBS?',

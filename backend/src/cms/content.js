@@ -149,6 +149,97 @@ export function normalizePost(body, previous = null, now = new Date()) {
 export function isPublished(post) {
   return post.status === 'published'
 }
+
+const publicBlogTextFields = ['title', 'excerpt', 'seoTitle', 'seoDescription', 'author', 'reviewer', 'coverAlt', 'category']
+
+function canadianNutritionCopy(text) {
+  if (typeof text !== 'string') return text
+  return text
+    .replace(/\bAmerican Journal of Clinical Nutrition\b/gi, 'Am J Clin Nutr')
+    .replace(/\bEuropean Journal of Clinical Nutrition\b/gi, 'Eur J Clin Nutr')
+    .replace(/ESPEN practical guideline: clinical nutrition in inflammatory bowel disease/gi, 'ESPEN practical guideline on nutrition in inflammatory bowel disease')
+    .replace(/\b(?:registered[\s\u2010-\u2014-]+)?clinical[\s\u2010-\u2014-]+((?:gut[\s\u2010-\u2014-]+health[\s\u2010-\u2014-]+)?nutrition(?:ists?|al)?)\b/gi, (phrase, label) =>
+      /^[A-Z]/.test(phrase) ? label[0].toUpperCase() + label.slice(1) : label
+    )
+    .replace(/\broot[\s\u2010-\u2014-]+cause[\s\u2010-\u2014-]+diagnos(?:tic[\s-]+review|is|es|tics?)\b/gi, (phrase) =>
+      /^[A-Z]/.test(phrase) ? 'Nutrition review' : 'nutrition review'
+    )
+    .replace(/identifying root causes and correcting gut function rather than repeated food restriction cycles/gi, 'understanding food tolerance and developing practical dietary strategies')
+}
+
+// Match the original imported wording in CMS records created before the Canadian price update.
+const legacyBlogPriceCopy = {
+  "best-sports-nutritionist-in-chennai": [
+    ["Plans with Pragmatic Nutrition start at ₹8,500, and Meenu", "At the time of publication, plans with Pragmatic Nutrition started at the equivalent of about C$131.41. Meenu"],
+  ],
+  "how-to-choose-the-best-gut-health-nutritionist-in-india": [
+    ["Pragmatic Nutrition offers personalised plans starting at ₹7499 per month, including", "At the time of publication, Pragmatic Nutrition offered personalised plans starting at the equivalent of about C$115.93 per month, including"],
+  ],
+  "mcas": [
+    ["Plans start at ₹6,500.", "At the time of publication, plans started at the equivalent of about C$100.49."],
+  ],
+  "glp-1-side-effects": [
+    ["Generics now cost roughly ₹1,300 to ₹4,200 a month", "At the time of publication, Indian generics cost roughly C$20.10 to C$64.93 a month in Canadian dollars"],
+    ["Branded semaglutide had cost ₹10,850 to ₹16,400 a month", "Branded semaglutide in India had cost the equivalent of about C$167.74 to C$253.54 a month"],
+  ],
+  "tofu-vs-paneer-protein": [
+    ["₹200-₹300/kg", "Approx. C$3.09–C$4.64/kg"],
+    ["₹300-₹400/kg", "Approx. C$4.64–C$6.18/kg"],
+  ],
+  "the-ultimate-guide-to-pea-protein-powder": [
+    ["₹2,697.47", "about C$41.70"],
+    ["₹1,599", "about C$24.72"],
+    ["₹645", "about C$9.97"],
+    ["₹617", "about C$9.54"],
+    ["₹276", "about C$4.27"],
+    ["₹1,094.40", "about C$16.92"],
+  ],
+}
+
+export function canadianBlogPost(post) {
+  const copy = { ...post }
+  for (const field of publicBlogTextFields) {
+    if (typeof copy[field] === 'string') copy[field] = canadianNutritionCopy(copy[field])
+  }
+  for (const field of ['tags', 'categories']) {
+    if (Array.isArray(copy[field])) copy[field] = copy[field].map(canadianNutritionCopy)
+  }
+  if (Array.isArray(copy.headings)) {
+    copy.headings = copy.headings.map(heading => ({ ...heading, text: canadianNutritionCopy(heading.text) }))
+  }
+  if (copy.contentHtml) {
+    const priceSourceSlug = copy.slug === 'vagus-nerve' ? 'mcas' : copy.slug
+    const priceReplacements = Object.hasOwn(legacyBlogPriceCopy, priceSourceSlug) ? legacyBlogPriceCopy[priceSourceSlug] : []
+    // Two imported articles split the affected wording across inline elements.
+    const html = copy.contentHtml
+      .replace(/\bclinical\s+(?=<a\b[^>]*>gut health nutritionist<\/a>)/gi, '')
+      .replace(/A study published in (<a\b[^>]*><em><u>)The Journal of Clinical Nutritio(<\/u><\/em><\/a>)<em>n<\/em>/gi, 'A $1study$2')
+    const $ = load(html, null, false)
+    let changed = html !== copy.contentHtml
+    $('*').add($.root()).contents().each((_, node) => {
+      if (node.type !== 'text') return
+      const replacement = priceReplacements.reduce(
+        (copy, [original, converted]) => copy.replaceAll(original, () => converted),
+        canadianNutritionCopy(node.data)
+      )
+      if (replacement === node.data) return
+      node.data = replacement
+      changed = true
+    })
+    $('[alt], [title]').each((_, node) => {
+      for (const attribute of ['alt', 'title']) {
+        const value = $(node).attr(attribute)
+        const replacement = canadianNutritionCopy(value)
+        if (replacement === value) continue
+        $(node).attr(attribute, replacement)
+        changed = true
+      }
+    })
+    if (changed) copy.contentHtml = $.html()
+  }
+  return copy
+}
+
 export function publicPost(post, full = false) {
   const {
     _id,
@@ -174,5 +265,5 @@ export function publicPost(post, full = false) {
     delete safe.contentHtml
     delete safe.headings
   }
-  return { ...safe, id: _id?.toString() }
+  return canadianBlogPost({ ...safe, id: _id?.toString() })
 }

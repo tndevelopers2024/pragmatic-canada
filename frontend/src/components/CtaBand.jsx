@@ -1,7 +1,6 @@
-import { ArrowRight, ShieldCheck, CheckCircle2, HeartPulse } from 'lucide-react'
-import WhatsAppIcon from './WhatsAppIcon'
+import { Mail, ArrowRight, ShieldCheck, CheckCircle2, HeartPulse } from 'lucide-react'
 import { useBook } from '../context/bookContext'
-import { wa } from '../data/site'
+import { emailLink } from '../data/site'
 import Section from './Section'
 
 export default function CtaBand({
@@ -11,13 +10,13 @@ export default function CtaBand({
   title, // fallback backward-compatibility
   text = 'Personalised care, evidence-led protocols, and expert guidance designed around your goals.',
   primaryCtaText = 'Book Your Free Discovery Call',
-  secondaryCtaText = 'Chat on WhatsApp',
+  secondaryCtaText = 'Email Meenu',
   trustStatement = 'Personalised care • Evidence-led • Available globally',
   badgeText = 'Intake Open • Limited Weekly Cohorts',
   pillars = [
-    { num: '01', title: 'Root-Cause Diagnostic Review', desc: 'Comprehensive symptom, blood marker, and lifestyle mapping.' },
+    { num: '01', title: 'Personalised Nutrition Review', desc: 'Review your goals, food preferences and daily routines.' },
     { num: '02', title: 'Authentic Indian Food Protocol', desc: 'Zero starvation. Balanced, nutrient-dense everyday meals.' },
-    { num: '03', title: 'Direct Weekly Guidance', desc: 'Continuous protocol iterations with WhatsApp support.' }
+    { num: '03', title: 'Direct Weekly Guidance', desc: 'Ongoing guidance between consultations.' }
   ]
 }) {
   const openBook = useBook()
@@ -63,12 +62,10 @@ export default function CtaBand({
 
               <a
                 className="clinical-btn-secondary"
-                href={wa('Hi Meenu, I would like to explore your nutrition consultation programs.')}
-                target="_blank"
-                rel="noreferrer"
+                href={emailLink('Hi Meenu, I would like to explore your nutrition consultation programs.')}
                 aria-label={secondaryCtaText}
               >
-                <WhatsAppIcon size={17} />
+                <Mail size={17} aria-hidden="true" />
                 <span>{secondaryCtaText}</span>
               </a>
             </div>
@@ -113,7 +110,7 @@ export default function CtaBand({
                   </div>
                   <div className="expert-meta">
                     <span className="expert-name">Meenu Balaji, M.Sc.</span>
-                    <span className="expert-sub">Chief Clinical Nutritionist • 14+ Yrs</span>
+                    <span className="expert-sub">Chief Nutritionist • 14+ Yrs</span>
                   </div>
                 </div>
                 <div className="consultation-verified-badge">

@@ -22,7 +22,7 @@ export default function DiagnosticCare() {
       id="diagnostics"
       width="wide"
       bg="white"
-      eyebrow="DATA-LED CLINICAL NUTRITION"
+      eyebrow="EVIDENCE-INFORMED NUTRITION"
       title="Built on Data, Not Assumptions"
       lead="Most nutrition advice is generic. Ours begins with clinical biomarker analysis, coordinating targeted tests so every recommendation is biochemically sound."
     >

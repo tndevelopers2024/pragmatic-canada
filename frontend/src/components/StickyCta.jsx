@@ -1,6 +1,5 @@
-import { Calendar } from 'lucide-react'
-import WhatsAppIcon from './WhatsAppIcon'
-import { wa } from '../data/site'
+import { Mail, Calendar } from 'lucide-react'
+import { emailLink } from '../data/site'
 import { useBook } from '../context/bookContext'
 
 export default function StickyCta() {
@@ -8,17 +7,15 @@ export default function StickyCta() {
 
   return (
     <div className="sticky-cta-container" aria-label="Quick Actions">
-      {/* WhatsApp Button */}
+      {/* Email button */}
       <a
         className="sticky-btn sticky-wa btn-no-underline"
-        href={wa('Hi Meenu, I would like to make an inquiry about your programs.')}
-        target="_blank"
-        rel="noreferrer"
-        aria-label="Chat on WhatsApp"
-        title="Chat on WhatsApp"
+        href={emailLink('Hi Meenu, I would like to make an inquiry about your programs.')}
+        aria-label="Email Meenu"
+        title="Email Meenu"
       >
-        <WhatsAppIcon className="sticky-icon" size={19} />
-        <span className="sticky-label">WHATSAPP</span>
+        <Mail className="sticky-icon" size={19} aria-hidden="true" />
+        <span className="sticky-label">EMAIL</span>
       </a>
 
       {/* Book Discovery Call Button */}

@@ -124,7 +124,7 @@ export default function GlutenFreePage() {
         headlineHighlight="Or Celiac Disease?"
         text="Work with Meenu Balaji to pinpoint your exact food triggers without unnecessary restriction—built around real Indian meals."
         primaryCtaText="Book Your Free Discovery Call"
-        secondaryCtaText="Chat on WhatsApp"
+        secondaryCtaText="Email Meenu"
       />
     </div>
   )
