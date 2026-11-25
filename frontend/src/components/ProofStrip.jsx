@@ -28,7 +28,7 @@ export default function ProofStrip() {
           <Counter to={14} suffix="+" label="Years of Nutrition Practice" />
           <Counter to={4500} suffix="+" label="Clients" />
           <Counter to={350} suffix="+" label="Nutritionists Trained" />
-          <Counter to={3} suffix=" Countries" label="India • UK • New Zealand" />
+          <Counter to={4} suffix=" Countries" label="India • UK • New Zealand • Canada" />
         </Reveal>
 
         <p>Trusted by public figures, founders, international-level athletes, and health professionals across India and internationally.</p>
