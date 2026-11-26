@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect } from 'react'
+import { useEffect } from 'react'
 import { BrowserRouter, Navigate, Routes, Route, useLocation } from 'react-router-dom'
 import { MORE_CARE_SLUGS, PAGES } from './data/site'
 import { BookProvider } from './context/Book'
@@ -143,14 +143,6 @@ function PublicSite() {
 }
 
 
-const AdminPage = lazy(() => import('./admin/AdminPage'))
-function Application() {
-  const { pathname } = useLocation()
-  if (pathname === '/admin' || pathname.startsWith('/admin/')) {
-    return <Suspense fallback={<div role="status" style={{ padding: 40 }}>Opening blog studio…</div>}><Routes><Route path="/admin/*" element={<AdminPage />} /></Routes></Suspense>
-  }
-  return <PublicSite />
-}
 export default function App() {
-  return <BrowserRouter><Application /></BrowserRouter>
+  return <BrowserRouter><PublicSite /></BrowserRouter>
 }

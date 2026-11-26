@@ -1,6 +1,7 @@
 import { Search, Users, TrendingUp, Globe } from 'lucide-react'
 import { WHY_PRAGMATIC } from '../data/site'
 import Section from './Section'
+import healthyEatingImg from '../assets/why-pragmatic-healthy-eating.jpg'
 
 export default function WhyPragmatic() {
   const getIcon = (idx) => {
@@ -26,6 +27,15 @@ export default function WhyPragmatic() {
       title="Why Pragmatic Nutrition?"
       lead="Built for real life: non-extreme, symptom-led, and centered around practical Indian home meals."
     >
+      <div className="why-pragmatic-banner">
+        <img
+          src={healthyEatingImg}
+          alt="Woman enjoying a balanced, nourishing everyday meal at a sunlit table"
+          className="why-pragmatic-banner-img"
+          loading="lazy"
+        />
+      </div>
+
       <div className="section-divider-row" aria-hidden="true">
         <span className="divider-label">EVIDENCE.</span>
         <span className="divider-line" />

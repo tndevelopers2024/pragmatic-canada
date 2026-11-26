@@ -29,7 +29,7 @@ export default function Footer() {
               <img src={logoImg} alt="Pragmatic Nutrition - Meenu Balaji" className="osmo-footer-logo-img" />
             </Link>
             <p className="osmo-brand-desc">
-              Personalised, evidence-based nutrition support for Gut Health, Sports Nutrition, and Clinical Care.
+              Personalised, evidence-based nutrition support for Gut Health and Sports Nutrition.
             </p>
             <p className="osmo-brand-founder">
               Founded & led by <strong>Meenu Balaji, M.H.Sc</strong>. 14+ years of clinical practice.

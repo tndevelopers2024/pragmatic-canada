@@ -1649,9 +1649,20 @@ a.btn {
   width: 100%;
   overflow: hidden;
   position: relative;
-  mask-image: linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
   padding: 6px 0;
+  /* Fallback for reduced-motion: allow horizontal scroll */
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track-outer {
+    overflow-x: auto;
+    overflow-y: hidden;
+    mask-image: none;
+    -webkit-mask-image: none;
+    scrollbar-width: none;
+  }
+  .marquee-track-outer::-webkit-scrollbar { display: none; }
 }
 .marquee-track {
   display: flex;
@@ -1681,10 +1692,10 @@ a.btn {
   align-items: center;
   justify-content: center;
   background-color: var(--color-primary-soft);
-  padding: 8px clamp(16px, 2vw, 24px);
+  padding: 8px clamp(12px, 2vw, 24px);
   border-radius: 12px;
   height: 54px;
-  min-width: clamp(130px, 15vw, 170px);
+  min-width: clamp(110px, 14vw, 170px);
   border: 1px solid var(--color-border-subtle);
   box-shadow: var(--shadow-sm);
   transition: transform 0.25s var(--ease-reveal), background-color 0.2s;
@@ -1904,6 +1915,23 @@ a.btn {
 /* --------------------------------------------------------------------------
    10. Clinical Philosophy (Clean White Background #FFFFFF)
    -------------------------------------------------------------------------- */
+.why-pragmatic-banner {
+  margin-bottom: clamp(24px, 3vw, 36px);
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--color-border-subtle);
+  box-shadow: var(--shadow-sm);
+  aspect-ratio: 16 / 8;
+  max-height: 540px;
+  width: 100%;
+}
+.why-pragmatic-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+  display: block;
+}
 .why-pragmatic-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -1967,6 +1995,10 @@ a.btn {
   }
 }
 @media (max-width: 560px) {
+  .why-pragmatic-banner {
+    aspect-ratio: 16 / 9;
+    border-radius: 16px;
+  }
   .why-pragmatic-grid {
     grid-template-columns: 1fr;
   }
@@ -3807,7 +3839,7 @@ a.btn {
 
 .clinical-cta-grid {
   display: grid;
-  grid-template-columns: 1.16fr 0.84fr;
+  grid-template-columns: 1fr;
   gap: clamp(32px, 4vw, 56px);
   align-items: center;
   position: relative;
@@ -8695,7 +8727,8 @@ a.media-read-badge:hover {
     transform: none !important;
   }
   .marquee-track {
-    animation: none !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
   }
 }
 

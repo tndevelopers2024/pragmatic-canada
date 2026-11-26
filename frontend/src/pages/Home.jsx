@@ -5,7 +5,6 @@ import Champions from '../components/Champions'
 import CoreAreas from '../components/CoreAreas'
 import ResultsFilter from '../components/ResultsFilter'
 import WhyPragmatic from '../components/WhyPragmatic'
-import GutAssessmentSection from '../components/GutAssessmentSection'
 import Faq from '../components/Faq'
 import CtaBand from '../components/CtaBand'
 import { RESULTS } from '../data/site'
@@ -39,14 +38,7 @@ export default function Home() {
       {/* 5. Clinical Philosophy: The Pragmatic Approach */}
       <WhyPragmatic />
 
-      {/* 6. Precision Care: Data-Led Diagnostic Testing */}
-
-
-
-      {/* 9. Comprehensive Gut Health Assessment Spotlight */}
-      <GutAssessmentSection />
-
-      {/* 9. Social Proof: Verified Patient Clinical Outcomes */}
+      {/* 6. Social Proof: Verified Patient Clinical Outcomes */}
       <ResultsFilter
         eyebrow="REAL CLIENTS REAL OUTCOMES"
         heading="What People Say"

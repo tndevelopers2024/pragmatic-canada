@@ -312,254 +312,469 @@ export const SUB_PAGES_DATA = {
     title: 'IBS & Bloating: Relieve Cramps, Gas & Distension with Food-First Science',
     metaTitle: 'IBS & Bloating Nutrition Support | Meenu Balaji, Vancouver, BC',
     metaDesc: 'Personalised nutrition support for IBS and bloating with Meenu Balaji, M.H.Sc., based in Vancouver, BC.',
-    heroBadge: 'CLINICAL IBS & BLOATING PROTOCOL',
+    heroBadge: 'IBS & BLOATING NUTRITION SUPPORT',
     headline: 'Stop Living Around Your Stomach',
     subtitle:
-      'Painful cramping, unpredictable bowel movements, and waking up flat only to look six months pregnant by dinner. IBS is real, measurable, and treatable without extreme elimination.',
+      'Painful cramping, unpredictable bowel movements, and bloating. Understanding your dietary patterns, fibre intake, and individual food tolerance can help guide practical everyday choices.',
     trustItems: [
-      '14+ Years Clinical Experience',
-      'Food-First Indian Nutrition',
+      '14+ Years of Nutrition Practice',
+      'Practical Indian Food Guidance',
       'No Extreme Elimination'
     ],
     heroImage: '/images/heroes/stock/ibs-bloating.jpg',
     heroImageAlt: 'Warm ginger and lemon digestive herbal infusion with fresh ginger root',
-    heroImageCaption: 'Low-FODMAP & Motility Relief',
+    heroImageCaption: 'Low-FODMAP & Digestive Comfort',
+    causesEyebrow: 'DIGESTIVE WELLNESS',
+    causesTitle: 'Understanding Factors That Influence Digestive Comfort',
+    causesSubtitle:
+      'Digestive symptoms can have several contributing factors. Understanding these factors can help guide appropriate food and lifestyle choices alongside medical care when required.',
     rootCauses: [
       {
         title: 'Visceral Hypersensitivity',
-        desc: 'Normal amounts of gas and digestion trigger sharp pain signals to the brain due to heightened gut nerve sensitivity.'
+        desc: 'Some people experience discomfort or pain in response to normal intestinal activity, including gas and bowel movements. This heightened sensitivity is recognised in disorders of gut-brain interaction.'
       },
       {
-        title: 'Bacterial Fermentation Dysbiosis',
-        desc: 'Imbalanced gut bacteria fermenting carbohydrates too quickly in the small bowel, producing rapid hydrogen and methane gas.'
+        title: 'Gut Microbiota and Fermentation',
+        desc: 'Gut microorganisms ferment certain carbohydrates and produce gases such as hydrogen and carbon dioxide. Differences in fermentation, intestinal sensitivity and gas handling may influence bloating.'
       },
       {
-        title: 'Altered Gut Motility',
-        desc: 'Spastic contractions causing sudden diarrhea (IBS-D) or sluggish migrating motor complexes causing severe constipation (IBS-C).'
+        title: 'Intestinal Motility and Bowel Habits',
+        desc: 'Changes in intestinal movement can influence stool consistency, frequency and urgency. These patterns vary between individuals and may contribute to constipation, diarrhoea or alternating bowel habits.'
       },
       {
-        title: 'Gut-Brain Axis Stress',
-        desc: 'Stress hormones altering intestinal permeability and shutting down digestive enzyme secretions during stressful workdays.'
+        title: 'Gut-Brain Interactions',
+        desc: 'Stress, sleep, emotional well-being and gut signalling can influence digestive sensations and bowel function. Nutrition is one component of a broader approach to digestive well-being.'
       }
     ],
+    protocolEyebrow: 'EVIDENCE-INFORMED NUTRITION',
+    protocolTitle: 'Food-First Nutrition Strategies',
+    protocolSubtitle:
+      'Nutrition guidance considers your existing dietary patterns, food preferences, cultural background and individual tolerance. The objective is to support dietary adequacy and variety without unnecessary food restrictions.',
     protocolPoints: [
       {
         step: '1',
-        title: 'Indian Low-FODMAP Adaptation',
-        desc: 'We adapt clinical low-FODMAP principles to Indian kitchens—replacing high-FODMAP garlic/onion with hing and ginger infused oils, and balancing dal varieties.'
+        title: 'Indian Food and Low-FODMAP Education',
+        desc: 'Understand how fermentable carbohydrates in common foods can influence symptoms in some individuals. Explore suitable cooking methods, portion considerations and alternatives for commonly used ingredients such as onion, garlic and certain pulses.'
       },
       {
         step: '2',
-        title: 'Digestive Motility & Spasm Relief',
-        desc: 'Targeted herbal infusions (peppermint, ajwain, fennel) and magnesium forms that relax smooth intestinal muscles without habit-forming laxatives.'
+        title: 'Fibre, Hydration and Eating Patterns',
+        desc: 'Explore appropriate fibre sources, meal composition, fluid intake and eating patterns. Fibre choices and amounts should be individualised, particularly when constipation, diarrhoea or bloating are present.'
       },
       {
         step: '3',
-        title: 'Strategic Prebiotic Reintroduction',
-        desc: 'We never keep you on a low-FODMAP diet forever. We systematically test and reintroduce lentils, fruits, and grains so your microbiome regains full resilience.'
+        title: 'Gradual Food Reintroduction and Dietary Variety',
+        desc: 'Avoid unnecessary long-term elimination. Where appropriate, work with a registered dietitian or healthcare professional on structured dietary approaches and food reintroduction, helping maintain nutritional adequacy and dietary variety.'
       }
     ],
+    roadmapEyebrow: 'YOUR NUTRITION JOURNEY',
+    roadmapTitle: 'A Progressive Approach to Digestive Wellness',
+    roadmapSubtitle:
+      'Nutrition needs and symptom patterns vary. These stages describe possible areas of nutritional support, not a guaranteed treatment or recovery timeline.',
+    roadmapPhases: [
+      {
+        step: '01',
+        timeline: 'Stage 01',
+        phase: 'Understanding Your Dietary Patterns',
+        title: 'Review food preferences and routines',
+        desc: 'Review food preferences, eating routines, fibre intake, hydration, lifestyle factors and reported digestive experiences. Identify areas where practical dietary adjustments may be useful.'
+      },
+      {
+        step: '02',
+        timeline: 'Stage 02',
+        phase: 'Individualised Nutrition Guidance',
+        title: 'Support nutritional adequacy and comfort',
+        desc: 'Develop appropriate food choices, meal patterns and strategies to support nutritional adequacy and digestive comfort, taking individual tolerance into account.'
+      },
+      {
+        step: '03',
+        timeline: 'Stage 03',
+        phase: 'Building Dietary Variety and Confidence',
+        title: 'Sustainable, varied eating pattern',
+        desc: 'Review progress, reassess food choices and work towards a sustainable, varied eating pattern without unnecessary restrictions.'
+      }
+    ],
+    faqTitle: 'Questions About IBS & Bloating',
     faq: [
       {
-        q: 'Can IBS be cured permanently through diet?',
-        a: 'While IBS is classified medically as a functional disorder, the vast majority of our clients achieve 85–95% symptom resolution and return to normal eating once mucosal inflammation, dysbiosis, and food triggers are systematically addressed.'
+        q: 'Can IBS symptoms improve with nutrition changes?',
+        a: 'Dietary patterns, meal composition, fibre intake and individual food tolerance can influence digestive comfort in some people with IBS. Nutrition strategies may help individuals identify foods and eating patterns that suit their needs. Responses vary, and IBS management may require support from a physician, gastroenterologist or registered dietitian.'
       },
       {
         q: 'Do I have to stop eating Indian food or spices for IBS?',
-        a: 'No! Many Indian spices (turmeric, cumin, coriander, ginger, fennel) are potent anti-inflammatory and carminative agents. We only modify high-irritant chilies and fermentable alliums temporarily during the initial reset phase.'
+        a: 'No. Many everyday spices and familiar foods can be adapted to individual tolerance rather than automatically eliminated.'
       }
     ]
   },
 
   'acidity-gerd': {
     slug: 'acidity-gerd',
-    title: 'Acidity & GERD: End Heartburn & Reflux Without Giving Up Real Food',
-    metaTitle: 'Acidity & GERD Nutrition Support | Meenu Balaji, Vancouver, BC',
-    metaDesc: 'Evidence-based nutrition for acid reflux, GERD, and chronic acidity. Address low stomach acid and LES pressure with Indian food-first protocols.',
-    heroBadge: 'CLINICAL GERD & ACID REFLUX CARE',
-    headline: 'Resolve the True Cause of Acid Reflux',
+    title: 'Acidity & Digestive Discomfort: Food-First Nutrition Guidance',
+    metaTitle: 'Acidity & Digestive Discomfort Nutrition Support | Meenu Balaji, Vancouver, BC',
+    metaDesc: 'Food-first nutrition guidance for acidity, heartburn, and digestive discomfort with Meenu Balaji, Vancouver, BC.',
+    heroBadge: 'ACIDITY & DIGESTIVE COMFORT',
+    headline: 'Acidity & Digestive Discomfort: Food-First Nutrition Guidance',
     subtitle:
-      'Daily antacids and PPIs only suppress stomach acid without fixing why it splashes upward. We restore lower esophageal sphincter tone, stomach pH, and mucosal comfort.',
+      'Experiencing a burning sensation after meals, upper abdominal discomfort, sour burps or digestive uneasiness? Understanding your eating patterns, food choices and individual tolerance can help you make more informed decisions about digestive wellness.',
     trustItems: [
-      '14+ Years Clinical Experience',
-      'Stomach pH & LES Tone Support',
-      'Food-First Indian Nutrition'
+      '14+ Years of Nutrition Practice',
+      'Evidence-Informed Nutrition',
+      'Practical Indian Food Guidance'
     ],
     heroImage: '/images/heroes/stock/acidity-gerd.jpg',
     heroImageAlt: 'Soothing herbal flower infusion in glass mug on natural linen',
-    heroImageCaption: 'Stomach pH & Esophageal Comfort',
+    heroImageCaption: 'Digestive Comfort & Eating Patterns',
+    causesEyebrow: 'DIGESTIVE WELLNESS',
+    causesTitle: 'Factors That Can Influence Digestive Comfort',
+    causesSubtitle:
+      'Acidity is a commonly used term for different digestive sensations, including upper abdominal burning, heartburn, sour taste and post-meal discomfort. These symptoms can have different causes and should not automatically be attributed to excess or insufficient stomach acid.',
     rootCauses: [
       {
-        title: 'Hypochlorhydria (Low Stomach Acid)',
-        desc: 'Paradoxically, low stomach acid delays gastric emptying, causing food to ferment and push acidic fumes upward through a relaxed esophageal sphincter.'
+        title: 'Meal Composition and Individual Food Tolerance',
+        desc: 'Large meals, high-fat foods and certain beverages may contribute to digestive discomfort in some individuals. Food tolerance varies, and identifying personal patterns is more useful than following extensive elimination lists.'
       },
       {
-        title: 'Elevated Intra-Abdominal Pressure',
-        desc: 'Excessive post-meal fermentation and gas accumulation in the stomach exerting physical upward pressure against the diaphragm.'
+        title: 'Meal Timing and Eating Habits',
+        desc: 'Eating large meals close to bedtime, lying down soon after eating and irregular eating patterns may contribute to discomfort. Meal timing and portion sizes are worth considering.'
       },
       {
-        title: 'Weakened Esophageal Mucosal Lining',
-        desc: 'Loss of the protective bicarbonate-mucus layer in the esophagus, making even minor reflux episodes feel intensely painful.'
+        title: 'Digestive Sensitivity',
+        desc: 'People can experience different levels of sensitivity to normal digestive processes. The relationship between food intake, digestive sensations and gut-brain signalling can influence how comfortable someone feels after eating.'
       },
       {
-        title: 'Late Night Meals & Circadian Misalignment',
-        desc: 'Eating heavy or oily dinners within 2 hours of sleeping, impairing gravity-assisted gastric clearing.'
+        title: 'Lifestyle and Daily Routines',
+        desc: 'Sleep, stress, physical activity and eating habits can influence digestive experiences. A broader understanding of daily routines can help identify practical areas for improvement.'
       }
     ],
+    protocolEyebrow: 'EVIDENCE-INFORMED NUTRITION',
+    protocolTitle: 'Food-First Nutrition Guidance',
+    protocolSubtitle:
+      'We explore your existing eating patterns, food preferences, cooking methods and daily routines to help you develop a balanced and sustainable approach to digestive wellness.',
     protocolPoints: [
       {
         step: '1',
-        title: 'Stomach Acid Priming',
-        desc: 'Stimulating natural hydrochloric acid and pepsin secretion with gentle bitter greens, ginger infusions, and calibrated meal sequencing.'
+        title: 'Understanding Food Choices and Tolerance',
+        desc: 'Explore how meal composition, portion sizes, cooking methods and individual food preferences relate to your reported digestive experiences. Common dietary triggers can vary considerably between individuals.'
       },
       {
         step: '2',
-        title: 'Mucosal Barrier Soothing',
-        desc: 'Soothe inflamed esophageal tissue with natural demulcent foods—slippery elm, deglycyrrhizinated licorice (DGL), and targeted cooling Indian herbs.'
+        title: 'Balanced Meal Patterns',
+        desc: 'Consider meal timing, portion distribution, food variety and hydration. Practical adjustments can help establish more comfortable and consistent eating routines without unnecessarily restricting familiar foods.'
       },
       {
         step: '3',
-        title: 'Meal Timing & Circadian Syncing',
-        desc: 'Restructuring meal density so lunches carry metabolic fire and dinners are light, easily digested, and eaten at least 3 hours prior to sleep.'
+        title: 'Indian Food Adaptations',
+        desc: 'Retain familiar Indian meals while considering individual food preferences and tolerance. Explore suitable combinations of grains, vegetables, protein sources and cooking methods without automatically eliminating spices or traditional foods.'
       }
     ],
-    faq: [
+    roadmapEyebrow: 'YOUR NUTRITION JOURNEY',
+    roadmapTitle: 'A Progressive Approach to Digestive Wellness',
+    roadmapSubtitle:
+      'Nutrition needs and digestive experiences vary. Our approach focuses on understanding existing dietary habits and developing sustainable food choices rather than promising a fixed recovery timeline.',
+    roadmapPhases: [
       {
-        q: 'Why do my antacid tablets stop working after a while?',
-        a: 'PPI antacids neutralize stomach acid, which initially relieves the burn. However, chronic acid suppression impairs protein digestion, reduces B12 and iron absorption, and allows bacteria to proliferate, creating even more rebound gas and pressure.'
+        step: '01',
+        timeline: 'Phase 1',
+        phase: 'Understand Your Eating Patterns',
+        title: 'Review habits and routines',
+        desc: 'Review your food preferences, meal timings, portion sizes, hydration and daily routines. Identify areas where practical dietary adjustments may be useful.'
       },
       {
-        q: 'Can I drink chai or coffee if I have GERD?',
-        a: 'We evaluate your tolerance. Often, switching the timing, avoiding empty-stomach caffeine, or substituting with soothing herbal alternatives allows you to reintroduce gentle chai once the esophageal lining is healed.'
+        step: '02',
+        timeline: 'Phase 2',
+        phase: 'Personalised Nutrition Guidance',
+        title: 'Balanced meal composition',
+        desc: 'Explore balanced meal composition, suitable food choices and individual eating patterns while maintaining nutritional adequacy and dietary variety.'
+      },
+      {
+        step: '03',
+        timeline: 'Phase 3',
+        phase: 'Build Sustainable Eating Habits',
+        title: 'Varied, practical eating pattern',
+        desc: 'Review progress, refine food choices and develop a varied, practical eating pattern that fits your lifestyle and cultural preferences.'
       }
+    ],
+    faqTitle: 'Questions About Acidity and Digestive Discomfort',
+    faq: [
+      {
+        q: 'What foods commonly contribute to acidity?',
+        a: 'Some people experience increased discomfort with coffee, tea, chocolate, high-fat meals, spicy foods, citrus fruits or certain other foods. However, these are not universal triggers. Individual tolerance and symptom patterns matter more than blanket food restrictions.'
+      },
+      {
+        q: 'Can I drink chai or coffee if I experience acidity?',
+        a: 'Not everyone needs to stop drinking chai or coffee. Caffeine may contribute to symptoms in some individuals. Consider the amount, preparation, timing and your personal response rather than eliminating these beverages automatically.'
+      },
+      {
+        q: 'Should I avoid Indian spices if I experience acidity?',
+        a: 'No. Spices do not affect everyone in the same way. Certain spicy preparations may aggravate symptoms in some people, while others tolerate them comfortably. The aim is to understand individual preferences and tolerance.'
+      },
+      {
+        q: 'Does acidity always mean excess stomach acid?',
+        a: 'No. The term acidity is often used to describe several different digestive sensations. Burning or upper abdominal discomfort alone cannot establish whether someone has excessive or insufficient stomach acid. Persistent symptoms require appropriate medical assessment.'
+      },
+      {
+        q: 'Should I stop taking antacids or acid-suppressing medication?',
+        a: 'No. Do not discontinue prescribed medication or change its dosage based on nutrition advice. Discuss medication concerns, prolonged use or recurring symptoms with your physician or pharmacist.'
+      },
+      {
+        q: 'When should I seek medical assessment?',
+        a: 'Frequent, persistent or unexplained symptoms should be evaluated by a healthcare professional. Difficulty swallowing, unexplained weight loss, persistent vomiting, blood in vomit or black stools require prompt medical attention. Chest pain or pressure accompanied by breathlessness, sweating or other possible heart attack symptoms requires emergency assessment.'
+      }
+    ],
+    ctaHeadline: 'Looking for Practical Nutrition Guidance?',
+    ctaText: 'Speak with Meenu Balaji about your food preferences, nutritional goals and lifestyle. Explore practical, evidence-informed nutrition guidance built around your individual needs and familiar foods.',
+    disclaimer: [
+      'Pragmatic Nutrition provides nutrition education, general wellness guidance and food and lifestyle recommendations. Our services do not include medical diagnosis or treatment of digestive disorders. Nutrition guidance is not a substitute for medical assessment or care. Individuals experiencing persistent or concerning digestive symptoms should consult an appropriate healthcare professional.',
+      'Individual experiences and responses to dietary changes vary. No specific health outcome is guaranteed.'
     ]
   },
 
   'constipation-digestion': {
     slug: 'constipation-digestion',
-    title: 'Constipation & Digestion: Restore Daily Motility & Comfortable Elimination',
-    metaTitle: 'Chronic Constipation & Motility Nutritionist India | Meenu Balaji',
-    metaDesc: 'Holistic nutrition for chronic constipation, sluggish digestion, and incomplete evacuation. Food-first prokinetic protocols by Meenu Balaji.',
-    heroBadge: 'MOTILITY & BOWEL REGULARITY PROTOCOL',
-    headline: 'Achieve Effortless, Natural Daily Bowel Movements',
+    title: 'Constipation & Bowel Regularity: Food-First Nutrition Guidance',
+    metaTitle: 'Constipation & Bowel Regularity Nutrition Support | Meenu Balaji, Vancouver, BC',
+    metaDesc: 'Food-first nutrition guidance for constipation, dietary fibre, hydration and everyday bowel regularity by Meenu Balaji.',
+    heroBadge: 'CONSTIPATION & BOWEL REGULARITY',
+    headline: 'Constipation & Bowel Regularity: Food-First Nutrition Guidance',
     subtitle:
-      'If you rely on isabgol, senna teas, or harsh laxatives just to have a bowel movement, your migrating motor complex needs clinical nourishment, not forceful stimulation.',
+      'Hard stools, infrequent bowel movements, straining or a feeling of incomplete evacuation can affect everyday comfort. Understanding your fibre intake, food choices, hydration and daily routines can help you make more informed decisions about bowel health.',
     trustItems: [
-      '14+ Years Clinical Experience',
-      'Natural Motility & MMC Support',
-      'No Habit-Forming Laxatives'
+      '14+ Years of Nutrition Practice',
+      'Practical Indian Food Guidance',
+      'Individualised Nutrition Education'
     ],
     heroImage: '/images/heroes/stock/constipation-digestion.jpg',
     heroImageAlt: 'High-fibre rolled oats topped with fresh figs and pumpkin seeds',
-    heroImageCaption: 'Soluble Fibre & Natural MMC Motility',
+    heroImageCaption: 'Dietary Fibre & Everyday Bowel Habits',
+    causesEyebrow: 'DIGESTIVE WELLNESS',
+    causesTitle: 'Factors That Influence Bowel Regularity',
+    causesSubtitle:
+      'Bowel habits vary between individuals. Frequency alone does not determine whether someone is constipated. Stool consistency, ease of passage and the feeling of complete evacuation are also important.',
     rootCauses: [
       {
-        title: 'Sluggish Migrating Motor Complex (MMC)',
-        desc: 'The electrical cleansing wave of the small intestine is paralyzed by frequent grazing, chronic stress, or past food poisoning.'
+        title: 'Dietary Fibre Intake',
+        desc: 'Insufficient dietary fibre may contribute to hard stools and reduced bowel regularity. Both soluble and insoluble fibre contribute to digestive health, although individual tolerance and the rate of dietary changes matter.'
       },
       {
-        title: 'Methane-Producing Archaea Overgrowth',
-        desc: 'Intestinal Methanogen Overgrowth (IMO) produces methane gas that acts as a local paralytic agent on intestinal nerve pathways.'
+        title: 'Fluid Intake',
+        desc: 'Inadequate fluid intake can contribute to hard stools, particularly when dietary fibre intake increases. Fluid requirements vary according to individual circumstances, activity and climate.'
       },
       {
-        title: 'Inappropriate Fiber Balance',
-        desc: 'Consuming excessive coarse insoluble fiber (raw salads, bran) without adequate soluble gel-forming fibers and electrolyte hydration.'
+        title: 'Eating Patterns and Daily Routines',
+        desc: 'Irregular eating habits, frequently ignoring the urge to pass stools and inconsistent daily routines may influence bowel habits.'
       },
       {
-        title: 'Bile Acid Deficiency & Dehydration',
-        desc: 'Sluggish liver bile flow leading to dry, hard stool transit through the colon and incomplete rectal evacuation.'
+        title: 'Physical Activity and Lifestyle',
+        desc: 'Physical activity, sleep patterns and daily routines can influence bowel regularity. Prolonged inactivity may contribute to constipation in some individuals.'
       }
     ],
+    protocolEyebrow: 'EVIDENCE-INFORMED NUTRITION',
+    protocolTitle: 'Food-First Nutrition Guidance',
+    protocolSubtitle:
+      'We explore practical ways to improve dietary variety, fibre intake and everyday eating habits while retaining familiar Indian foods.',
     protocolPoints: [
       {
         step: '1',
-        title: 'Soluble Gel Fibers & Osmotic Hydration',
-        desc: 'Calibrating optimal ratios of soaked chia, stewed apples, flax, and cooked root vegetables paired with electrolyte-rich hydration.'
+        title: 'Building Dietary Fibre Gradually',
+        desc: 'Explore fibre-containing foods such as oats, vegetables, fruits, whole grains, lentils, beans, nuts and seeds. Consider both soluble and insoluble fibre sources, adjusting food choices and portions according to individual tolerance.'
       },
       {
         step: '2',
-        title: 'Natural Food Prokinetics',
-        desc: 'Stimulating small-bowel sweeping waves using ginger extracts, artichoke compounds, and gentle magnesium glycinate/citrate.'
+        title: 'Hydration and Balanced Food Choices',
+        desc: 'Review fluid intake alongside dietary fibre. Include a variety of water-rich foods, vegetables, fruits and balanced meals. Adequate fluid intake is particularly important when increasing fibre.'
       },
       {
         step: '3',
-        title: 'Meal Spacing & Bowel Routine Training',
-        desc: 'Establishing 3.5 to 4-hour fasting windows between meals to allow the MMC cleansing wave to complete uninterrupted sweeps.'
+        title: 'Consistent Eating and Bowel Habits',
+        desc: 'Establish practical daily routines, regular meals and opportunities for comfortable bowel movements. Physical activity and responding to the natural urge to pass stools can also support regular habits.'
       }
     ],
-    faq: [
+    roadmapEyebrow: 'YOUR NUTRITION JOURNEY',
+    roadmapTitle: 'A Progressive Approach to Bowel Health',
+    roadmapSubtitle:
+      'Nutrition needs and bowel habits differ. Our approach focuses on understanding existing food choices and developing sustainable eating patterns rather than promising a fixed recovery timeline.',
+    roadmapPhases: [
       {
-        q: 'Why did eating more raw salads make my constipation worse?',
-        a: 'Raw vegetables contain heavy insoluble cellulose that requires high digestive power and abundant moisture. In sluggish bowels, raw salads act like dry brushwood, worsening bloating and creating hard fecal impaction. Cooked, warm vegetables with healthy fats work significantly better.'
+        step: '01',
+        timeline: 'Phase 1',
+        phase: 'Review Your Existing Food Patterns',
+        title: 'Explore current fibre and routines',
+        desc: 'Explore current fibre intake, fluid consumption, food preferences, meal patterns and lifestyle routines. Identify areas where dietary variety and consistency could be improved.'
       },
       {
-        q: 'Is it safe to take psyllium husk (isabgol) every night?',
-        a: 'Isabgol can be helpful, but when taken without sufficient water or in cases of methane SIBO, it can cause severe gas trapping and abdominal pain. We teach you how to achieve regular bowel movements through real food without lifelong dependency on supplements.'
+        step: '02',
+        timeline: 'Phase 2',
+        phase: 'Build a Balanced Eating Pattern',
+        title: 'Suitable fibre and meal combinations',
+        desc: 'Explore suitable fibre-containing foods, portion sizes, hydration and practical meal combinations that fit your preferences and individual tolerance.'
+      },
+      {
+        step: '03',
+        timeline: 'Phase 3',
+        phase: 'Maintain Dietary Variety and Consistency',
+        title: 'Sustainable everyday habits',
+        desc: 'Develop sustainable eating habits with a varied selection of vegetables, fruits, whole grains, pulses, nuts and seeds, while reviewing individual food tolerance.'
       }
+    ],
+    faqTitle: 'Questions About Constipation and Bowel Regularity',
+    faq: [
+      {
+        q: 'Why can eating more raw vegetables sometimes make constipation feel worse?',
+        a: 'Increasing fibre suddenly can cause gas, bloating and abdominal discomfort, particularly when someone is not accustomed to a higher-fibre diet. Some individuals find cooked vegetables easier to tolerate. This does not mean raw vegetables are inherently unsuitable. Gradually increasing fibre and including a variety of sources can be more comfortable.'
+      },
+      {
+        q: 'Is psyllium husk (isabgol) safe to consume regularly?',
+        a: 'Psyllium is a soluble fibre that absorbs water and helps increase stool bulk. It is commonly used as a fibre supplement. Adequate fluid intake and appropriate use are important. People with swallowing difficulties, suspected bowel obstruction or significant unexplained symptoms should seek medical advice before using fibre supplements.'
+      },
+      {
+        q: 'How much fibre should I consume?',
+        a: 'Fibre requirements vary with age, sex and individual circumstances. Increasing fibre gradually through vegetables, fruits, legumes, whole grains, nuts and seeds is a practical starting point. Individual tolerance and adequate fluid intake should also be considered.'
+      },
+      {
+        q: 'Does drinking more water automatically relieve constipation?',
+        a: 'Not necessarily. Adequate hydration is important, particularly when fibre intake increases, but drinking excessive amounts of water does not automatically resolve constipation. Fluid requirements should be appropriate to individual needs.'
+      },
+      {
+        q: 'Should I avoid lentils and beans if I have constipation?',
+        a: 'Not automatically. Lentils and beans provide dietary fibre and valuable nutrients. Introduce or adjust portions according to individual tolerance, preparation methods and overall dietary intake.'
+      },
+      {
+        q: 'When should I seek medical assessment?',
+        a: 'Persistent or unexplained constipation should be discussed with a healthcare professional. Blood in stools, unexplained weight loss, persistent abdominal pain, vomiting, anaemia or a sudden change in bowel habits require medical evaluation.'
+      }
+    ],
+    ctaHeadline: 'Looking for Practical Nutrition Guidance?',
+    ctaText: 'Speak with Meenu Balaji about your food preferences, nutritional goals and lifestyle. Explore practical, evidence-informed nutrition guidance built around your individual needs and familiar foods.',
+    disclaimer: [
+      'Pragmatic Nutrition provides nutrition education, general wellness guidance and food and lifestyle recommendations. Our services do not include medical diagnosis or treatment of digestive disorders. Persistent, unexplained or concerning bowel symptoms should be assessed by an appropriate healthcare professional.',
+      'Individual experiences and responses to dietary changes vary. No particular health outcome is guaranteed.'
     ]
   },
 
   'sibo-gluten-intolerance': {
     slug: 'sibo-gluten-intolerance',
-    title: 'Nutrition Support for SIBO & Gluten Intolerance',
-    metaTitle: 'SIBO & Gluten Intolerance Nutrition Support | Meenu Balaji, Vancouver, BC',
-    metaDesc: 'Specialized clinical protocols for SIBO (Hydrogen, Methane) and Non-Celiac Gluten Sensitivity. Advanced breath testing & gut barrier restoration.',
-    heroBadge: 'ADVANCED SIBO & FOOD SENSITIVITY CARE',
-    headline: 'Resolve SIBO & Regain Food Tolerance',
+    title: 'Food Sensitivities & Gluten-Free Nutrition Guidance',
+    metaTitle: 'Food Sensitivities & Gluten-Free Nutrition Guidance | Meenu Balaji, Vancouver, BC',
+    metaDesc: 'Practical food guidance for food sensitivities and gluten-free eating with Meenu Balaji, Vancouver, BC.',
+    heroBadge: 'FOOD SENSITIVITIES & GLUTEN-FREE EATING',
+    headline: 'Practical food guidance for greater confidence in everyday eating',
     subtitle:
-      'Reacting to everyday foods, feeling severely bloated within 30 minutes of eating, and noticing brain fog? We address bacterial relocation, leaky gut, and intestinal immunity.',
+      'Experiencing discomfort after certain foods or finding it difficult to navigate a gluten-free diet? Understanding food ingredients, dietary patterns and individual tolerance can make everyday food choices less confusing. At Pragmatic Nutrition, the focus is on practical nutrition education, balanced food choices and culturally familiar meals.',
     trustItems: [
-      '14+ Years Clinical Experience',
-      'Breath-Test & Microbiome Led',
-      'Phased Reintroduction Protocol'
+      '14+ Years of Nutrition Practice',
+      'Evidence-Informed Food Guidance',
+      'Practical Indian Food Adaptations'
     ],
     heroImage: '/images/heroes/stock/sibo-gluten.jpg',
     heroImageAlt: 'Naturally gluten-free quinoa, roasted chickpeas and greens in ceramic bowl',
-    heroImageCaption: 'Targeted SIBO & Gut Barrier Repair',
+    heroImageCaption: 'Naturally Gluten-Free Whole Foods',
+    causesEyebrow: 'FOOD SENSITIVITIES & GLUTEN-FREE EATING',
+    causesTitle: 'Understanding Food Choices and Digestive Comfort',
+    causesSubtitle:
+      'Food-related symptoms can have different explanations. A reaction after eating does not necessarily mean that a particular food is harmful or that you have an intolerance. Understanding the context, frequency and nature of symptoms is important.',
     rootCauses: [
       {
-        title: 'Small Intestinal Bacterial Overgrowth (SIBO)',
-        desc: 'Colonic bacteria migrating upward into the small intestine where nutrients should be absorbed, fermenting carbohydrates prematurely.'
+        title: 'Gluten and Coeliac Disease',
+        desc: 'Gluten is a group of proteins found in wheat, barley and rye. People with coeliac disease must follow a strict gluten-free diet because gluten triggers an immune response that damages the small intestine. Coeliac disease requires medical assessment and appropriate testing before removing gluten.'
       },
       {
-        title: 'Intestinal Hyperpermeability (Leaky Gut)',
-        desc: 'Loosened tight junctions allowing undigested food peptides and bacterial lipopolysaccharides (LPS) into systemic circulation.'
+        title: 'Non-Coeliac Gluten or Wheat Sensitivity',
+        desc: 'Some people report symptoms after eating wheat or gluten-containing foods despite not having coeliac disease. Similar symptoms can also be associated with other wheat components, including fermentable carbohydrates. Medical assessment is important to exclude coeliac disease and wheat allergy.'
       },
       {
-        title: 'Non-Celiac Gluten Sensitivity (NCGS)',
-        desc: 'Immune reactivity to modern hybrid wheat proteins and fermentable fructans, causing gut distress, joint aches, and mental fatigue.'
+        title: 'Food Intolerance and Individual Food Responses',
+        desc: 'Some foods may be difficult for an individual to tolerate in particular quantities or combinations. Responses can vary with portion size, preparation, overall dietary pattern and individual circumstances. A food causing discomfort on one occasion does not automatically mean permanent exclusion.'
       },
       {
-        title: 'Enzyme & Brush Border Insufficiency',
-        desc: 'Damaged villi in the small intestinal brush border producing inadequate lactase, diamine oxidase (DAO), or disaccharidases.'
+        title: 'Maintaining Nutritional Variety',
+        desc: 'Avoiding multiple food groups can make it harder to obtain adequate fibre, protein, iron, calcium, B vitamins and other nutrients. A varied diet using suitable alternatives can help maintain nutritional balance while accommodating established dietary restrictions.'
       }
     ],
+    protocolEyebrow: 'FOOD-FIRST NUTRITION EDUCATION',
+    protocolTitle: 'Making Gluten-Free and Food Choices More Practical',
+    protocolSubtitle:
+      'Our approach focuses on everyday food knowledge rather than restrictive food lists or supplement-led programmes.',
     protocolPoints: [
       {
         step: '1',
-        title: 'Targeted Microbial Balancing',
-        desc: 'Clinically proven botanical antimicrobials (oregano, berberine, neem) combined with phased fermentable carbohydrate reduction.'
+        title: 'Food and Ingredient Awareness',
+        desc: 'Learn how to identify gluten-containing ingredients, understand food labels and recognise suitable naturally gluten-free foods such as rice, millets, quinoa, pulses, vegetables, fruit and nuts.'
       },
       {
         step: '2',
-        title: 'Tight-Junction Barrier Repair',
-        desc: 'Repairing the intestinal mucosal lining with L-glutamine, zinc carnosine, collagen peptides, and anti-inflammatory Indian herbs.'
+        title: 'Balanced Gluten-Free Meal Choices',
+        desc: 'Explore practical ways to combine carbohydrates, protein, vegetables and healthy fats. We consider nutrient variety rather than relying heavily on packaged gluten-free substitutes.'
       },
       {
         step: '3',
-        title: 'Systematic Reintroduction & Oral Tolerance',
-        desc: 'Rebuilding immunological oral tolerance to safe, ancient grains (millets, red rice, sourdough) and diversifying beneficial gut commensals.'
-      }
-    ],
-    faq: [
-      {
-        q: 'How do I know if I have SIBO or just regular IBS?',
-        a: 'If you experience extreme bloating within 30–60 minutes of eating, react negatively to probiotics or fiber supplements, or have persistent brain fog, SIBO is highly probable. A Lactulose Breath Test provides definitive confirmation.'
+        title: 'Food Preparation and Cross-Contact Awareness',
+        desc: 'For people who need to follow a strict gluten-free diet, understanding food preparation and cross-contact is important. This includes shared cooking surfaces, utensils, storage and food preparation practices.'
       },
       {
-        q: 'Will I have to stay off gluten and dairy forever?',
-        a: 'Unless you have diagnosed Celiac disease (which requires strict lifelong gluten avoidance), non-celiac gluten sensitivity is frequently reversible once the inflamed gut barrier and microbiome dysbiosis are healed.'
+        step: '4',
+        title: 'Dietary Variety and Food Confidence',
+        desc: 'Explore suitable food alternatives and ways to maintain variety within your dietary preferences. The aim is to make everyday meals practical, satisfying and nutritionally balanced.'
       }
+    ],
+    roadmapEyebrow: 'A PRACTICAL, INDIVIDUALISED APPROACH',
+    roadmapTitle: 'Building Confidence in Everyday Food Choices',
+    roadmapSubtitle:
+      'There is no universal elimination or reintroduction schedule that works for everyone. Food choices should reflect the reason for avoiding a food, medical guidance where relevant, nutritional needs and personal preferences. The stages describe areas of nutrition education, not a treatment schedule or a promised recovery timeline.',
+    roadmapPhases: [
+      {
+        step: '01',
+        timeline: 'Stage 01',
+        phase: 'Understand Your Food Choices',
+        title: 'Discuss preferences and goals',
+        desc: 'Discuss your food preferences, dietary restrictions, eating patterns and goals. Where symptoms or a diagnosed condition require medical assessment, we encourage appropriate healthcare support.'
+      },
+      {
+        step: '02',
+        timeline: 'Stage 02',
+        phase: 'Explore Suitable Food Options',
+        title: 'Naturally gluten-free alternatives',
+        desc: 'Identify naturally gluten-free foods, practical alternatives and ways to maintain dietary variety. Consider meal preparation, ingredient choices and nutritional adequacy.'
+      },
+      {
+        step: '03',
+        timeline: 'Stage 03',
+        phase: 'Maintain a Balanced Eating Pattern',
+        title: 'Varied, manageable meals',
+        desc: 'Build practical meals that fit your routine, food culture and preferences. Review whether your dietary choices remain varied, manageable and nutritionally balanced.'
+      }
+    ],
+    faqTitle: 'Questions About Food Sensitivities and Gluten-Free Eating',
+    faq: [
+      {
+        q: 'Does bloating after eating wheat mean I have gluten sensitivity?',
+        a: 'No. Bloating after wheat-containing foods does not establish gluten sensitivity. Wheat contains several components, including fermentable carbohydrates, that may contribute to symptoms in some people. Coeliac disease and wheat allergy also need to be considered where appropriate. Discuss persistent symptoms with your healthcare professional.'
+      },
+      {
+        q: 'Should I stop eating gluten if I suspect coeliac disease?',
+        a: 'Do not remove gluten before discussing testing with your healthcare professional. Coeliac blood tests and investigations are most reliable when you are still consuming gluten. Your doctor can advise on the appropriate testing process.'
+      },
+      {
+        q: 'Is a gluten-free diet automatically healthier?',
+        a: 'No. A gluten-free diet is essential for people with coeliac disease, but it is not automatically more nutritious for everyone else. Some packaged gluten-free products contain less fibre or fewer micronutrients than their conventional equivalents. Naturally gluten-free foods such as rice, millets, pulses, vegetables, fruit, nuts and seeds can help provide dietary variety.'
+      },
+      {
+        q: 'Can I eat millets, rice and lentils on a gluten-free diet?',
+        a: 'Rice, millets and plain lentils are naturally gluten-free. However, ingredient blends, packaged products, shared equipment and preparation practices can introduce gluten through cross-contact. People with coeliac disease need to pay attention to suitable product labelling and food preparation.'
+      },
+      {
+        q: 'Do I need to avoid dairy, legumes and all fermentable foods?',
+        a: 'Not necessarily. Avoiding several food groups without a clear reason can unnecessarily reduce dietary variety. Food tolerance differs between individuals. Persistent symptoms or suspected intolerance should be discussed with an appropriate healthcare professional before making extensive dietary restrictions.'
+      },
+      {
+        q: 'Can nutrition guidance help if I have been diagnosed with SIBO?',
+        a: 'SIBO is a medical diagnosis that requires assessment and management by an appropriately qualified healthcare professional. This page does not offer SIBO diagnosis, antimicrobial treatment or a bacterial overgrowth management protocol. General food education and balanced eating guidance should be coordinated with your treating healthcare professional where relevant.'
+      }
+    ],
+    ctaHeadline: 'Practical Nutrition Guidance Starts with Everyday Food Choices',
+    ctaText: 'Speak with Meenu Balaji about your nutrition goals, dietary preferences and the type of food guidance you are looking for.',
+    disclaimer: [
+      'Pragmatic Nutrition provides general nutrition education and food-related wellness guidance. This service does not diagnose or treat coeliac disease, SIBO, food allergies, intestinal disorders or other medical conditions. It does not replace medical assessment, diagnosis or treatment.',
+      'If you experience symptoms that may indicate coeliac disease, a food allergy or another medical condition, consult an appropriately qualified healthcare professional. Do not undertake extensive food exclusions or delay medical testing based on information on this website.'
     ]
   }
 }

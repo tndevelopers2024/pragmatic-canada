@@ -24,8 +24,7 @@ export default function ContactPage() {
   const openBook = useBook()
   const [searchParams] = useSearchParams()
   const interest = (searchParams.get('plan') || searchParams.get('course'))?.trim().slice(0, 200)
-  const [status, setStatus] = useState('idle') // idle | sending | sent | error
-  const [errorMsg, setErrorMsg] = useState('')
+  const [status, setStatus] = useState('idle') // idle | sent
   const [honeypot, setHoneypot] = useState('')
   const [formData, setFormData] = useState({
     name: '',
@@ -40,24 +39,12 @@ export default function ContactPage() {
     setFormData((prev) => ({ ...prev, [name]: value }))
   }
 
-  const handleSubmit = async (e) => {
+  const handleSubmit = (e) => {
     e.preventDefault()
-    if (status === 'sending') return
-    setStatus('sending')
-    setErrorMsg('')
-    try {
-      const res = await fetch('/api/send-mail', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...formData, website: honeypot })
-      })
-      const data = await res.json().catch(() => ({}))
-      if (!res.ok || !data.ok) throw new Error(data.error || 'Could not send your message.')
-      setStatus('sent')
-    } catch (err) {
-      setErrorMsg(err.message || 'Could not send your message.')
-      setStatus('error')
-    }
+    if (honeypot) return // bot trap
+    // Open a pre-filled mailto link so the user sends via their email client
+    window.location.href = inquiryEmailUrl
+    setStatus('sent')
   }
 
   const inquiryEmailUrl = emailLink(
@@ -248,22 +235,13 @@ export default function ContactPage() {
                         style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }}
                       />
 
-                      {status === 'error' && (
-                        <p role="alert" style={{ color: '#b42318', fontSize: '0.9rem', margin: 0 }}>
-                          {errorMsg}{' '}
-                          <a href={inquiryEmailUrl}>
-                            Open an email draft
-                          </a>
-                        </p>
-                      )}
 
                       <button
                         type="submit"
                         className="btn btn-primary contact-submit-btn"
-                        disabled={status === 'sending'}
                       >
                         <Send size={16} aria-hidden="true" />
-                        {status === 'sending' ? 'Sending…' : 'Send Message'}
+                        Send Message
                       </button>
 
 

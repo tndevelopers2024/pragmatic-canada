@@ -1,46 +1,38 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useMemo } from 'react'
 import { BLOG_CATEGORIES } from '@pragmatic/shared/blog'
+import { BLOG_POSTS as RAW_BLOG_POSTS } from '../data/blogPosts'
+
+// Pre-sorted once at module level (most recent first)
+const BLOG_POSTS = [...RAW_BLOG_POSTS].sort(
+  (a, b) => new Date(b.publishedAt || 0) - new Date(a.publishedAt || 0)
+)
 
 export function useBlogPosts() {
-  const [state, setState] = useState({ posts: [], loading: true, error: '' })
-  useEffect(() => {
-    const controller = new AbortController()
-    fetch('/api/cms?resource=posts', { signal: controller.signal })
-      .then(async (response) => {
-        const data = await response.json()
-        if (!response.ok)
-          throw new Error(
-            data.error || 'Articles are temporarily unavailable. Please try again shortly.'
-          )
-        const posts = (data.posts || [])
-          .sort((a, b) => new Date(b.publishedAt || 0) - new Date(a.publishedAt || 0))
-        setState({ posts, loading: false, error: '' })
-      })
-      .catch((error) => {
-        if (error.name !== 'AbortError')
-          setState({ posts: [], loading: false, error: error.message })
-      })
-    return () => controller.abort()
-  }, [])
   const categories = useMemo(
     () =>
       BLOG_CATEGORIES.map((category) => ({
         ...category,
-        count: state.posts.filter((post) => post.categorySlugs?.includes(category.slug)).length
+        count: BLOG_POSTS.filter((post) => post.categorySlugs?.includes(category.slug)).length
       })),
-    [state.posts]
+    []
   )
-  return { ...state, categories }
+  return { posts: BLOG_POSTS, loading: false, error: '', categories }
 }
 
+// Article content is loaded lazily from the static JSON files bundled in src/data/blog/
 export async function fetchArticle(slug, signal) {
-  const response = await fetch(`/api/cms?resource=posts&slug=${encodeURIComponent(slug)}`, {
-    signal
-  })
-  const data = await response.json()
-  if (response.ok) return data.post
-  throw Object.assign(
-    new Error(data.error || 'The article could not be loaded. Please try again.'),
-    { status: response.status }
-  )
+  // Dynamic import so Vite only loads the JSON for the article being viewed
+  try {
+    const mod = await import(`../data/blog/${slug}.json`)
+    const article = mod.default
+    if (signal?.aborted) throw Object.assign(new Error('AbortError'), { name: 'AbortError' })
+    return article
+  } catch (err) {
+    if (err.name === 'AbortError') throw err
+    // File not found → 404
+    throw Object.assign(
+      new Error('The article could not be loaded. Please try again.'),
+      { status: 404 }
+    )
+  }
 }

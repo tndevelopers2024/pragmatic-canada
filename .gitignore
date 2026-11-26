@@ -1,10 +1,8 @@
 node_modules
-dist
 frontend/dist
 
 .DS_Store
 .env
 .env.*
 !.env.example
-/Pragmatic Nutrition - Page Tracker.xlsx
 *.inspect.ndjson

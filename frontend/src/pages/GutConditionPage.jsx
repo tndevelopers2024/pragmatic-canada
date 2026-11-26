@@ -118,10 +118,10 @@ export default function GutConditionPage({ conditionSlug }) {
       {/* 2. FACTORS INFLUENCING DIGESTIVE COMFORT */}
       <Section width="wide" bg="base" className="condition-root-causes-section">
         <div className="gut-section-header">
-          <span className="gut-sec-eyebrow">DIGESTIVE WELLNESS</span>
-          <h2 className="gut-sec-title">Factors That Can Affect Digestive Comfort</h2>
+          <span className="gut-sec-eyebrow">{condition.causesEyebrow || 'DIGESTIVE WELLNESS'}</span>
+          <h2 className="gut-sec-title">{condition.causesTitle || 'Factors That Can Affect Digestive Comfort'}</h2>
           <p className="gut-sec-subtitle">
-            Several factors may affect digestive comfort. Discuss persistent symptoms with a qualified healthcare professional.
+            {condition.causesSubtitle || 'Several factors may affect digestive comfort. Discuss persistent symptoms with a qualified healthcare professional.'}
           </p>
         </div>
 
@@ -139,10 +139,10 @@ export default function GutConditionPage({ conditionSlug }) {
       {/* 3. THE FOOD-FIRST INDIAN PROTOCOL */}
       <Section width="wide" bg="alt" className="condition-protocol-section">
         <div className="gut-section-header">
-          <span className="gut-sec-eyebrow">EVIDENCE-BASED NUTRITION</span>
-          <h2 className="gut-sec-title">Food-First Nutrition Guidance</h2>
+          <span className="gut-sec-eyebrow">{condition.protocolEyebrow || 'EVIDENCE-INFORMED NUTRITION'}</span>
+          <h2 className="gut-sec-title">{condition.protocolTitle || 'Food-First Nutrition Guidance'}</h2>
           <p className="gut-sec-subtitle">
-            We modify your home cooking methods, spice ratios, and meal timing to soothe your gut while keeping meals satisfying and culturally familiar.
+            {condition.protocolSubtitle || 'We modify your home cooking methods, spice ratios, and meal timing to soothe your gut while keeping meals satisfying and culturally familiar.'}
           </p>
         </div>
 
@@ -160,15 +160,15 @@ export default function GutConditionPage({ conditionSlug }) {
       {/* 4. 3-PHASE RECOVERY ROADMAP */}
       <Section width="wide" bg="base" className="condition-roadmap-section">
         <div className="gut-section-header">
-          <span className="gut-sec-eyebrow">RECOVERY TIMELINE</span>
-          <h2 className="gut-sec-title">How Your Gut Restores Progressively</h2>
+          <span className="gut-sec-eyebrow">{condition.roadmapEyebrow || 'YOUR NUTRITION JOURNEY'}</span>
+          <h2 className="gut-sec-title">{condition.roadmapTitle || 'A Progressive Approach to Digestive Wellness'}</h2>
           <p className="gut-sec-subtitle">
-            Healing takes place in structured stages to avoid overwhelming an inflamed digestive tract.
+            {condition.roadmapSubtitle || 'Nutrition needs and symptom patterns vary. These stages describe possible areas of nutritional support, not a guaranteed treatment or recovery timeline.'}
           </p>
         </div>
 
         <div className="condition-phases-grid">
-          {THREE_PHASE_ROADMAP.map((ph) => (
+          {(condition.roadmapPhases || THREE_PHASE_ROADMAP).map((ph) => (
             <div key={ph.step} className="condition-phase-card">
               <div className="cond-phase-header">
                 <span className="cond-step-num">{ph.step}</span>
@@ -198,7 +198,7 @@ export default function GutConditionPage({ conditionSlug }) {
       <Section width="wide" bg="base" className="condition-faq-section">
         <div className="gut-section-header">
           <span className="gut-sec-eyebrow">COMMON QUERIES</span>
-          <h2 className="gut-sec-title">Questions About {condition.heroBadge}</h2>
+          <h2 className="gut-sec-title">{condition.faqTitle || `Questions About ${condition.heroBadge}`}</h2>
         </div>
 
         <div className="gut-faq-accordion-list">
@@ -270,13 +270,24 @@ export default function GutConditionPage({ conditionSlug }) {
       {/* 8. CTA BAND */}
       <CtaBand
         eyebrow="GET STARTED TODAY"
-        headline={`Ready to Heal Your ${condition.heroBadge}?`}
+        headline={condition.ctaHeadline || `Ready to Support Your ${condition.heroBadge}?`}
         headlineHighlight="Book Your Discovery Call."
-        text="Speak directly with Meenu Balaji to review your symptoms and get a clear, clinical roadmap tailored to your body and lifestyle."
+        text={condition.ctaText || 'Speak directly with Meenu Balaji to explore practical, evidence-informed nutrition guidance tailored to your preferences and lifestyle.'}
         primaryCtaText="Book Free 10-Min Discovery Call"
         secondaryCtaText="Email Meenu"
-        trustStatement="Evidence-Led Nutrition • Based in Vancouver, BC • Online Consultations"
+        trustStatement="Evidence-Informed Nutrition • Vancouver, BC • Online Consultations"
       />
+
+      {condition.disclaimer?.length > 0 && (
+        <Section width="wide" bg="alt" className="condition-disclaimer-section">
+          <div className="gut-section-header">
+            <span className="gut-sec-eyebrow">SCOPE OF SERVICES &amp; DISCLAIMER</span>
+            {condition.disclaimer.map((p, idx) => (
+              <p key={idx} className="gut-sec-subtitle" style={{ marginTop: idx > 0 ? 12 : 0 }}>{p}</p>
+            ))}
+          </div>
+        </Section>
+      )}
     </div>
   )
 }

@@ -346,7 +346,7 @@ export const FOOTER_NAV = [
     ]
   },
   {
-    title: 'CLINICAL SERVICES',
+    title: 'NUTRITION SERVICES',
     links: [
       { label: 'Gut Health Nutrition', to: '/gut-health' },
       { label: 'Sports Nutrition', to: '/sports-nutrition' },

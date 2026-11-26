@@ -38,7 +38,7 @@ export default function ProofStrip() {
           <div className="marquee-label">AS FEATURED & QUOTED IN</div>
           <div className="marquee-track-outer">
             <div className="marquee-track">
-              {[0, 1, 2, 3].map((setIdx) => (
+              {[0, 1, 2, 3, 4, 5].map((setIdx) => (
                 <div
                   key={`logo-set-${setIdx}`}
                   className="marquee-set"
