@@ -326,7 +326,7 @@ export const FAQ = [
 export const GOALS = ['Gut Health', 'Sports Nutrition', 'PCOS', 'Weight Loss', 'Diabetes', 'Child & Teen Nutrition']
 
 export const MEDICAL_DISCLAIMER =
-  'Medical Disclaimer: The information provided on this website is for educational purposes only and is not intended to diagnose, treat, cure, or prevent any disease. It is meant to assist you in making informed dietary and lifestyle changes. Always consult with a qualified healthcare professional, such as your doctor before making any significant changes to your diet or lifestyle, especially if you have any underlying health conditions or are taking medication.'
+  'Scope of Services & Disclaimer: The information provided on this website is for educational purposes only and is not intended to diagnose, treat, cure, or prevent any disease. It is meant to assist you in making informed dietary and lifestyle changes. Always consult with a qualified healthcare professional, such as your doctor before making any significant changes to your diet or lifestyle, especially if you have any underlying health conditions or are taking medication.'
 
 export const RESULTS_DISCLAIMER =
   'Results are based on client self-reported goal achievement and vary between individuals.'

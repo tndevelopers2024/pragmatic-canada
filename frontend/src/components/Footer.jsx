@@ -32,7 +32,7 @@ export default function Footer() {
               Personalised, evidence-based nutrition support for Gut Health and Sports Nutrition.
             </p>
             <p className="osmo-brand-founder">
-              Founded & led by <strong>Meenu Balaji, M.H.Sc</strong>. 14+ years of clinical practice.
+              Founded & led by <strong>Meenu Balaji, M.H.Sc</strong>. 14+ years of nutrition practice across India, the UK and New Zealand.
             </p>
             <div className="osmo-brand-action">
               <a

@@ -1,4 +1,4 @@
-import { Mail, ArrowRight, ShieldCheck } from 'lucide-react'
+import { Mail, ArrowRight, ShieldCheck, CheckCircle2, HeartPulse } from 'lucide-react'
 import { useBook } from '../context/bookContext'
 import { emailLink } from '../data/site'
 import Section from './Section'
@@ -11,7 +11,8 @@ export default function CtaBand({
   text = 'Personalised care, evidence-led protocols, and expert guidance designed around your goals.',
   primaryCtaText = 'Book Your Free Discovery Call',
   secondaryCtaText = 'Email Meenu',
-  trustStatement = 'Personalised care • Evidence-led • Available globally'
+  trustStatement = 'Personalised care • Evidence-led • Available globally',
+  consultationItems
 }) {
   const openBook = useBook()
 
@@ -71,6 +72,50 @@ export default function CtaBand({
               </div>
             )}
           </div>
+
+          {consultationItems && (
+            <div className="clinical-cta-right">
+              <div className="clinical-consultation-card">
+                <div className="consultation-card-header">
+                  <div className="consultation-status-pill">
+                    <span className="pulse-dot" aria-hidden="true" />
+                    <span className="status-label">Intake Open</span>
+                  </div>
+                  <div className="consultation-icon-tag" aria-hidden="true">
+                    <HeartPulse size={15} strokeWidth={2} />
+                  </div>
+                </div>
+
+                <div className="consultation-pillars-list">
+                  {consultationItems.map((item) => (
+                    <div key={item.num} className="consultation-pillar-item">
+                      <div className="pillar-num">{item.num}</div>
+                      <div className="pillar-body">
+                        <h4 className="pillar-title">{item.title}</h4>
+                        <p className="pillar-desc">{item.desc}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="consultation-card-footer">
+                  <div className="consultation-expert-badge">
+                    <div className="expert-avatar-seal" aria-hidden="true">
+                      <span>MB</span>
+                    </div>
+                    <div className="expert-meta">
+                      <span className="expert-name">Meenu Balaji, M.Sc.</span>
+                      <span className="expert-sub">Chief Nutritionist • 14+ Years of Nutrition Practice</span>
+                    </div>
+                  </div>
+                  <div className="consultation-verified-badge">
+                    <CheckCircle2 size={13} strokeWidth={2.5} />
+                    <span>Individualised Nutrition Guidance</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
         </div>
       </div>
     </Section>

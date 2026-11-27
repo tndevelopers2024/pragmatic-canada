@@ -306,20 +306,27 @@ export const GUT_FAQS = [
   }
 ]
 
+const digestiveServicesDisclaimer = [
+  'Pragmatic Nutrition provides nutrition education, general wellness guidance and food and lifestyle recommendations. Our services do not include medical diagnosis or treatment of digestive disorders. Nutrition guidance is not a substitute for medical assessment or care. Individuals experiencing persistent or concerning digestive symptoms should consult an appropriate healthcare professional.',
+  'Individual experiences and responses to dietary changes vary. No specific health outcome is guaranteed.'
+]
+
 export const SUB_PAGES_DATA = {
   'ibs-bloating': {
     slug: 'ibs-bloating',
-    title: 'IBS & Bloating: Relieve Cramps, Gas & Distension with Food-First Science',
+    title: 'IBS & Bloating Nutrition Support',
+    heroTitle: 'IBS & Bloating: Understanding Bloating, Gas & Digestive Discomfort with Food-First Science',
     metaTitle: 'IBS & Bloating Nutrition Support | Meenu Balaji, Vancouver, BC',
     metaDesc: 'Personalised nutrition support for IBS and bloating with Meenu Balaji, M.H.Sc., based in Vancouver, BC.',
     heroBadge: 'IBS & BLOATING NUTRITION SUPPORT',
-    headline: 'Stop Living Around Your Stomach',
+    heroSubtitle:
+      'Painful cramping, unpredictable bowel movements, and waking up flat only to look six months pregnant by dinner. IBS can affect bowel habits, digestive comfort and quality of life without extreme elimination.',
     subtitle:
-      'Painful cramping, unpredictable bowel movements, and bloating. Understanding your dietary patterns, fibre intake, and individual food tolerance can help guide practical everyday choices.',
+      'IBS can affect bowel habits, digestive comfort and quality of life. Understanding your dietary patterns, fibre intake, and individual food tolerance can help guide practical everyday choices.',
     trustItems: [
-      '14+ Years of Nutrition Practice',
-      'Practical Indian Food Guidance',
-      'No Extreme Elimination'
+      '14+ Years of Nutrition Practice across India, the UK, New Zealand and Canada',
+      'Individualised Nutrition Guidance',
+      'Review once in 10 days'
     ],
     heroImage: '/images/heroes/stock/ibs-bloating.jpg',
     heroImageAlt: 'Warm ginger and lemon digestive herbal infusion with fresh ginger root',
@@ -367,33 +374,63 @@ export const SUB_PAGES_DATA = {
         desc: 'Avoid unnecessary long-term elimination. Where appropriate, work with a registered dietitian or healthcare professional on structured dietary approaches and food reintroduction, helping maintain nutritional adequacy and dietary variety.'
       }
     ],
-    roadmapEyebrow: 'YOUR NUTRITION JOURNEY',
-    roadmapTitle: 'A Progressive Approach to Digestive Wellness',
+    roadmapEyebrow: 'RECOVERY TIMELINE',
+    roadmapTitle: 'How Your Gut Restores Progressively',
     roadmapSubtitle:
-      'Nutrition needs and symptom patterns vary. These stages describe possible areas of nutritional support, not a guaranteed treatment or recovery timeline.',
+      'Healing takes place in structured stages to avoid overwhelming an inflamed digestive tract.',
     roadmapPhases: [
       {
         step: '01',
         timeline: 'Stage 01',
         phase: 'Understanding Your Dietary Patterns',
-        title: 'Review food preferences and routines',
+        title: 'Establishing Comfortable Eating Patterns',
         desc: 'Review food preferences, eating routines, fibre intake, hydration, lifestyle factors and reported digestive experiences. Identify areas where practical dietary adjustments may be useful.'
       },
       {
         step: '02',
         timeline: 'Stage 02',
         phase: 'Individualised Nutrition Guidance',
-        title: 'Support nutritional adequacy and comfort',
-        desc: 'Develop appropriate food choices, meal patterns and strategies to support nutritional adequacy and digestive comfort, taking individual tolerance into account.'
+        title: 'Supporting Nutritional Adequacy and Digestive Well-being',
+        desc: 'We rebuild the gut lining, support natural stomach acid and pancreatic enzyme production.'
       },
       {
         step: '03',
         timeline: 'Stage 03',
         phase: 'Building Dietary Variety and Confidence',
-        title: 'Sustainable, varied eating pattern',
+        title: 'Expanding Food Variety and Dietary Diversity',
         desc: 'Review progress, reassess food choices and work towards a sustainable, varied eating pattern without unnecessary restrictions.'
       }
     ],
+    nutritionJourney: {
+      eyebrow: 'YOUR NUTRITION JOURNEY',
+      title: 'A Progressive Approach to Digestive Wellness',
+      intro: 'Nutrition needs and symptom patterns vary. These stages describe possible areas of nutritional support, not a guaranteed treatment or recovery timeline.',
+      stages: [
+        {
+          step: '01',
+          title: 'Understanding Your Dietary Patterns',
+          description: 'Review food preferences, eating routines, fibre intake, hydration, lifestyle factors and reported digestive experiences. Identify areas where practical dietary adjustments may be useful.'
+        },
+        {
+          step: '02',
+          title: 'Individualised Nutrition Guidance',
+          description: 'Develop appropriate food choices, meal patterns and strategies to support nutritional adequacy and digestive comfort, taking individual tolerance into account.'
+        },
+        {
+          step: '03',
+          title: 'Building Dietary Variety and Confidence',
+          description: 'Review progress, reassess food choices and work towards a sustainable, varied eating pattern without unnecessary restrictions.'
+        }
+      ]
+    },
+    ctaHeadline: 'Ready to Explore Nutrition Support?',
+    ctaHeadlineHighlight: 'Book Your Discovery Call.',
+    consultationItems: [
+      { num: '01', title: 'Personalised Nutrition Review', desc: 'Review your goals, food preferences and daily routines.' },
+      { num: '02', title: 'Authentic Indian Food Protocol', desc: 'Zero starvation. Balanced, nutrient-dense everyday meals.' },
+      { num: '03', title: 'Review once in 10 days', desc: 'Ongoing guidance between consultations.' }
+    ],
+    disclaimer: digestiveServicesDisclaimer,
     faqTitle: 'Questions About IBS & Bloating',
     faq: [
       {
