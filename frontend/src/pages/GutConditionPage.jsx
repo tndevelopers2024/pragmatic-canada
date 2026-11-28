@@ -57,7 +57,22 @@ export default function GutConditionPage({ conditionSlug }) {
               </div>
 
               <h1 className="condition-hero-title">{condition.title}</h1>
-              <p className="condition-hero-subtitle">{condition.subtitle}</p>
+              {condition.heroParagraphs ? (
+                <>
+                  {condition.headline && (
+                    <p className="condition-hero-subtitle">{condition.headline}</p>
+                  )}
+                  <div className="condition-hero-intro-group">
+                    {condition.heroParagraphs.map((paragraph, idx) => (
+                      <p key={idx} className="gut-hero-intro condition-hero-intro">
+                        {paragraph}
+                      </p>
+                    ))}
+                  </div>
+                </>
+              ) : (
+                <p className="condition-hero-subtitle">{condition.subtitle}</p>
+              )}
 
               <div className="condition-hero-actions">
                 <button
@@ -65,22 +80,26 @@ export default function GutConditionPage({ conditionSlug }) {
                   className="clinical-btn-primary"
                   onClick={openBook}
                 >
-                  <span>Book Free Discovery Call</span>
+                  <span>{condition.heroPrimaryCtaText || 'Book Free Discovery Call'}</span>
                   <ArrowRight size={18} strokeWidth={2.5} className="btn-arrow-icon" />
                 </button>
 
-                <Link to="/gut-health-checker" className="gut-hero-secondary-btn">
-                  <span>Check Your Gut Score</span>
-                  <Activity size={16} strokeWidth={2} />
-                </Link>
+                {condition.showHeroSecondaryActions !== false && (
+                  <>
+                    <Link to="/gut-health-checker" className="gut-hero-secondary-btn">
+                      <span>Check Your Gut Score</span>
+                      <Activity size={16} strokeWidth={2} />
+                    </Link>
 
-                <a
-                  href={emailLink(`Hi Meenu, I want to discuss a clinical plan for ${condition.title}.`)}
-                  className="gut-hero-wa-btn"
-                >
-                  <Mail size={18} aria-hidden="true" />
-                  <span>Email Meenu</span>
-                </a>
+                    <a
+                      href={emailLink(condition.emailBody || `Hi Meenu, I want to discuss a clinical plan for ${condition.title}.`)}
+                      className="gut-hero-wa-btn"
+                    >
+                      <Mail size={18} aria-hidden="true" />
+                      <span>Email Meenu</span>
+                    </a>
+                  </>
+                )}
               </div>
 
               <div className="condition-trust-strip">
@@ -130,7 +149,15 @@ export default function GutConditionPage({ conditionSlug }) {
             <div key={idx} className="cause-card">
               <div className="cause-card-num">0{idx + 1}</div>
               <h3 className="cause-title">{cause.title}</h3>
-              <p className="cause-desc">{cause.desc}</p>
+              {Array.isArray(cause.desc) ? (
+                cause.desc.map((p, pIdx) => (
+                  <p key={pIdx} className="cause-desc" style={pIdx > 0 ? { marginTop: 10 } : undefined}>
+                    {p}
+                  </p>
+                ))
+              ) : (
+                <p className="cause-desc">{cause.desc}</p>
+              )}
             </div>
           ))}
         </div>
@@ -146,10 +173,10 @@ export default function GutConditionPage({ conditionSlug }) {
           </p>
         </div>
 
-        <div className="protocol-steps-grid">
+        <div className={`protocol-steps-grid${condition.protocolPoints.length === 4 ? ' protocol-steps-grid-4' : ''}`}>
           {condition.protocolPoints.map((pt, i) => (
             <div key={i} className="protocol-step-card">
-              <div className="step-badge">Step {pt.step}</div>
+              <div className="step-badge">{pt.badge || `Step ${pt.step}`}</div>
               <h3 className="step-title">{pt.title}</h3>
               <p className="step-desc">{pt.desc}</p>
             </div>
@@ -175,29 +202,47 @@ export default function GutConditionPage({ conditionSlug }) {
                 <span className="cond-phase-timeline">{ph.timeline}</span>
               </div>
               <h3 className="cond-phase-title">{ph.phase}</h3>
-              <h4 className="cond-phase-subtitle">{ph.title}</h4>
+              {ph.title && <h4 className="cond-phase-subtitle">{ph.title}</h4>}
               <p className="cond-phase-desc">{ph.desc}</p>
             </div>
           ))}
         </div>
+
+        {condition.roadmapFootnote && (
+          <p className="condition-roadmap-footnote">{condition.roadmapFootnote}</p>
+        )}
       </Section>
 
-      <Section id="digestive-programmes" width="wide" bg="alt" title="Explore Digestive Wellness Programmes">
+      <Section
+        id="digestive-programmes"
+        width="wide"
+        bg="alt"
+        title={condition.programmesSubtitle ? undefined : (condition.programmesTitle || 'Explore Digestive Wellness Programmes')}
+      >
+        {condition.programmesSubtitle && (
+          <div className="gut-section-header">
+            {condition.programmesEyebrow && <span className="gut-sec-eyebrow">{condition.programmesEyebrow}</span>}
+            <h2 className="gut-sec-title">{condition.programmesTitle || 'Explore Digestive Wellness Programmes'}</h2>
+            <p className="gut-sec-subtitle">{condition.programmesSubtitle}</p>
+          </div>
+        )}
         <div className="condition-programme-actions">
           <Link to="/gut-health#pricing" className="clinical-btn-primary">
-            <span>View Programmes &amp; Pricing</span>
+            <span>{condition.programmesCtaText || 'View Programmes & Pricing'}</span>
             <ArrowRight size={16} aria-hidden="true" />
           </Link>
-          <button type="button" className="gut-hero-secondary-btn" onClick={openBook}>
-            Book Free Discovery Call
-          </button>
+          {condition.showProgrammeSecondaryCta !== false && (
+            <button type="button" className="gut-hero-secondary-btn" onClick={openBook}>
+              {condition.programmesSecondaryCtaText || 'Book Free Discovery Call'}
+            </button>
+          )}
         </div>
       </Section>
 
       {/* 6. CONDITION FREQUENTLY ASKED QUESTIONS */}
       <Section width="wide" bg="base" className="condition-faq-section">
         <div className="gut-section-header">
-          <span className="gut-sec-eyebrow">COMMON QUERIES</span>
+          <span className="gut-sec-eyebrow">{condition.faqEyebrow || 'COMMON QUERIES'}</span>
           <h2 className="gut-sec-title">{condition.faqTitle || `Questions About ${condition.heroBadge}`}</h2>
         </div>
 
@@ -233,55 +278,110 @@ export default function GutConditionPage({ conditionSlug }) {
       {/* 7. CROSS-LINKS TO RELATED SUB-PAGES */}
       <Section width="wide" bg="alt" className="condition-crosslinks-section">
         <div className="gut-section-header">
-          <span className="gut-sec-eyebrow">RELATED CONDITIONS</span>
-          <h2 className="gut-sec-title">Explore Other Specialized Gut Protocols</h2>
+          {condition.crosslinksEyebrow !== '' && (
+            <span className="gut-sec-eyebrow">{condition.crosslinksEyebrow || 'RELATED CONDITIONS'}</span>
+          )}
+          <h2 className="gut-sec-title">{condition.crosslinksTitle || 'Explore Other Specialized Gut Protocols'}</h2>
+          {condition.crosslinksSubtitle && (
+            <p className="gut-sec-subtitle">{condition.crosslinksSubtitle}</p>
+          )}
         </div>
 
         <div className="crosslinks-grid">
-            <Link to="/gut-health" className="crosslink-card main-hub-card">
-              <span className="crosslink-tag">Clinical Hub</span>
-              <h3 className="crosslink-title">All Gut Health Programs & Methodology</h3>
-              <p className="crosslink-desc">
-                Review our complete 3-phase clinical methodology, 5 program tiers, and 8 core pillars.
-              </p>
-              <div className="crosslink-arrow">
-                <span>View Full Gut Protocol</span>
-                <ArrowRight size={14} />
-              </div>
-            </Link>
+          {condition.crosslinksItems ? (
+            condition.crosslinksItems.map((item) => (
+              <Link
+                key={item.to}
+                to={item.to}
+                className={`crosslink-card${item.isHub ? ' main-hub-card' : ''}`}
+              >
+                <span className="crosslink-tag">{item.tag}</span>
+                <h3 className="crosslink-title">{item.title}</h3>
+                <p className="crosslink-desc">{item.desc}</p>
+                <div className="crosslink-arrow">
+                  <span>{item.ctaLabel}</span>
+                  <ArrowRight size={14} />
+                </div>
+              </Link>
+            ))
+          ) : (
+            <>
+              <Link to="/gut-health" className="crosslink-card main-hub-card">
+                <span className="crosslink-tag">Clinical Hub</span>
+                <h3 className="crosslink-title">All Gut Health Programs & Methodology</h3>
+                <p className="crosslink-desc">
+                  Review our complete 3-phase clinical methodology, 5 program tiers, and 8 core pillars.
+                </p>
+                <div className="crosslink-arrow">
+                  <span>View Full Gut Protocol</span>
+                  <ArrowRight size={14} />
+                </div>
+              </Link>
 
-            {siblingSlugs.map((s) => {
-              const sib = SUB_PAGES_DATA[s]
-              return (
-                <Link key={s} to={`/gut-health/${s}`} className="crosslink-card">
-                  <span className="crosslink-tag">{sib.heroBadge}</span>
-                  <h3 className="crosslink-title">{sib.title}</h3>
-                  <p className="crosslink-desc">{sib.subtitle}</p>
-                  <div className="crosslink-arrow">
-                    <span>Explore Protocol</span>
-                    <ArrowRight size={14} />
-                  </div>
-                </Link>
-              )
-            })}
-          </div>
-        </Section>
+              {siblingSlugs.map((s) => {
+                const sib = SUB_PAGES_DATA[s]
+                return (
+                  <Link key={s} to={`/gut-health/${s}`} className="crosslink-card">
+                    <span className="crosslink-tag">{sib.heroBadge}</span>
+                    <h3 className="crosslink-title">{sib.title}</h3>
+                    <p className="crosslink-desc">{sib.subtitle}</p>
+                    <div className="crosslink-arrow">
+                      <span>Explore Protocol</span>
+                      <ArrowRight size={14} />
+                    </div>
+                  </Link>
+                )
+              })}
+            </>
+          )}
+        </div>
+      </Section>
 
       {/* 8. CTA BAND */}
       <CtaBand
-        eyebrow="GET STARTED TODAY"
+        eyebrow={condition.ctaEyebrow || 'GET STARTED TODAY'}
         headline={condition.ctaHeadline || `Ready to Support Your ${condition.heroBadge}?`}
-        headlineHighlight="Book Your Discovery Call."
+        headlineHighlight={condition.ctaHeadlineHighlight ?? 'Book Your Discovery Call.'}
         text={condition.ctaText || 'Speak directly with Meenu Balaji to explore practical, evidence-informed nutrition guidance tailored to your preferences and lifestyle.'}
-        primaryCtaText="Book Free 10-Min Discovery Call"
-        secondaryCtaText="Email Meenu"
+        primaryCtaText={condition.ctaPrimaryText || 'Book Free 10-Min Discovery Call'}
+        secondaryCtaText={condition.ctaSecondaryText !== undefined ? condition.ctaSecondaryText : 'Email Meenu'}
         trustStatement="Evidence-Informed Nutrition • Vancouver, BC • Online Consultations"
       />
 
-      {condition.disclaimer?.length > 0 && (
-        <Section width="wide" bg="alt" className="condition-disclaimer-section">
+      {condition.whatToExpect && (
+        <Section width="wide" bg="base" className="condition-expect-section">
           <div className="gut-section-header">
-            <span className="gut-sec-eyebrow">SCOPE OF SERVICES &amp; DISCLAIMER</span>
+            <h2 className="gut-sec-title">{condition.whatToExpect.title}</h2>
+          </div>
+
+          <div className="protocol-steps-grid">
+            {condition.whatToExpect.items.map((item) => (
+              <div key={item.step} className="protocol-step-card">
+                <div className="step-badge">{item.step}</div>
+                <h3 className="step-title">{item.title}</h3>
+                <p className="step-desc">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </Section>
+      )}
+
+      {condition.aboutSection && (
+        <Section width="wide" bg="alt" className="condition-about-section">
+          <div className="condition-about-card">
+            <h2 className="gut-sec-title">{condition.aboutSection.title}</h2>
+            <p className="condition-about-name">{condition.aboutSection.name}</p>
+            <p className="condition-about-role">{condition.aboutSection.role}</p>
+            <p className="condition-about-exp">{condition.aboutSection.experience}</p>
+            <p className="gut-sec-subtitle">{condition.aboutSection.summary}</p>
+          </div>
+        </Section>
+      )}
+
+      {condition.disclaimer?.length > 0 && (
+        <Section width="wide" bg={condition.aboutSection ? 'base' : 'alt'} className="condition-disclaimer-section">
+          <div className="gut-section-header">
+            <span className="gut-sec-eyebrow">{condition.disclaimerTitle || 'SCOPE OF SERVICES & DISCLAIMER'}</span>
             {condition.disclaimer.map((p, idx) => (
               <p key={idx} className="gut-sec-subtitle" style={{ marginTop: idx > 0 ? 12 : 0 }}>{p}</p>
             ))}
