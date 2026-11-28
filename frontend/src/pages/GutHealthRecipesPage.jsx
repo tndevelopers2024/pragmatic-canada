@@ -26,8 +26,8 @@ export default function GutHealthRecipesPage() {
   return (
     <div className="recipes-page">
       <PageHero
-        title="Gut Health Recipes"
-        blurb="Practical, Whole-Food Recipes for Everyday Eating. Explore simple, nourishing recipes made with familiar ingredients and practical preparation methods. From gluten-free Indian dishes and plant-based alternatives to homemade spreads and breakfast ideas, find inspiration for everyday meals that suit different food preferences. Our recipes focus on variety, accessible ingredients and enjoyable home cooking, with options for people exploring gluten-free, dairy-free, vegan and other dietary preferences."
+        title="Practical, Whole-Food Recipes for Everyday Eating"
+        blurb="Explore simple, nourishing recipes made with familiar ingredients and practical preparation methods. From gluten-free Indian dishes and plant-based alternatives to homemade spreads and breakfast ideas, find inspiration for everyday meals that suit different food preferences. Our recipes focus on variety, accessible ingredients and enjoyable home cooking, with options for people exploring gluten-free, dairy-free, vegan and other dietary preferences."
         parent={{ label: 'Gut Health', to: '/gut-health' }}
       />
 

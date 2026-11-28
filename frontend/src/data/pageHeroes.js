@@ -128,16 +128,16 @@ export const PAGE_HEROES = {
   '/gut-health-recipes': {
     parent: { label: 'Gut Health', to: '/gut-health' },
     breadcrumb: 'GUT HEALTH RECIPES',
-    badge: 'DIETITIAN-CRAFTED GUT-FRIENDLY KITCHEN',
-    title: 'Gut Health Recipes: Nourishing Whole-Food Dishes for Calm Digestion',
+    badge: null,
+    title: 'Practical, Whole-Food Recipes for Everyday Eating',
     subtitle:
-      'Wholesome gluten-free, plant-based, lactose-free, and refined-sugar-free recipes formulated to feed beneficial gut bacteria without triggering post-meal bloating or heaviness.',
-    primaryCta: { label: 'Book Free Discovery Call', action: 'book' },
-    secondaryCta: { label: 'Check Your Gut Score', to: '/gut-health-checker', icon: 'Activity' },
+      'Explore simple, nourishing recipes made with familiar ingredients and practical preparation methods. From gluten-free Indian dishes and plant-based alternatives to homemade spreads and breakfast ideas, find inspiration for everyday meals that suit different food preferences. Our recipes focus on variety, accessible ingredients and enjoyable home cooking, with options for people exploring gluten-free, dairy-free, vegan and other dietary preferences.',
+    primaryCta: { label: 'Book a Free Discovery Call', action: 'book' },
+    secondaryCta: { label: 'Explore the Gut Health Checker', to: '/gut-health-checker', icon: 'Activity' },
     emailMessage: 'Hi Meenu, I explored your gut health recipes and want a personalised gut-friendly meal plan.',
     trustItems: [
-      '8 Dietitian-Tested Whole-Food Recipes',
-      'Gluten-Free & Microbiome-Friendly',
+      '8 Practical Whole-Food Recipes',
+      'Gluten-Free and Plant-Based Options',
       'Simple Everyday Ingredients'
     ],
     image: '/images/heroes/stock/gut-recipes-hub.jpg',
@@ -207,21 +207,22 @@ export const PAGE_HEROES = {
   '/sports-nutrition/youth-teen-athletes': {
     parent: { label: 'Sports Nutrition', to: '/sports-nutrition' },
     breadcrumb: 'YOUTH & TEEN ATHLETE NUTRITION',
-    badge: 'ADOLESCENT & JUNIOR ATHLETE FUELLING',
-    title: 'Youth & Teen Athletes: Growth-Safe Fuelling for School & Academy Sport',
+    badge: null,
+    title: 'Practical Sports Nutrition for School, Training & Competition',
     subtitle:
-      'Young athletes cannot train hard on adult calorie-cutting diets. We protect linear height growth, bone density, immunity, and exam focus while fuelling early-morning sessions and tournaments.',
-    primaryCta: { label: 'Book Parent Discovery Call', action: 'book' },
-    secondaryCta: { label: 'Explore Competitive Athlete Care', to: '/sports-nutrition/competitive-athletes', icon: 'Trophy' },
+      "Young athletes balance school, demanding training schedules, competitions and everyday life. Their food choices need to provide sufficient energy, carbohydrates, protein, fluids and a variety of nutrients to support training demands and recovery. At Pragmatic Nutrition, we provide practical sports nutrition guidance for junior and adolescent athletes. From early-morning swimming sessions and academy training to tournament preparation, the focus is on appropriate fuelling, balanced meals and realistic food choices that fit the athlete's schedule. We work with athletes and parents to make nutrition manageable, using familiar foods and practical meal ideas rather than restrictive diets or unnecessary supplements.",
+    primaryCta: { label: 'Book a Parent Discovery Call', action: 'book' },
+    secondaryCta: { label: 'Explore Sports Nutrition Programmes', to: '/sports-nutrition', icon: 'Trophy' },
     emailMessage: 'Hi Meenu, I am looking for sports nutrition guidance for my child or teen athlete.',
     trustItems: [
-      'Growth, Bone & Puberty Safe',
-      'School Tiffin & Early-Training Plans',
-      'Trusted by National Junior Champions'
+      'Age-appropriate sports nutrition guidance',
+      'School meals and early-training fuelling',
+      'Competition and recovery nutrition',
+      'Experience supporting junior competitive athletes'
     ],
     image: '/images/heroes/stock/youth-athletes.jpg',
     imageAlt: 'Competitive swimmers training in lane pool during practice session',
-    imageCaption: 'Growth-Safe Adolescent Athletic Fuelling'
+    imageCaption: 'Practical Adolescent Athletic Fuelling'
   },
 
   '/sports-nutrition/competitive-athletes': {
