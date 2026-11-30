@@ -454,64 +454,154 @@
     "competitive": {
       "path": "/sports-nutrition/competitive-athletes",
       "label": "Competitive Athletes",
-      "title": "You're Training at the Highest Level. Your Nutrition Should Match It.",
-      "description": "Performance nutrition for competitive and elite athletes, built around Indian food, training and competition.",
+      "title": "Practical Sports Nutrition for Training, Recovery & Competition",
+      "description": "Individualised sports nutrition guidance for athletes around training, competition and recovery.",
       "intro": [],
       "eyebrow": "COMPETITIVE ATHLETES",
-      "concerns": {
-        "title": "Does Any of this Sound Familiar?",
-        "items": [
-          "You crash mid-game or hits a wall in the second half, you suspect energy and fueling, but don't know where to start.",
-          "You train year-round with no off-season, and worry about overtraining and burnout,",
-          "You are losing muscle or not gaining strength despite training hard, and the gym coach just says \"eat more protein\" with no real guidance.",
-          "Tired all the time, falling sick often, or have poor recovery, and you suspect food is part of the reason."
-        ]
-      },
-      "results": {
-        "title": "Results Across India and Around the World",
+      "disciplines": {
+        "title": "Nutrition guidance for athletes across different sports",
+        "subtitle": "Our experience includes working with:",
         "items": [
           {
-            "title": "Ironman Goa 2026",
-            "paragraphs": [
-              "Periodised nutrition across swim, bike and run training, including race fuelling and heat-adjusted hydration."
-            ]
+            "title": "Swimmers",
+            "description": "Nutrition guidance around pool training, strength sessions, competition schedules and recovery."
           },
           {
-            "title": "Nutrition support for MMA, Jiu-Jitsu & Boxing athlete",
+            "title": "Marathon and distance runners",
+            "description": "Everyday fuelling, meal timing, long-run preparation, hydration and post-training meals."
+          },
+          {
+            "title": "National-level shooters",
+            "description": "Practical nutrition guidance that considers training routines, competition schedules and the demands of the sport."
+          },
+          {
+            "title": "Jiu-Jitsu and combat-sport athletes",
+            "description": "Food choices and meal planning around demanding training sessions, competition preparation and recovery."
+          },
+          {
+            "title": "Triathletes and multi-discipline athletes",
+            "description": "Nutrition planning around varied training loads and competition schedules."
+          }
+        ],
+        "experienceNote": "Our athlete experience includes national-level shooters such as Sandeep Ramakrishnan, marathon and distance runners, competitive swimmers, and Jiu-Jitsu athletes including Sai Ameya, a Jiu-Jitsu World Champion.",
+        "disclaimer": "Sporting achievements are presented as the athletes' achievements; they should not be interpreted as outcomes caused or guaranteed by nutrition support."
+      },
+      "coverage": {
+        "title": "What does competitive athlete nutrition guidance cover?",
+        "items": [
+          {
+            "title": "Everyday training nutrition",
+            "description": "Food intake needs to reflect the athlete's training schedule, sport, age and individual requirements. We work on practical meal structures, adequate food intake and appropriate choices from familiar foods."
+          },
+          {
+            "title": "Pre-training and pre-competition meals",
+            "description": "Meal timing and food choices can influence how comfortable and prepared an athlete feels during training or competition. Guidance considers the timing, duration and intensity of the activity, as well as the athlete's food preferences and tolerance."
+          },
+          {
+            "title": "Recovery nutrition",
+            "description": "Meals and snacks after training can help athletes meet their overall energy and nutrient requirements. We focus on practical food combinations, meal timing and consistency across the training week."
+          },
+          {
+            "title": "Hydration habits",
+            "description": "Fluid requirements vary with the sport, environment, session duration and individual circumstances. We provide general hydration education and practical strategies for training and competition. Medical concerns relating to hydration or electrolyte balance require appropriate healthcare assessment."
+          },
+          {
+            "title": "Competition and travel nutrition",
+            "description": "Competition days and travel can disrupt normal eating routines. We help athletes plan practical food options, meal timing and familiar choices when training or competing away from home."
+          },
+          {
+            "title": "Food planning around the athlete's lifestyle",
+            "description": "School, work, travel, training and family routines all influence food choices. Plans are designed to be realistic and adaptable rather than relying on rigid meal charts or unnecessary restrictions."
+          }
+        ]
+      },
+      "approach": {
+        "title": "A practical approach to sports nutrition",
+        "intro": "We do not believe every athlete needs the same meal plan. A swimmer, marathon runner, shooter and Jiu-Jitsu athlete have different sporting routines and food-planning considerations.",
+        "subheading": "Our approach prioritises:",
+        "items": [
+          "Familiar foods and culturally appropriate meal choices.",
+          "Adequate and consistent food intake.",
+          "Practical meal timing around training.",
+          "Food variety and nutritional adequacy.",
+          "Sustainable routines that fit the athlete's schedule.",
+          "Responsible supplement education, including awareness of anti-doping requirements."
+        ],
+        "closing": "We do not promote crash diets, unnecessary food restrictions, fat burners or unverified performance supplements."
+      },
+      "testimonials": {
+        "title": "What athletes and clients say",
+        "items": [
+          {
+            "sport": "Google review",
+            "title": "Prashanth Ganesh – Distance Runner",
             "paragraphs": [
-              "It prioritises the demands of training across multiple combat disciplines, with a focus on weight maintenance, sustained energy for high-intensity training, and recovery."
-            ]
+              "\"I've been working with Meenu for the past couple of months, and I'm genuinely happy with the experience. As someone who runs regularly and is training for long-distance events, I wanted a nutrition plan that would support my running without making food complicated.",
+              "What I really appreciate about Meenu is how practical her approach is. The plan fits into my regular South Indian food habits, and I don't feel like I'm constantly dieting or restricting myself.",
+              "I've become much more conscious of what I eat, especially around my workouts, and I've noticed a positive difference in my energy levels and recovery.",
+              "There's still a lot for me to work on, but I'm happy with the progress so far. Thanks, Meenu, for helping me make changes that I can actually stick to. Would definitely recommend her, especially to runners looking to improve their nutrition.\""
+            ],
+            "initial": "P",
+            "name": "Prashanth Ganesh",
+            "role": "Distance Runner",
+            "note": "Published as an excerpt from Prashanth's Google review, with the blood-test outcome statement omitted."
           }
         ]
       },
       "faqs": [
         {
-          "question": "How important is meal timing for athletes?",
+          "question": "Is sports nutrition guidance only for professional athletes?",
           "paragraphs": [
-            "Timing meals and snacks around workouts is crucial. Eating carbs and protein before and after exercise can optimize energy, recovery, and muscle repair."
+            "No. It can be useful for competitive athletes, serious recreational runners, swimmers, triathletes and people following structured training programmes. Guidance is adapted to the individual's sport and routine."
           ]
         },
         {
-          "question": "What does a DNA-informed sports nutrition plan include?",
+          "question": "Do you work with marathon runners?",
           "paragraphs": [
-            "Most athletes follow nutrition advice built for a statistical average. DNA-informed sports nutrition replaces that average with your actual biology.",
-            "A genetic assessment looks at the markers most relevant to athletic performance, how your body oxidises fat versus carbohydrate during exercise, your muscle fibre composition and recovery profile, your inflammatory and injury risk, your power and endurance genetic predispositions, and how efficiently you absorb and use nutrients like iron, Vitamin D, B12, and caffeine.",
-            "This data is then layered into your performance nutrition plan. So rather than following a standard high-carbohydrate endurance protocol because that is what most plans recommend, your plan is built around whether your genetics support that approach, or whether a different macro distribution would serve your body and your sport better. It is the difference between a plan that is generally correct and one that is correct for you."
+            "Yes. Nutrition guidance for distance runners can cover everyday food intake, meal timing around runs, long-run preparation, hydration habits and practical post-training meals."
           ]
         },
         {
-          "question": "How is sports nutrition different for elite athletes versus recreational athletes?",
+          "question": "Do you work with national-level shooters?",
           "paragraphs": [
-            "Recreational athletes benefit from general healthy eating principles. Elite athletes require periodised nutrition, meaning intake, macro ratios, and timing shift deliberately across training blocks, taper weeks, competition days, and recovery phases. The margin for error is smaller, the stakes are higher, and the plan needs to hold up across travel, tournaments, and high training loads."
+            "Yes. Nutrition guidance can be adapted to the routines of competitive shooters, including their training schedules, competition days and practical meal requirements."
           ]
         },
         {
-          "question": "Do you provide nutrition support for Ironman and triathlon training?",
+          "question": "Can you help with pre-competition meals?",
           "paragraphs": [
-            "Yes. We build periodised plans for long-course triathlon covering fueling across swim-bike-run training blocks, brick-session nutrition, carb loading, race-day fueling strategy, and heat-adjusted hydration, so your nutrition scales with training volume and holds up on race day."
+            "Yes. We can help athletes plan familiar, practical meals and snacks around competition schedules, taking account of the sport, event timing and individual food preferences."
+          ]
+        },
+        {
+          "question": "Do you recommend sports supplements?",
+          "paragraphs": [
+            "Supplement use requires careful consideration. We prioritise food-first nutrition and discuss supplement safety, product quality, contamination risks and applicable anti-doping rules. No supplement is recommended as a guaranteed performance enhancer."
+          ]
+        },
+        {
+          "question": "Do you provide weight-cutting or weight-loss programmes for competitive athletes?",
+          "paragraphs": [
+            "This service focuses on sports nutrition education and practical food planning, not rapid weight loss or unsupervised weight manipulation. Athletes competing in weight-class sports should seek appropriately qualified medical and sports-nutrition support for weight-related decisions."
           ]
         }
-      ]
+      ],
+      "cta": {
+        "eyebrow": "START WITH A CONVERSATION",
+        "headline": "Start with a conversation",
+        "text": "If you are training regularly or competing at a high level, your food routine should reflect the demands of your sport and your everyday schedule. Contact Pragmatic Nutrition to discuss whether our sports nutrition guidance is appropriate for your needs.",
+        "primaryCtaText": "Book Your Free Discovery Call",
+        "secondaryCtaText": "Email Meenu"
+      },
+      "aboutPractice": {
+        "eyebrow": "ABOUT PRAGMATIC NUTRITION",
+        "title": "Meenu Balaji, M.H.Sc. Food Science & Nutrition",
+        "role": "Founder & Chief Nutritionist, Pragmatic Nutrition",
+        "paragraphs": [
+          "14+ years of nutrition practice across India, the UK and New Zealand.",
+          "Pragmatic Nutrition provides food and lifestyle education within the practitioner's qualifications and scope of practice. This service is not a substitute for medical assessment, diagnosis or treatment. Athletes with medical conditions, injuries or specific clinical nutrition needs should consult an appropriately regulated healthcare professional."
+        ]
+      }
     }
   },
   "shared": {

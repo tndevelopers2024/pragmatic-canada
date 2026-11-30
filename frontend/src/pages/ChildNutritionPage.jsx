@@ -30,8 +30,9 @@ function Chapter({ title, eyebrow, children, tinted = false, id, className = '' 
 }
 
 function FeatureGrid({ lines }) {
-  const icons = [Utensils, MessageCircle, ChefHat, HeartHandshake, CalendarClock]
-  return <div className="cn-feature-grid">{icons.map((Icon, i) => <article className="cn-card cn-feature" key={i}>
+  const icons = [Utensils, MessageCircle, ChefHat, HeartHandshake, CalendarClock, Sprout]
+  const count = Math.min(icons.length, Math.floor(lines.length / 2))
+  return <div className="cn-feature-grid">{icons.slice(0, count).map((Icon, i) => <article className="cn-card cn-feature" key={i}>
     <div className="cn-card-top"><span className="cn-icon"><Icon size={24} strokeWidth={1.7} aria-hidden="true" /></span><span className="cn-number" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span></div>
     <h3>{lines[i * 2].text}</h3><p>{lines[i * 2 + 1].text}</p>
   </article>)}</div>
@@ -43,7 +44,7 @@ function Checklist({ lines }) {
 
 function ParentReviews() {
   const lines = c[2].lines
-  return <Chapter title={c[2].title} eyebrow={c[1].lines[5].text} tinted>
+  return <Chapter title={c[2].title} eyebrow="REAL CLIENTS REAL OUTCOMES" tinted>
     <div className="cn-rating"><strong>{lines[14].text}</strong><span>{lines[15].text}</span><span>{lines[16].text}</span></div>
     <div className="cn-review-grid">{[lines.slice(0, 7), lines.slice(7, 14), lines.slice(17, 24)].map((review, i) => <figure className="cn-card cn-review" key={i}>
       <span className="cn-stars">{review[0].text}</span><h3>{review[1].text}</h3><blockquote>{review[2].text}</blockquote>
@@ -78,7 +79,7 @@ function FaqChapter({ document, prefix }) {
 }
 
 export default function ChildNutritionPage() {
-  const concernIcons = [Sprout, ShieldCheck, Utensils, BatteryLow]
+  const concernIcons = [Sprout, ShieldCheck, Utensils, BatteryLow, CalendarClock, HeartHandshake]
   return <div className="cn-page">
     <div data-source-url={child.sourceUrl}>
       <PageHero title={child.title} parent={{ label: 'More Care', to: '/more-care' }} />
@@ -86,14 +87,14 @@ export default function ChildNutritionPage() {
         <div className="cn-intro"><div><p className="cn-eyebrow">{c[0].lines[2].text}</p><p className="cn-intro-copy">{c[0].lines[0].text}</p><BookButton text={c[0].lines[1].text} /></div><img src={familyImage} alt="Mother and child preparing a balanced Indian meal" width="1200" height="800" /></div>
       </Chapter>
       <Chapter tinted>
-        <div className="cn-concerns"><header><h2>{c[1].title}</h2><p>{clean(c[1].lines[4].text)}</p></header><div className="cn-concern-grid">{c[1].lines.slice(0, 4).map((line, i) => { const Icon = concernIcons[i]; return <article className="cn-card" key={i}><span className="cn-icon"><Icon size={23} strokeWidth={1.7} aria-hidden="true" /></span><p>{clean(line.text)}</p></article> })}</div></div>
+        <div className="cn-concerns"><header><p className="cn-eyebrow">{c[1].lines[7].text}</p><h2>{c[1].title}</h2><p>{clean(c[1].lines[6].text)}</p></header><div className="cn-concern-grid">{c[1].lines.slice(0, 6).map((line, i) => { const Icon = concernIcons[i]; return <article className="cn-card" key={i}><span className="cn-icon"><Icon size={23} strokeWidth={1.7} aria-hidden="true" /></span><p>{clean(line.text)}</p></article> })}</div></div>
       </Chapter>
-      <Chapter title={c[6].title}>
+      <Chapter id="who-is-this-for" title={c[6].title}>
         <p className="cn-section-lead">{c[6].lines[0].text}</p><Checklist lines={c[6].lines.slice(1)} />
-        <div className="cn-suitability"><h3>{c[7].title}</h3><p>{c[7].lines[0].text}</p><Checklist lines={c[7].lines.slice(1, 7)} /></div>
-        <div className="cn-referrals">{[{ image: familyImage, alt: 'Family preparing a meal together', text: c[7].lines[7].text, to: '/more-care/adhd-nutrition' },{ image: athleteImage, alt: 'Young athlete eating a balanced meal beside a pool', text: c[7].lines[8].text, to: '/sports-nutrition/youth-teen-athletes' }].map((item, i) => <Link to={item.to} className="cn-referral" key={i}><img src={item.image} alt={item.alt} width="1200" height="800" loading="lazy" /><p>{item.text}</p><ArrowRight size={18} aria-hidden="true" /></Link>)}</div>
+        <div className="cn-suitability"><h3>{c[7].title}</h3><p>{c[7].lines[0].text}</p></div>
+        <div className="cn-referrals">{[{ image: familyImage, alt: 'Family preparing a meal together', text: c[7].lines[1].text, to: '/more-care/adhd-nutrition' },{ image: athleteImage, alt: 'Young athlete eating a balanced meal beside a pool', text: c[7].lines[2].text, to: '/sports-nutrition/youth-teen-athletes' }].map((item, i) => <Link to={item.to} className="cn-referral" key={i}><img src={item.image} alt={item.alt} width="1200" height="800" loading="lazy" /><p>{item.text}</p><ArrowRight size={18} aria-hidden="true" /></Link>)}</div>
       </Chapter>
-      <Chapter title={c[3].title} tinted><FeatureGrid lines={c[3].lines.slice(0, 10)} /><div className="cn-inline-action cn-inline-action-centered"><BookButton text={c[3].lines[10].text} secondary /></div></Chapter>
+      <Chapter title={c[3].title} tinted><FeatureGrid lines={c[3].lines.slice(0, 12)} /><div className="cn-inline-action cn-inline-action-centered"><BookButton text={c[3].lines[12].text} secondary /></div></Chapter>
       <Plans />
       <ParentReviews />
       <Chapter title={c[8].lines[1].text} eyebrow={c[8].title}>
