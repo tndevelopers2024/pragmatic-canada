@@ -390,9 +390,6 @@ export default function GutConditionPage({ conditionSlug }) {
       {condition.whatToExpect && (
         <Section width="wide" bg="base" className="condition-expect-section">
           <div className="gut-section-header">
-      {condition.whatToExpect && (
-        <Section width="wide" bg="base" className="condition-expect-section">
-          <div className="gut-section-header">
             <h2 className="gut-sec-title">{condition.whatToExpect.title}</h2>
           </div>
 
