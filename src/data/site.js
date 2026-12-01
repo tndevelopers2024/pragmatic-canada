@@ -47,14 +47,14 @@ export const MENU = [
   { label: 'Programs & Pricing', to: '/programs-pricing', blurb: 'Nutrition plans and the Signature Program.' },
   { label: 'Results', to: '/results', kind: 'results', blurb: 'Real client progress. Results vary from person to person.' },
   { label: 'About', to: '/about', blurb: 'Meet Meenu Balaji, M.H.Sc (Food Science & Nutrition).' },
-  { label: 'Blog', to: '/blog', blurb: 'Articles on gut health, sports nutrition and clinical dietetics.' }
+  { label: 'Blog', to: '/blog', blurb: 'Articles on gut health, sports nutrition and clinical dietetics.' },
+  { label: 'Contact Us', to: '/contact', blurb: 'Get in touch with Pragmatic Nutrition.' }
 ]
 
 export const EXTRA = [
   c('FAQ', '/faq', 'Answers to common questions.'),
   c('Free Gut Health Checker', '/gut-health-checker', 'Answer nine symptom questions and review a summary.'),
   c('Book a Call', '/book-a-call', 'Book your free discovery call.'),
-  c('Contact Us', '/contact', 'Get in touch with Pragmatic Nutrition.'),
   c('Terms & Conditions', '/terms', 'Terms and conditions for Pragmatic Nutrition.'),
   c('Privacy Policy', '/privacy', 'Privacy policy and data protection.'),
   c('Refund Policy', '/refund', 'Refund and cancellation policy.'),
