@@ -133,7 +133,7 @@ export default function InternationalPublications() {
           </div>
           <div className="conclusion-callout-content">
             <p className="conclusion-callout-text">
-              These media contributions complement Meenu Balaji’s private clinical practice, work with children and families, and nutrition support for athletes competing at national and international levels. Her public-facing writing reflects the same evidence-first, outcome-focused approach used in her clinical work.
+              These media contributions complement Meenu Balaji’s private nutrition practice, work with children and families, and nutrition support for athletes competing at national and international levels. Her public-facing writing reflects the same evidence-first, outcome-focused approach used in her nutrition practice.
             </p>
           </div>
         </div>

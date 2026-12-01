@@ -43,7 +43,7 @@ export default function ProgramsPricingPage() {
         <div className="pricing-stats-strip" aria-label="Practice track record">
           <div className="pricing-stat-item"><strong>4,500+</strong><span>Clients Served Globally</span></div>
           <div className="pricing-stat-item"><strong>100%</strong><span>Customized Nutrition Plans</span></div>
-          <div className="pricing-stat-item"><strong>14+</strong><span>Years of Clinical Expertise</span></div>
+          <div className="pricing-stat-item"><strong>14+</strong><span>Years of Nutrition Practice</span></div>
         </div>
       </Section>
       <Section width="wide" bg="white" eyebrow="SPECIALIST CARE" title="Services">

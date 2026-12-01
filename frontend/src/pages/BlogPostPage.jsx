@@ -243,7 +243,7 @@ export default function BlogPostPage() {
               <span className="blog-author-eyebrow">ABOUT THE PRACTITIONER</span>
               <h4>Meenu Balaji, M.H.Sc.</h4>
               <p>
-                Award-winning Clinical Gut Health &amp; Sports Nutritionist with 14+ years of clinical experience across India, the UK, and New Zealand. Certified Peer Reviewer for the <em>European Journal of Nutrition</em>, ICAR JRF &amp; UGC NET JRF qualified.
+                Award-winning Clinical Gut Health &amp; Sports Nutritionist with 14+ years of nutrition practice across India, the UK, and New Zealand. Certified Peer Reviewer for the <em>European Journal of Nutrition</em>, ICAR JRF &amp; UGC NET JRF qualified.
               </p>
             </div>
           </div>

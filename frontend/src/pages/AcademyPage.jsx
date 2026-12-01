@@ -197,7 +197,7 @@ function ProfessionalCourses() {
     </Section>
     <Section bg="white" title="Testimonials" width="wide">
       <div className="academy-grid academy-quotes">{professionalTestimonials.map(([name, quote]) => <figure className="academy-card" key={name}><blockquote>“{quote}”</blockquote><figcaption>{name}</figcaption></figure>)}</div>
-      <p className="academy-disclaimer"><strong>Medical Disclaimer:</strong> This online course is designed for continuing education purposes only and is intended to enhance your knowledge and professional skills. It is not intended to diagnose, treat, or cure any diseases. The information provided in this course is for educational purposes and should not be used as a substitute for medical advice or treatment. As a nutritionist, always encourage your clients to consult with qualified healthcare providers before making any significant changes to their health or diet.</p>
+      <p className="academy-disclaimer"><strong>Scope of Services &amp; Disclaimer:</strong> This online course is designed for continuing education purposes only and is intended to enhance your knowledge and professional skills. It is not intended to diagnose, treat, or cure any diseases. The information provided in this course is for educational purposes and should not be used as a substitute for medical advice or treatment. As a nutritionist, always encourage your clients to consult with qualified healthcare providers before making any significant changes to their health or diet.</p>
       <p><Link to="/contact">Ask about a course</Link></p>
     </Section>
     <Section bg="base" title="Comprehensive Online Nutrition Training for Professionals" width="wide">

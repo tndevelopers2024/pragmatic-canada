@@ -38,14 +38,14 @@ export default function ProofStrip() {
           <div className="marquee-label">AS FEATURED & QUOTED IN</div>
           <div className="marquee-track-outer">
             <div className="marquee-track">
-              {[0, 1, 2, 3, 4, 5].map((setIdx) => (
+              {[0, 1, 2, 3].map((setIdx) => (
                 <div
                   key={`logo-set-${setIdx}`}
                   className="marquee-set"
                   aria-hidden={setIdx > 0 ? 'true' : undefined}
                 >
-                  {FEATURED_LOGOS.map((logo, idx) => (
-                    <div key={`${logo.name}-${setIdx}-${idx}`} className="marquee-logo-card">
+                  {FEATURED_LOGOS.map((logo) => (
+                    <div key={logo.name} className="marquee-logo-card">
                       <img
                         src={logo.src}
                         alt={logo.name}

@@ -60,7 +60,7 @@ export default function AwardRecognition() {
           </p>
 
           <p className="award-card-body">
-            Recognised for pioneering evidence-based gut health protocols, adolescent sports nutrition frameworks, and 14+ years of clinical practice across India, the UK, and New Zealand.
+            Recognised for pioneering evidence-based gut health protocols, adolescent sports nutrition frameworks, and 14+ years of nutrition practice across India, the UK, and New Zealand.
           </p>
 
           <div className="award-action-row">

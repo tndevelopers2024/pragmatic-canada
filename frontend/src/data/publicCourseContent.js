@@ -21,7 +21,7 @@ export const publicCourseContent = {
         cards: [
           {
             title: 'Expert Guidance',
-            desc: "Benefit from Meenu Balaji's extensive clinical experience in child nutrition and adolescent sports nutrition."
+            desc: "Benefit from Meenu Balaji's extensive nutrition practice experience in child nutrition and adolescent sports nutrition."
           },
           {
             title: 'Practical Tips',

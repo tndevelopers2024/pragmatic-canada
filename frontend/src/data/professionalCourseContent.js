@@ -126,7 +126,7 @@ export const professionalCourseContent = {
       }
     ],
     instructor: [
-      "Meenu Balaji brings over 14 years of clinical experience in women's hormonal health and metabolic nutrition, having guided hundreds of women in managing PCOS, thyroid conditions, and perimenopausal transitions through practical food strategies."
+      "Meenu Balaji brings over 14 years of nutrition practice, including women's hormonal health and metabolic nutrition, having guided hundreds of women in managing PCOS, thyroid conditions, and perimenopausal transitions through practical food strategies."
     ]
   },
 
@@ -211,7 +211,7 @@ export const professionalCourseContent = {
       }
     ],
     instructor: [
-      'Meenu Balaji is driven by a passion for clinical digestive physiology, encouraging critical thinking and case-based reasoning through real-world case studies from 14+ years of global clinical practice.'
+      'Meenu Balaji is driven by a passion for clinical digestive physiology, encouraging critical thinking and case-based reasoning through real-world case studies from 14+ years of global nutrition practice.'
     ]
   },
 

@@ -116,7 +116,7 @@ export default function GutHealthPage() {
               <div className="condition-trust-strip">
                 <div className="trust-item">
                   <CheckCircle2 size={16} className="text-leaf" />
-                  <span>14+ Years Clinical Experience</span>
+                  <span>14+ Years of Nutrition Practice</span>
                 </div>
                 <div className="trust-item">
                   <CheckCircle2 size={16} className="text-leaf" />
@@ -334,7 +334,7 @@ export default function GutHealthPage() {
           <span className="gut-sec-eyebrow">THE 8 PILLARS</span>
           <h2 className="gut-sec-title">Why Choose Pragmatic Nutrition for Your Gut Journey</h2>
           <p className="gut-sec-subtitle">
-            Our clinical practice bridges food biochemistry, digestive physiology, and behavioral coaching to create sustainable gut healing.
+            Our nutrition practice bridges food biochemistry, digestive physiology, and behavioral coaching to create sustainable gut healing.
           </p>
         </div>
 
@@ -456,7 +456,7 @@ export default function GutHealthPage() {
             <span className="gut-sec-eyebrow">YOUR CLINICAL GUT EXPERT</span>
             <h2 className="gut-meet-name">Meenu Balaji, M.H.Sc</h2>
             <p className="gut-meet-creds">
-              Master of Health Science (Food Science & Nutrition) • 14+ Years Clinical Experience (India, UK, New Zealand)
+              Master of Health Science (Food Science & Nutrition) • 14+ Years of Nutrition Practice (India, UK, New Zealand)
             </p>
 
             <p className="gut-meet-p">
@@ -578,7 +578,7 @@ export default function GutHealthPage() {
 
       <Section width="wide" bg="base" className="gut-disclaimer-section">
         <div className="gut-disclaimer-box">
-          <h3 className="disclaimer-title">Medical Disclaimer</h3>
+          <h3 className="disclaimer-title">Scope of Services &amp; Disclaimer</h3>
           <p>The guidance and content provided by Pragmatic Nutrition are intended for general educational and wellness purposes only. These services are not a substitute for medical care, diagnosis, or treatment in any country.</p>
           <p>If you have any pre-existing medical conditions or are under medical treatment, please consult your doctor, registered dietitian, or a licensed healthcare provider in your country before starting any nutrition or wellness program.</p>
         </div>

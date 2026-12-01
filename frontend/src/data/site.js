@@ -30,7 +30,7 @@ export const MENU = [
     to: '/sports-nutrition',
     blurb: 'Fuel, performance and recovery for athletes.',
     children: [
-      c('Youth & Teen Athletes', '/sports-nutrition/youth-teen-athletes', 'Growth-safe nutrition for young athletes.'),
+      c('Youth & Teen Athletes', '/sports-nutrition/youth-teen-athletes', 'Food guidance for school, training and competition.'),
       c('Competitive Athletes', '/sports-nutrition/competitive-athletes', 'Training, match-day and recovery nutrition.')
     ]
   },
@@ -39,9 +39,9 @@ export const MENU = [
     to: '/more-care',
     blurb: 'Nutrition support for specific health needs.',
     children: [
-      c('Child & Teen Nutrition', '/more-care/child-teen-nutrition', 'Nutrition for growing kids, growth milestones and picky eating.'),
-      c('ADHD Nutrition for Children', '/more-care/adhd-nutrition', 'Personalised nutrition support for children and teens with ADHD.'),
-      c('Weight Loss', '/more-care/weight-loss', 'Sustainable weight loss without crash diets.')
+      c('Child & Teen Nutrition', '/more-care/child-teen-nutrition', 'Practical guidance for selective eating, school lunches and family meals.'),
+      c('ADHD and Nutrition', '/more-care/adhd-nutrition', 'General food and mealtime education for families.'),
+      c('Weight Management', '/more-care/weight-loss', 'Practical food choices and sustainable eating habits.')
     ]
   },
   { label: 'Programs & Pricing', to: '/programs-pricing', blurb: 'Nutrition plans and the Signature Program.' },
@@ -251,8 +251,8 @@ export const WHY_PRAGMATIC = [
     desc: 'Progress and timelines vary by person, goals and circumstances. Your practitioner can discuss what to monitor with you.'
   },
   {
-    title: 'Global clinical perspective, Indian execution',
-    desc: 'With clinical practice across India, the UK, and New Zealand, we apply international standards using practical Indian foods and real-world lifestyles.'
+    title: 'Global nutrition perspective, Indian execution',
+    desc: 'With nutrition practice across India, the UK, and New Zealand, we apply international standards using practical Indian foods and real-world lifestyles.'
   }
 ]
 
