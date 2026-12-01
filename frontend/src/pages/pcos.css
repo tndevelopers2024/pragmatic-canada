@@ -8,18 +8,142 @@
 .pn-testimonial figcaption { padding-left: 32px; border-left: 1px solid var(--cn-border); }
 .pn-testimonial figcaption strong { font-size: 1rem; color: var(--color-text-main); }
 .pn-testimonial figcaption p { margin: 8px 0 0; }
+.pn-page .pn-testimonial figcaption strong {
+  display: block;
+  font-family: var(--font-display, 'Outfit', sans-serif);
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+}
+.pn-page .pn-testimonial-role {
+  margin: 4px 0 0 !important;
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  color: #4A5568;
+  line-height: 1.45;
+}
+.pn-page .pn-testimonial-disclaimer {
+  margin: clamp(16px, 1.8vw, 24px) 0 0;
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: #6B7280;
+  text-align: left;
+  white-space: nowrap;
+}
+@media (max-width: 900px) {
+  .pn-page .pn-testimonial-disclaimer {
+    white-space: normal;
+    margin-top: 16px;
+    font-size: 0.8rem;
+  }
+}
 .pn-page .pn-review-note, .pn-page .pn-care-note { font-size: .8rem; margin: 20px 0 0; }
 .pn-expert-closing { margin-top: 24px; }
+.pn-page .pn-expert-lead { font-weight: 600; color: var(--color-primary-dark); margin: 0 0 12px; }
 .pn-page .cn-expert { align-items: center; gap: clamp(32px, 4vw, 64px); }
 .pn-page .cn-expert > img { align-self: center; }
 .pn-text-link { display: inline-flex; align-items: center; gap: 10px; color: var(--color-primary); font-weight: 600; font-size: .9rem; }
 .pn-closing-section .cn-consultation { margin: 0; background: #fff; }
-.pn-closing-section h2 { font-size: clamp(1.6rem,1.2rem + 1.2vw,2.25rem); }
+.pn-closing-section h2, .pn-closing-section .cn-consultation h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 1.2rem + 1.2vw, 2.25rem);
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  line-height: 1.25;
+  margin: 0;
+}
+.pn-closing-section .pn-consultation-lead {
+  font-family: var(--font-sans);
+  font-size: clamp(1.02rem, 0.98rem + 0.3vw, 1.12rem);
+  font-weight: 600;
+  color: var(--color-primary-dark);
+  line-height: 1.5;
+  margin: 10px 0 8px;
+}
+.pn-closing-section .pn-consultation-desc {
+  font-family: var(--font-sans);
+  font-size: 0.96rem;
+  line-height: 1.68;
+  color: #4A5568;
+  margin: 0;
+}
+.pn-closing-section .pn-care-note {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: #6B7280;
+  margin: 20px 0 0;
+  max-width: 90ch;
+}
 @media (max-width: 768px) { .pn-approach, .pn-metabolic, .pn-testimonial { grid-template-columns: 1fr; gap: 24px; } .pn-testimonial { padding: 26px; } .pn-testimonial figcaption { padding: 20px 0 0; border-left: 0; border-top: 1px solid var(--cn-border); } }
 /* Keep the intro together and show the existing process as a clear sequence. */
-.pn-page .cn-intro { gap: 0; background: #EDF5F1; border: 1px solid var(--cn-border); border-radius: var(--cn-radius); overflow: hidden; }
-.pn-page .cn-intro > div { padding: clamp(26px,3vw,40px); }
-.pn-page .cn-intro > img { border-radius: 0; }
+.pn-page .cn-intro {
+  gap: clamp(28px, 3.8vw, 52px);
+  background: #EDF5F1;
+  border: 1px solid var(--cn-border);
+  border-radius: var(--cn-radius);
+  overflow: hidden;
+  align-items: center;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  padding-right: clamp(26px, 3.5vw, 42px);
+}
+.pn-page .cn-intro > div { padding: clamp(26px,3.5vw,42px); }
+.pn-page .cn-intro > img,
+.pn-page .cn-intro .condition-hero-img {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  max-height: 410px;
+  border-radius: 22px;
+  overflow: hidden;
+  object-fit: cover;
+  object-position: 15% center;
+  border: 1px solid rgba(14, 98, 88, 0.14);
+  box-shadow: 0 18px 44px -12px rgba(14, 98, 88, 0.16);
+  box-sizing: border-box;
+  justify-self: center;
+  align-self: center;
+}
+
+.pn-page .cn-intro h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 1.1rem + 1vw, 1.85rem);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-primary-dark);
+  margin: 0 0 16px;
+}
+
+.pn-page .cn-intro p {
+  color: #2D3748;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  margin: 0 0 12px;
+}
+
+.pn-page .cn-intro .pn-intro-lead-in {
+  font-weight: 600;
+  color: var(--color-primary-dark);
+  margin: 0 0 10px;
+}
+
+.pn-page .cn-intro .cn-checklist {
+  margin: 0 0 16px;
+  gap: 10px;
+}
+
+.pn-page .cn-intro .cn-checklist > li {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  gap: 10px;
+}
+
+.pn-page .cn-intro .pn-intro-closing {
+  font-weight: 500;
+  color: var(--color-text-main);
+  margin: 0 0 20px;
+}
 .pn-approach-section .cn-section-heading { text-align: left; margin: 0 0 24px; }
 .pn-approach > p { margin: 0; }
 .pn-approach-section .pn-process { margin-top: 28px; padding: 26px; }
@@ -29,9 +153,368 @@
 .pn-step-list > li::before { content: counter(care-step, decimal-leading-zero); display: grid; place-items: center; width: 34px; height: 34px; flex-shrink: 0; border-radius: 50%; background: #E8F4EE; color: var(--color-primary); font-size: .75rem; }
 .pn-step-list > li > span:first-child { color: var(--color-primary); }
 @media (max-width: 1000px) { .pn-step-list { grid-template-columns: repeat(3,minmax(0,1fr)); } .pn-step-list > li { border: 0; padding: 0; } }
-@media (max-width: 768px) { .pn-page .cn-intro { gap: 0; } }
+
+/* Stacked intro paragraphs for Weight Loss guidance */
+.pn-page .pn-approach.pn-approach-stacked {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  grid-template-columns: none;
+}
+.pn-page .pn-approach.pn-approach-stacked p {
+  font-family: var(--font-sans);
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: #2D3748;
+  margin: 0;
+  max-width: 840px;
+}
+.pn-page .pn-approach.pn-approach-stacked .pn-approach-lead-in {
+  font-weight: 600;
+  color: var(--color-primary-dark);
+  margin-top: 4px;
+}
+
+/* Five-stage guidance process list */
+.pn-page .pn-guidance-step-list {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 26px);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.pn-page .pn-guidance-step-list > li::before {
+  display: none !important;
+}
+.pn-page .pn-guidance-step-list > li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  border-right: 1px solid var(--cn-border);
+  padding-right: clamp(16px, 1.8vw, 24px);
+  box-sizing: border-box;
+}
+.pn-page .pn-guidance-step-list > li:last-child {
+  border-right: 0;
+  padding-right: 0;
+}
+
+.pn-step-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pn-step-num {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #E8F4EE;
+  color: var(--color-primary);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 700;
+  border: 1px solid rgba(14, 98, 88, 0.16);
+}
+
+.pn-step-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 0.98rem + 0.25vw, 1.2rem);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-primary-dark);
+  margin: 0;
+}
+
+.pn-step-desc {
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: #4A5568;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .pn-page .pn-guidance-step-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 24px;
+  }
+  .pn-page .pn-guidance-step-list > li {
+    border-right: 0;
+    padding-right: 0;
+  }
+  .pn-page .pn-guidance-step-list > li:last-child {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 640px) {
+  .pn-page .pn-guidance-step-list {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .pn-page .pn-guidance-step-list > li {
+    border-right: 0;
+    padding-right: 0;
+    border-bottom: 1px solid rgba(14, 98, 88, 0.12);
+    padding-bottom: 18px;
+  }
+  .pn-page .pn-guidance-step-list > li:last-child {
+    grid-column: auto;
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+@media (max-width: 768px) {
+  .pn-page .cn-intro {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 0 0 28px 0;
+    align-items: center;
+  }
+  .pn-page .cn-intro > div {
+    padding: 24px 20px 0 20px;
+  }
+  .pn-page .cn-intro > img,
+  .pn-page .cn-intro .condition-hero-img {
+    width: calc(100% - 40px);
+    max-width: 100%;
+    margin: 0 auto;
+    aspect-ratio: 4 / 3;
+    max-height: 320px;
+    border-radius: 18px;
+  }
+}
 @media (max-width: 520px) { .pn-step-list { grid-template-columns: 1fr; gap: 14px; } .pn-approach-section .pn-process { padding: 22px; } }
 
-.pn-metabolic { align-items: center; }
-.pn-metabolic-image { display: block; width: 100%; height: auto; border-radius: var(--cn-radius); }
-.pn-page .pn-metabolic-note { margin: 20px 0 0; }
+.pn-metabolic {
+  align-items: center;
+}
+.pn-metabolic-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--cn-radius);
+  object-fit: cover;
+}
+.pn-page .pn-metabolic > div > p:first-child {
+  font-family: var(--font-sans);
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: #2D3748;
+  margin: 0 0 18px;
+}
+.pn-page .pn-metabolic .pn-metabolic-lead {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  color: var(--color-primary-dark);
+  font-size: 0.98rem;
+  margin: 0 0 14px;
+}
+.pn-page .pn-metabolic .cn-checklist {
+  display: grid;
+  gap: 12px;
+}
+.pn-page .pn-metabolic .cn-checklist > li {
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: #2D3748;
+  gap: 10px;
+}
+.pn-page .pn-metabolic .cn-checklist strong {
+  color: var(--color-primary-dark);
+  font-weight: 700;
+}
+.pn-page .pn-metabolic-note {
+  margin: 20px 0 0;
+  font-family: var(--font-sans);
+  font-size: 0.96rem;
+  line-height: 1.6;
+  color: #2D3748;
+  font-weight: 500;
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+  .pn-metabolic {
+    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+    gap: clamp(20px, 2.8vw, 32px);
+  }
+}
+
+/* Nutrition That Fits Real Life Section */
+.pn-real-life-section {
+  background: #FAFDFB;
+  border-top: 1px solid rgba(14, 98, 88, 0.08);
+  position: relative;
+}
+.pn-real-life-section .cn-section-heading {
+  text-align: left;
+  margin: 0 0 clamp(28px, 3.5vw, 44px);
+}
+.pn-real-life-section .cn-section-heading h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 1.4rem + 1.5vw, 2.5rem);
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  line-height: 1.25;
+  margin: 0;
+}
+.pn-real-life-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 24px;
+}
+.pn-real-life-card {
+  grid-column: span 2;
+  background: var(--color-surface);
+  border: 1px solid var(--cn-border);
+  border-radius: var(--cn-radius);
+  padding: clamp(24px, 3vw, 32px);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.pn-real-life-card:nth-child(n+4) {
+  grid-column: span 3;
+}
+.pn-real-life-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(14, 98, 88, 0.08);
+  border-color: rgba(14, 98, 88, 0.25);
+}
+.pn-real-life-card-title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--color-primary-dark);
+  margin: 0 0 14px;
+}
+.pn-real-life-card-desc {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #4A5568;
+  margin: 0;
+  flex-grow: 1;
+}
+
+@media (max-width: 1050px) {
+  .pn-real-life-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .pn-real-life-card,
+  .pn-real-life-card:nth-child(n+4) {
+    grid-column: auto;
+  }
+  .pn-real-life-card:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .pn-real-life-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .pn-real-life-card:last-child {
+    grid-column: auto;
+  }
+  .pn-real-life-card {
+    padding: 22px;
+  }
+}
+
+/* About Pragmatic Nutrition Section */
+.pn-page .pn-about-pragmatic-section {
+  border-top: 1px solid rgba(14, 98, 88, 0.08);
+  border-bottom: 1px solid rgba(14, 98, 88, 0.08);
+}
+.pn-page .pn-about-pragmatic-section .cn-section-heading {
+  text-align: left;
+  margin: 0 0 clamp(22px, 2.8vw, 32px);
+  max-width: none;
+}
+.pn-page .pn-about-pragmatic-section .cn-section-heading h2 {
+  color: var(--color-primary-dark);
+  margin: 0;
+}
+.pn-page .pn-about-pragmatic-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(24px, 4vw, 56px);
+  align-items: start;
+}
+.pn-page .pn-about-pragmatic-identity {
+  min-width: 0;
+}
+.pn-page .pn-about-practitioner {
+  font-family: var(--font-display);
+  font-size: clamp(1.22rem, 1.05rem + 0.5vw, 1.48rem);
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: var(--color-primary-dark);
+  margin: 0 0 8px;
+}
+.pn-page .pn-about-designation {
+  font-family: var(--font-sans);
+  font-size: clamp(0.98rem, 0.94rem + 0.2vw, 1.06rem);
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--color-primary);
+  margin: 0 0 18px;
+}
+.pn-page .pn-about-experience {
+  font-family: var(--font-sans);
+  font-size: 0.98rem;
+  font-weight: 500;
+  line-height: 1.65;
+  color: #1F2937;
+  margin: 0;
+  padding: 4px 0 4px 16px;
+  border-left: 3px solid #48B896;
+  max-width: 54ch;
+}
+.pn-page .pn-about-scope {
+  background: var(--color-surface);
+  border: 1px solid var(--cn-border);
+  border-left: 3px solid #48B896;
+  border-radius: 14px;
+  padding: clamp(20px, 2.4vw, 28px);
+  min-width: 0;
+}
+.pn-page .pn-about-scope p {
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  line-height: 1.72;
+  color: #4A5568;
+  margin: 0;
+}
+@media (max-width: 900px) {
+  .pn-page .pn-about-pragmatic-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .pn-page .pn-about-experience {
+    max-width: none;
+  }
+}
+@media (max-width: 640px) {
+  .pn-page .pn-about-pragmatic-section .cn-section-heading {
+    margin-bottom: 20px;
+  }
+  .pn-page .pn-about-designation {
+    margin-bottom: 14px;
+  }
+  .pn-page .pn-about-scope {
+    padding: 18px;
+  }
+}

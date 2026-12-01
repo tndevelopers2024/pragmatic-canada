@@ -7287,9 +7287,18 @@ a.btn {
   margin: 0;
 }
 
+.who-for-subheading {
+  font-family: var(--font-sans);
+  font-size: clamp(1rem, 1.15vw, 1.075rem);
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--color-primary-dark);
+  margin: 12px 0 0 0;
+}
+
 .who-for-cards-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: clamp(12px, 1.6vw, 18px);
 }
 
@@ -7297,10 +7306,10 @@ a.btn {
   background-color: var(--color-surface, #FFFFFF);
   border: 1.5px solid var(--color-border-subtle);
   border-radius: 20px;
-  padding: clamp(18px, 2.2vw, 24px);
+  padding: clamp(16px, 1.8vw, 22px);
   display: flex;
   align-items: flex-start;
-  gap: 16px;
+  gap: 14px;
   box-shadow: 0 4px 18px -3px rgba(15, 23, 42, 0.03), 0 2px 6px -1px rgba(15, 23, 42, 0.02);
   transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
 }
@@ -7331,9 +7340,9 @@ a.btn {
 
 .who-for-card-content p {
   font-family: var(--font-sans);
-  font-size: clamp(0.95rem, 1.1vw, 1.025rem);
+  font-size: clamp(0.92rem, 1.05vw, 0.985rem);
   font-weight: 500;
-  line-height: 1.6;
+  line-height: 1.55;
   color: #1e293b;
   margin: 0;
 }
@@ -7355,14 +7364,27 @@ a.btn {
   font-weight: 700;
 }
 
-/* Empathy Quote Box */
+/* Subtle Closing Information Box */
+.who-for-closing-box,
 .who-for-empathy-box {
   background: #FFFFFF;
   border-left: 4px solid var(--color-primary);
-  border-radius: 0 20px 20px 0;
-  padding: clamp(20px, 2.5vw, 26px) clamp(22px, 3vw, 32px);
-  margin-top: clamp(24px, 3.2vw, 36px);
-  box-shadow: 0 6px 22px -4px rgba(15, 23, 42, 0.04);
+  border-top: 1px solid var(--color-border-subtle);
+  border-right: 1px solid var(--color-border-subtle);
+  border-bottom: 1px solid var(--color-border-subtle);
+  border-radius: 0 18px 18px 0;
+  padding: clamp(16px, 2vw, 22px) clamp(20px, 2.5vw, 28px);
+  margin-top: clamp(20px, 2.6vw, 32px);
+  box-shadow: 0 4px 18px -4px rgba(15, 23, 42, 0.04);
+}
+
+.who-for-closing-note {
+  font-family: var(--font-sans);
+  font-size: clamp(0.92rem, 1.05vw, 0.985rem);
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+  margin: 0;
 }
 
 .empathy-quote-text {
@@ -7456,10 +7478,17 @@ a.btn {
 
 .working-pillars-row {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: clamp(16px, 2.5vw, 28px);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(14px, 1.8vw, 24px);
   padding-top: clamp(22px, 3vw, 32px);
   border-top: 1px solid var(--color-border-subtle);
+}
+
+@media (max-width: 1080px) {
+  .working-pillars-row {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px 20px;
+  }
 }
 
 .working-pillar-item {
@@ -7483,30 +7512,42 @@ a.btn {
   gap: 4px;
 }
 
-.pillar-title {
+.working-pillar-item .pillar-title,
+.working-card-editorial .pillar-title {
   font-family: var(--font-sans);
   font-size: 0.95rem;
   font-weight: 700;
-  color: var(--color-text-main);
+  color: var(--color-text-main) !important;
   line-height: 1.35;
 }
 
-.pillar-desc {
+.working-pillar-item .pillar-desc,
+.working-card-editorial .pillar-desc {
   font-family: var(--font-sans);
   font-size: 0.825rem;
   font-weight: 400;
-  color: var(--color-text-muted);
+  color: var(--color-text-muted) !important;
   line-height: 1.48;
 }
 
-@media (max-width: 820px) {
+@media (max-width: 1024px) {
   .who-for-cards-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
   }
+}
 
+@media (max-width: 820px) {
   .working-pillars-row {
     grid-template-columns: 1fr;
     gap: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .who-for-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
   }
 }
 
@@ -7594,7 +7635,7 @@ a.btn {
 
 .thinking-practice-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: clamp(16px, 2vw, 24px);
   align-items: stretch;
 }
@@ -7733,6 +7774,146 @@ a.btn {
   .thinking-card-body {
     font-size: 0.9rem;
     line-height: 1.58;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Understanding the Person Behind the Food Choices (About Page)
+   -------------------------------------------------------------------------- */
+.person-choices-section {
+  position: relative;
+  background-color: var(--color-surface, #FFFFFF);
+  padding: clamp(64px, 7.5vw, 104px) 0;
+  border-top: 1px solid var(--color-border-subtle);
+  border-bottom: 1px solid var(--color-border-subtle);
+  box-sizing: border-box;
+}
+
+.person-choices-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 56px);
+  box-sizing: border-box;
+}
+
+.person-choices-grid {
+  display: grid;
+  grid-template-columns: minmax(300px, 1fr) minmax(380px, 1.35fr);
+  gap: clamp(40px, 6vw, 88px);
+  align-items: start;
+}
+
+/* Left Column */
+.person-choices-heading-col {
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 100px;
+}
+
+.person-choices-eyebrow {
+  display: inline-block;
+  align-self: flex-start;
+  font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, sans-serif);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  background: var(--color-primary-soft, #F4F8F7);
+  border: 1px solid var(--color-border-warm, rgba(14, 98, 88, 0.18));
+  padding: 5px 14px;
+  border-radius: 9999px;
+  margin-bottom: 20px;
+}
+
+.person-choices-title {
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: clamp(2.1rem, 3.4vw, 2.9rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-primary-dark);
+  letter-spacing: -0.025em;
+  margin: 0 0 24px;
+}
+
+.person-choices-title-emphasis {
+  display: block;
+  font-family: 'Lora', Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-weight: 500;
+  color: var(--color-secondary);
+  font-size: 0.95em;
+  margin-top: 4px;
+}
+
+.person-choices-accent-line {
+  width: 56px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-secondary), rgba(192, 113, 48, 0.2));
+  border-radius: 3px;
+}
+
+/* Right Column */
+.person-choices-body-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-left: clamp(24px, 3.5vw, 48px);
+  border-left: 2px solid var(--color-border-subtle);
+}
+
+.person-choices-lead {
+  font-family: 'Lora', Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-size: clamp(1.15rem, 1.45vw, 1.35rem);
+  font-weight: 500;
+  line-height: 1.58;
+  color: var(--color-primary-dark);
+  margin: 0;
+}
+
+.person-choices-body-col p {
+  font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, sans-serif);
+  font-size: clamp(0.96rem, 1.1vw, 1.05rem);
+  line-height: 1.72;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+/* Responsive: Tablet */
+@media (max-width: 1024px) {
+  .person-choices-grid {
+    grid-template-columns: 1fr 1.2fr;
+    gap: 36px;
+  }
+  .person-choices-heading-col {
+    position: static;
+  }
+  .person-choices-body-col {
+    padding-left: 24px;
+  }
+}
+
+/* Responsive: Mobile Stack */
+@media (max-width: 768px) {
+  .person-choices-section {
+    padding: 52px 0;
+  }
+  .person-choices-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .person-choices-body-col {
+    padding-left: 0;
+    border-left: none;
+    border-top: 2px solid var(--color-border-subtle);
+    padding-top: 24px;
+    gap: 16px;
+  }
+  .person-choices-accent-line {
+    display: none;
   }
 }
 
@@ -8107,6 +8288,7 @@ a.btn {
   inset: 0;
   z-index: 1;
   overflow: hidden;
+  pointer-events: none;
 }
 
 .thoughtful-nutrition-bg-img {
@@ -8141,6 +8323,8 @@ a.btn {
 }
 
 .thoughtful-nutrition-card {
+  box-sizing: border-box;
+  width: 100%;
   background: rgba(255, 255, 255, 0.88);
   border: 1.5px solid rgba(255, 255, 255, 0.95);
   border-radius: 28px;
@@ -8160,7 +8344,7 @@ a.btn {
 }
 
 .thoughtful-nutrition-header {
-  margin-bottom: 20px;
+  margin-bottom: clamp(24px, 3vw, 32px);
 }
 
 .thoughtful-eyebrow {
@@ -8178,10 +8362,20 @@ a.btn {
   padding: 5px 14px;
   border-radius: 9999px;
   margin-bottom: 14px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.thoughtful-eyebrow span {
+  min-width: 0;
+  flex: 1;
+  white-space: normal;
+  word-break: break-word;
 }
 
 .thoughtful-eyebrow-icon {
   color: var(--color-primary-light);
+  flex-shrink: 0;
 }
 
 .thoughtful-title {
@@ -8192,11 +8386,24 @@ a.btn {
   color: #174E45;
   letter-spacing: -0.02em;
   margin: 0;
-  max-width: 820px;
+  max-width: 960px;
+  word-break: break-word;
 }
 
 .thoughtful-cta-row {
-  margin: 22px 0 26px;
+  margin: clamp(20px, 2.5vw, 26px) 0 0;
+  position: relative;
+  z-index: 2;
+}
+
+.thoughtful-nutrition-divider {
+  width: 100%;
+  border: none;
+  border-top: 2px dotted #dce8e5;
+  margin-top: clamp(26px, 3vw, 32px);
+  margin-bottom: clamp(24px, 2.8vw, 30px);
+  position: relative;
+  z-index: 2;
 }
 
 .thoughtful-programs-btn {
@@ -8232,23 +8439,30 @@ a.btn {
 }
 
 .thoughtful-body {
-  max-width: 920px;
-  border-top: 1px dashed rgba(14, 98, 88, 0.2);
-  padding-top: 22px;
+  position: relative;
+  z-index: 2;
+  max-width: 1040px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
 }
 
-.thoughtful-body-text {
+.thoughtful-body-lead {
   font-family: 'Lora', Georgia, serif;
-  font-size: clamp(1.04rem, 1.35vw, 1.2rem);
-  line-height: 1.76;
-  color: #273934;
+  font-style: italic;
+  font-size: clamp(1.1rem, 1.35vw, 1.25rem);
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--color-primary-dark, #0b453e);
   margin: 0;
 }
 
-.thoughtful-opening-prompt {
-  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
-  font-weight: 700;
-  color: var(--color-primary-dark);
+.thoughtful-body-text {
+  font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+  font-size: clamp(0.96rem, 1.1vw, 1.05rem);
+  line-height: 1.72;
+  color: #273934;
+  margin: 0;
 }
 
 /* Responsive Media Queries */
@@ -8257,30 +8471,216 @@ a.btn {
     padding: 44px 0;
   }
 
+  .thoughtful-nutrition-container {
+    padding: 0 16px;
+  }
+
   .thoughtful-nutrition-card {
     padding: 22px 18px;
     border-radius: 20px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .thoughtful-eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 0.06em;
+    padding: 6px 12px;
+    border-radius: 12px;
+    align-items: flex-start;
+    max-width: 100%;
+  }
+
+  .thoughtful-eyebrow-icon {
+    margin-top: 2px;
   }
 
   .thoughtful-title {
-    font-size: clamp(1.6rem, 5.5vw, 1.95rem);
+    font-size: clamp(1.5rem, 5.5vw, 1.95rem);
+    word-break: break-word;
   }
 
   .thoughtful-programs-btn {
     width: 100%;
     justify-content: center;
     padding: 12px 20px;
+    box-sizing: border-box;
+  }
+
+  .thoughtful-nutrition-divider {
+    margin-top: 24px;
+    margin-bottom: 22px;
   }
 
   .thoughtful-body {
-    padding-top: 18px;
+    gap: 14px;
+    max-width: 100%;
+  }
+
+  .thoughtful-body-lead {
+    font-size: 1.05rem;
+    line-height: 1.55;
   }
 
   .thoughtful-body-text {
-    font-size: 0.98rem;
+    font-size: 0.95rem;
     line-height: 1.65;
   }
 }
+
+/* --------------------------------------------------------------------------
+   A Note on My Approach Section (About Us Page)
+   -------------------------------------------------------------------------- */
+.note-approach-section {
+  position: relative;
+  background-color: var(--color-surface, #FFFFFF);
+  padding: clamp(64px, 7.5vw, 104px) 0;
+  border-top: 1px solid var(--color-border-subtle);
+  border-bottom: 1px solid var(--color-border-subtle);
+  box-sizing: border-box;
+}
+
+.note-approach-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 56px);
+  box-sizing: border-box;
+}
+
+.note-approach-grid {
+  display: grid;
+  grid-template-columns: minmax(300px, 1fr) minmax(380px, 1.35fr);
+  gap: clamp(40px, 6vw, 88px);
+  align-items: start;
+}
+
+/* Left Column */
+.note-approach-heading-col {
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 100px;
+}
+
+.note-approach-eyebrow {
+  display: inline-flex;
+  align-self: flex-start;
+  font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, sans-serif);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  background: var(--color-primary-soft, #F4F8F7);
+  border: 1px solid var(--color-border-warm, rgba(14, 98, 88, 0.18));
+  padding: 5px 14px;
+  border-radius: 9999px;
+  margin-bottom: 16px;
+  box-sizing: border-box;
+}
+
+.note-approach-title {
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: clamp(2.1rem, 3.4vw, 2.9rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-primary-dark);
+  letter-spacing: -0.025em;
+  margin: 0 0 20px;
+}
+
+.note-approach-title-emphasis {
+  display: block;
+  font-family: 'Lora', Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-weight: 500;
+  color: var(--color-secondary);
+  font-size: 0.95em;
+  margin-top: 4px;
+}
+
+.note-approach-accent-line {
+  width: 56px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-secondary), rgba(192, 113, 48, 0.2));
+  border-radius: 3px;
+}
+
+/* Right Column */
+.note-approach-body-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-left: clamp(24px, 3.5vw, 48px);
+  border-left: 2px solid var(--color-border-subtle);
+}
+
+.note-approach-lead {
+  font-family: 'Lora', Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-size: clamp(1.12rem, 1.4vw, 1.3rem);
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--color-primary-dark);
+  margin: 0;
+}
+
+.note-approach-body-col p {
+  font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, sans-serif);
+  font-size: clamp(0.96rem, 1.1vw, 1.05rem);
+  line-height: 1.72;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+/* Responsive: Tablet */
+@media (max-width: 1024px) {
+  .note-approach-grid {
+    grid-template-columns: 1fr 1.2fr;
+    gap: 36px;
+  }
+  .note-approach-heading-col {
+    position: static;
+  }
+  .note-approach-body-col {
+    padding-left: 24px;
+  }
+}
+
+/* Responsive: Mobile Stack */
+@media (max-width: 768px) {
+  .note-approach-section {
+    padding: 52px 0;
+  }
+  .note-approach-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .note-approach-eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    padding: 6px 12px;
+    border-radius: 12px;
+    white-space: normal;
+    word-break: break-word;
+  }
+  .note-approach-title {
+    font-size: clamp(1.6rem, 5.5vw, 2.1rem);
+  }
+  .note-approach-body-col {
+    padding-left: 0;
+    border-left: none;
+    border-top: 2px solid var(--color-border-subtle);
+    padding-top: 24px;
+    gap: 16px;
+  }
+  .note-approach-accent-line {
+    display: none;
+  }
+}
+
 
 /* --------------------------------------------------------------------------
    Featured Media Articles in Health Magazine Section (About Us Page)
@@ -10361,6 +10761,106 @@ a.media-read-badge:hover {
   font-size: 0.85rem;
   font-weight: 600;
   color: #17332C;
+}
+
+.trust-item .text-leaf,
+.trust-item svg {
+  color: #0E6258;
+  flex-shrink: 0;
+}
+
+.condition-hero-content .condition-hero-subtitle:last-of-type {
+  margin-bottom: 24px;
+}
+
+/* Custom ADHD Parent-Friendly Hero Content */
+.condition-hero-content--adhd .condition-hero-title {
+  margin-bottom: 12px;
+}
+
+.condition-hero-content--adhd .adhd-hero-subheading {
+  font-family: var(--font-display, var(--font-serif));
+  font-size: clamp(1.12rem, 1.45vw, 1.32rem);
+  font-weight: 600;
+  line-height: 1.4;
+  color: #0E6258;
+  margin: 0 0 18px;
+}
+
+.condition-hero-content--adhd .adhd-hero-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.condition-hero-content--adhd .adhd-hero-body p {
+  font-family: var(--font-sans);
+  font-size: 0.96rem;
+  line-height: 1.68;
+  color: #2D3748;
+  margin: 0;
+}
+
+.condition-hero-content--adhd .adhd-hero-guidance {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(14, 98, 88, 0.14);
+  border-left: 3px solid #48B896;
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-bottom: 24px;
+}
+
+.condition-hero-content--adhd .adhd-hero-guidance-lead {
+  font-family: var(--font-sans);
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: #17332C;
+  margin: 0 0 12px;
+}
+
+.condition-hero-content--adhd .adhd-hero-guidance-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 20px;
+}
+
+.condition-hero-content--adhd .adhd-hero-guidance-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1.45;
+  color: #17332C;
+  min-width: 0;
+}
+
+.condition-hero-content--adhd .adhd-hero-guidance-list svg {
+  color: #0E6258;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.condition-hero-content--adhd .adhd-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+@media (max-width: 640px) {
+  .condition-hero-content--adhd .adhd-hero-guidance {
+    padding: 16px;
+  }
+  .condition-hero-content--adhd .adhd-hero-guidance-list {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
 }
 
 .condition-causes-grid {

@@ -13,8 +13,139 @@
 .about-us-page .who-for-check-icon { width: 26px; height: 26px; }
 .about-us-page .who-for-empathy-box { margin-top: 24px; padding: 18px 22px; }
 
-.about-us-page .about-expertise .who-for-cards-grid { gap: 24px; }
-.about-us-page .about-expertise .who-for-card { display: grid; grid-template-columns: 150px 1fr; gap: 18px; align-items: center; border: 1px solid var(--color-border-subtle); border-radius: 16px; padding: 16px; background: #fff; }
-.about-us-page .about-expertise .who-for-check-icon { display: none; }
-.about-expertise-image { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 10px; }
-@media (max-width: 600px) { .about-us-page .about-expertise .who-for-card { grid-template-columns: 100px 1fr; } }
+/* Two Areas of Focused Expertise Section */
+.about-us-page .about-expertise .who-for-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  max-width: 100%;
+  gap: 30px;
+  align-items: stretch;
+}
+
+.about-us-page .about-expertise .who-for-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  min-height: 230px;
+  height: 230px;
+  box-sizing: border-box;
+  padding: 20px;
+  gap: 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 20px;
+  box-shadow: 0 4px 18px -3px rgba(15, 23, 42, 0.04);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about-us-page .about-expertise .who-for-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-primary);
+  box-shadow: 0 12px 28px -4px rgba(14, 98, 88, 0.1);
+}
+
+.about-us-page .about-expertise .who-for-check-icon {
+  display: none !important;
+}
+
+.about-us-page .about-expertise .about-expertise-image {
+  width: 188px;
+  height: 188px;
+  min-width: 188px;
+  max-width: 188px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 14px;
+  flex-shrink: 0;
+  display: block;
+}
+
+.about-us-page .about-expertise .who-for-card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.about-us-page .about-expertise .subtopics-title {
+  font-family: var(--font-display, 'Outfit', sans-serif);
+  font-size: clamp(1.2rem, 1.4vw, 1.35rem);
+  font-weight: 700;
+  color: var(--color-primary-dark, #0b453e);
+  margin: 0 0 10px 0;
+  line-height: 1.3;
+}
+
+.about-us-page .about-expertise .who-for-card-content p {
+  font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, sans-serif);
+  font-size: clamp(0.92rem, 1.05vw, 0.985rem);
+  line-height: 1.55;
+  color: var(--color-text-secondary, #475569);
+  margin: 0 0 14px 0;
+}
+
+.about-us-page .about-expertise .subtopic-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-primary, #0e6258);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+.about-us-page .about-expertise .subtopic-action:hover {
+  color: var(--color-secondary, #c07130);
+}
+
+/* Tablet: Maintain 2 columns with slightly scaled proportions */
+@media (max-width: 1024px) {
+  .about-us-page .about-expertise .who-for-cards-grid {
+    gap: 20px;
+  }
+  .about-us-page .about-expertise .who-for-card {
+    height: auto;
+    min-height: 200px;
+    padding: 16px;
+    gap: 18px;
+  }
+  .about-us-page .about-expertise .about-expertise-image {
+    width: 150px;
+    height: 150px;
+    min-width: 150px;
+    max-width: 150px;
+  }
+}
+
+/* Mobile: Stack cards vertically, full width */
+@media (max-width: 768px) {
+  .about-us-page .about-expertise .who-for-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .about-us-page .about-expertise .who-for-card {
+    height: auto;
+    min-height: auto;
+    padding: 18px;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-us-page .about-expertise .who-for-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .about-us-page .about-expertise .about-expertise-image {
+    width: 100%;
+    height: 180px;
+    max-width: 100%;
+    min-width: 0;
+  }
+}

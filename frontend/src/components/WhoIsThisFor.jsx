@@ -1,5 +1,16 @@
-import { Link } from 'react-router-dom'
 import { CheckCircle2, Clock } from 'lucide-react'
+
+const AUDIENCE_POINTS = [
+  'Want to understand their digestive health and improve everyday food habits.',
+  'Need practical guidance around bloating, bowel regularity and food choices.',
+  'Want to build more balanced and varied eating patterns.',
+  'Are navigating changing nutritional needs through different life stages, including perimenopause and menopause.',
+  'Want practical nutrition guidance for children and teenagers.',
+  'Are looking to support training, competition and everyday sports nutrition.',
+  'Have tried multiple diets and want a more individualised, sustainable approach.',
+  'Feel overwhelmed by conflicting nutrition information and want clearer guidance.',
+  'Prefer familiar Indian foods and realistic meal plans over restrictive templates.'
+]
 
 export default function WhoIsThisFor() {
   return (
@@ -12,106 +23,30 @@ export default function WhoIsThisFor() {
             <span className="who-for-eyebrow">CLINICAL FIT &amp; AUDIENCE</span>
             <h2 className="who-for-title">Who Is This For?</h2>
             <p className="who-for-lead">
-              For people who want nutrition to make sense for their lives. At Pragmatic Nutrition, I work with individuals and families who:
+              My nutrition practice is suited to individuals and families looking for practical, evidence-informed food guidance.
+            </p>
+            <p className="who-for-subheading">
+              This may include people who:
             </p>
           </div>
 
           <div className="who-for-cards-grid">
-            {/* 1. Gut concerns */}
-            <div className="who-for-card">
-              <div className="who-for-check-icon" aria-hidden="true">
-                <CheckCircle2 size={20} strokeWidth={2.4} />
+            {AUDIENCE_POINTS.map((point, index) => (
+              <div key={index} className="who-for-card">
+                <div className="who-for-check-icon" aria-hidden="true">
+                  <CheckCircle2 size={20} strokeWidth={2.4} />
+                </div>
+                <div className="who-for-card-content">
+                  <p>{point}</p>
+                </div>
               </div>
-              <div className="who-for-card-content">
-                <p>
-                  Are navigating gut concerns such as{' '}
-                  <Link to="/gut-health/ibs-bloating" className="inline-topic-link">IBS</Link>,{' '}
-                  <Link to="/gut-health/ibs-bloating" className="inline-topic-link">bloating</Link>,{' '}
-                  <Link to="/gut-health/acidity-gerd" className="inline-topic-link">acidity</Link>, or{' '}
-                  <Link to="/gut-health/constipation-digestion" className="inline-topic-link">constipation</Link>.
-                </p>
-              </div>
-            </div>
-
-            {/* 2. Sports performance */}
-            <div className="who-for-card">
-              <div className="who-for-check-icon" aria-hidden="true">
-                <CheckCircle2 size={20} strokeWidth={2.4} />
-              </div>
-              <div className="who-for-card-content">
-                <p>
-                  Want practical nutrition support for{' '}
-                  <Link to="/sports-nutrition" className="inline-topic-link">sports performance</Link>, recovery, and growth.
-                </p>
-              </div>
-            </div>
-
-            {/* 3. Thyroid conditions */}
-            <div className="who-for-card">
-              <div className="who-for-check-icon" aria-hidden="true">
-                <CheckCircle2 size={20} strokeWidth={2.4} />
-              </div>
-              <div className="who-for-card-content">
-                <p>
-                  Are managing <span className="inline-highlight-text">thyroid conditions</span>.
-                </p>
-              </div>
-            </div>
-
-            {/* 4. Children and teens / ADHD */}
-            <div className="who-for-card">
-              <div className="who-for-check-icon" aria-hidden="true">
-                <CheckCircle2 size={20} strokeWidth={2.4} />
-              </div>
-              <div className="who-for-card-content">
-                <p>
-                  Want thoughtful nutrition support for children and teens, including those with{' '}
-                  <Link to="/more-care/child-teen-nutrition" className="inline-topic-link">ADHD</Link>-related challenges.
-                </p>
-              </div>
-            </div>
-
-            {/* 5. Multiple diets struggle */}
-            <div className="who-for-card">
-              <div className="who-for-check-icon" aria-hidden="true">
-                <CheckCircle2 size={20} strokeWidth={2.4} />
-              </div>
-              <div className="who-for-card-content">
-                <p>
-                  Have tried multiple diets but struggle to maintain long-term results.
-                </p>
-              </div>
-            </div>
-
-            {/* 6. Overwhelmed by conflicting advice */}
-            <div className="who-for-card">
-              <div className="who-for-check-icon" aria-hidden="true">
-                <CheckCircle2 size={20} strokeWidth={2.4} />
-              </div>
-              <div className="who-for-card-content">
-                <p>
-                  Feel overwhelmed by conflicting nutrition advice and want clarity grounded in evidence.
-                </p>
-              </div>
-            </div>
-
-            {/* 7. Enjoy familiar Indian foods */}
-            <div className="who-for-card card-full-span">
-              <div className="who-for-check-icon" aria-hidden="true">
-                <CheckCircle2 size={20} strokeWidth={2.4} />
-              </div>
-              <div className="who-for-card-content">
-                <p>
-                  Want to enjoy familiar Indian foods without rigid, unrealistic meal plans.
-                </p>
-              </div>
-            </div>
+            ))}
           </div>
 
-          {/* Empathy Reflection Box */}
-          <div className="who-for-empathy-box">
-            <p className="empathy-quote-text">
-              Many clients come to me after doing everything they believe is right, yet still feeling stuck. My role is to help them make sense of their individual needs and find a practical way forward.
+          {/* Subtle Closing Information Box */}
+          <div className="who-for-closing-box">
+            <p className="who-for-closing-note">
+              Recommendations are tailored to the individual's circumstances and remain within the scope of the nutrition services offered.
             </p>
           </div>
         </div>
@@ -128,35 +63,51 @@ export default function WhoIsThisFor() {
           <div className="working-card-editorial">
             <div className="working-highlight-pill">
               <Clock size={15} className="pill-clock-icon" aria-hidden="true" />
-              <span>45-MINUTE DEEP DIVE &bull; NOT A QUICK INTAKE FORM</span>
+              <span>A 45-Minute Individual Consultation</span>
             </div>
 
             <p className="working-lead-paragraph">
-              Every client starts with a 45 minute session, not a quick intake form. We go deep into your history: when things started, what you've already tried, what's worked and what hasn't, and where you are with your symptoms today. Because health isn't just about diet, we also talk through stress, sleep, hormone function, and gut-brain signaling &mdash; the full picture, before we even get to what's on your plate. Diet recommendations come after I actually understand you, not before.
+              The first consultation is an opportunity to understand your circumstances in detail rather than rushing into a standard meal plan.
             </p>
 
             <div className="working-pillars-row" aria-label="Consultation Milestones">
               <div className="working-pillar-item">
                 <div className="pillar-num">01</div>
                 <div className="pillar-content">
-                  <strong className="pillar-title">Deep Symptom History</strong>
-                  <span className="pillar-desc">When symptoms began, previous interventions, and current baseline.</span>
+                  <strong className="pillar-title">Understanding Your History</strong>
+                  <span className="pillar-desc">We discuss your food habits, nutritional concerns, previous dietary changes, preferences and what you hope to achieve.</span>
                 </div>
               </div>
 
               <div className="working-pillar-item">
                 <div className="pillar-num">02</div>
                 <div className="pillar-content">
-                  <strong className="pillar-title">Holistic Biological Picture</strong>
-                  <span className="pillar-desc">Stress markers, sleep patterns, hormone function &amp; gut-brain signaling.</span>
+                  <strong className="pillar-title">Looking at the Bigger Picture</strong>
+                  <span className="pillar-desc">Where relevant, we consider sleep, stress, activity levels, digestive patterns, work and family routines, and other factors that influence everyday nutrition.</span>
                 </div>
               </div>
 
               <div className="working-pillar-item">
                 <div className="pillar-num">03</div>
                 <div className="pillar-content">
-                  <strong className="pillar-title">Understanding Before Advice</strong>
-                  <span className="pillar-desc">Targeted, food-first recommendations tailored only after truly understanding you.</span>
+                  <strong className="pillar-title">Making Sense of Your Nutritional Needs</strong>
+                  <span className="pillar-desc">I evaluate the information shared and identify the dietary areas that may benefit from attention. Recommendations are based on the available evidence and kept relevant to your needs.</span>
+                </div>
+              </div>
+
+              <div className="working-pillar-item">
+                <div className="pillar-num">04</div>
+                <div className="pillar-content">
+                  <strong className="pillar-title">Practical Food and Lifestyle Guidance</strong>
+                  <span className="pillar-desc">We translate those recommendations into realistic food choices, meal planning and everyday habits, taking your cultural preferences, schedule and access to food into account.</span>
+                </div>
+              </div>
+
+              <div className="working-pillar-item">
+                <div className="pillar-num">05</div>
+                <div className="pillar-content">
+                  <strong className="pillar-title">Review and Refinement</strong>
+                  <span className="pillar-desc">Nutrition is not always a straight line. Feedback and progress help determine whether recommendations need to be adjusted. The aim is to build understanding and consistency rather than dependence on a fixed plan.</span>
                 </div>
               </div>
             </div>

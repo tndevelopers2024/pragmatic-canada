@@ -144,61 +144,104 @@ export default function PageHero({
         </nav>
 
         <div className="condition-hero-grid">
-          <div className="condition-hero-content">
-            <div className="condition-badge-wrap">
-              <span className="condition-badge-dot" aria-hidden="true" />
-              <span className="condition-badge-text">{resolvedBadge}</span>
-            </div>
-
-            <h1 className="condition-hero-title">{resolvedTitle}</h1>
-            {resolvedSubtitle && (
-              <p className="condition-hero-subtitle">{resolvedSubtitle}</p>
-            )}
-
-            <div className="condition-hero-actions">
-              {resolvedPrimary.to ? (
-                <Link to={resolvedPrimary.to} className="clinical-btn-primary">
-                  <span>{resolvedPrimary.label}</span>
-                  <ArrowRight size={18} strokeWidth={2.5} className="btn-arrow-icon" />
-                </Link>
-              ) : resolvedPrimary.href ? (
-                <a href={resolvedPrimary.href} className="clinical-btn-primary">
-                  <span>{resolvedPrimary.label}</span>
-                  <ArrowRight size={18} strokeWidth={2.5} className="btn-arrow-icon" />
-                </a>
-              ) : (
-                <button
-                  type="button"
-                  className="clinical-btn-primary"
-                  onClick={openBook}
-                >
-                  <span>{resolvedPrimary.label}</span>
-                  <ArrowRight size={18} strokeWidth={2.5} className="btn-arrow-icon" />
-                </button>
-              )}
-
-              <Link to={resolvedSecondary.to} className="gut-hero-secondary-btn">
-                <span>{resolvedSecondary.label}</span>
-                <SecondaryIcon size={16} strokeWidth={2} />
-              </Link>
-
-              <a
-                href={emailLink(resolvedEmailMessage)}
-                className="gut-hero-wa-btn"
-              >
-                <Mail size={18} aria-hidden="true" />
-                <span>{emailLabel}</span>
-              </a>
-            </div>
-
-            <div className="condition-trust-strip">
-              {resolvedTrustItems.map((item) => (
-                <div className="trust-item" key={item}>
-                  <CheckCircle2 size={16} className="text-leaf" />
-                  <span>{item}</span>
+          <div className={`condition-hero-content${config?.customHero ? ' condition-hero-content--adhd' : ''}`}>
+            {config?.customHero ? (
+              <>
+                <div className="condition-badge-wrap">
+                  <span className="condition-badge-dot" aria-hidden="true" />
+                  <span className="condition-badge-text">{config.customHero.badge}</span>
                 </div>
-              ))}
-            </div>
+                <h1 className="condition-hero-title">{config.customHero.heading}</h1>
+                <h2 className="adhd-hero-subheading">{config.customHero.subheading}</h2>
+                <div className="adhd-hero-body">
+                  {config.customHero.paragraphs.map((paragraph, idx) => (
+                    <p key={idx}>{paragraph}</p>
+                  ))}
+                </div>
+                <div className="adhd-hero-guidance">
+                  <p className="adhd-hero-guidance-lead">{config.customHero.guidanceLead}</p>
+                  <ul className="adhd-hero-guidance-list">
+                    {config.customHero.guidanceItems.map((item) => (
+                      <li key={item}>
+                        <CheckCircle2 size={17} strokeWidth={2} aria-hidden="true" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="adhd-hero-actions">
+                  <Link to={config.customHero.cta.to} className="clinical-btn-primary">
+                    <span>{config.customHero.cta.label}</span>
+                    <ArrowRight size={18} strokeWidth={2.5} className="btn-arrow-icon" aria-hidden="true" />
+                  </Link>
+                </div>
+              </>
+            ) : (
+              <>
+                <div className="condition-badge-wrap">
+                  <span className="condition-badge-dot" aria-hidden="true" />
+                  <span className="condition-badge-text">{resolvedBadge}</span>
+                </div>
+
+                <h1 className="condition-hero-title">{resolvedTitle}</h1>
+                {Array.isArray(resolvedSubtitle) ? (
+                  resolvedSubtitle.map((paragraph, idx) => (
+                    <p key={idx} className="condition-hero-subtitle">
+                      {paragraph}
+                    </p>
+                  ))
+                ) : (
+                  resolvedSubtitle && (
+                    <p className="condition-hero-subtitle">{resolvedSubtitle}</p>
+                  )
+                )}
+
+                <div className="condition-hero-actions">
+                  {resolvedPrimary.to ? (
+                    <Link to={resolvedPrimary.to} className="clinical-btn-primary">
+                      <span>{resolvedPrimary.label}</span>
+                      <ArrowRight size={18} strokeWidth={2.5} className="btn-arrow-icon" />
+                    </Link>
+                  ) : resolvedPrimary.href ? (
+                    <a href={resolvedPrimary.href} className="clinical-btn-primary">
+                      <span>{resolvedPrimary.label}</span>
+                      <ArrowRight size={18} strokeWidth={2.5} className="btn-arrow-icon" />
+                    </a>
+                  ) : (
+                    <button
+                      type="button"
+                      className="clinical-btn-primary"
+                      onClick={openBook}
+                    >
+                      <span>{resolvedPrimary.label}</span>
+                      <ArrowRight size={18} strokeWidth={2.5} className="btn-arrow-icon" />
+                    </button>
+                  )}
+
+                  <Link to={resolvedSecondary.to} className="gut-hero-secondary-btn">
+                    <span>{resolvedSecondary.label}</span>
+                    <SecondaryIcon size={16} strokeWidth={2} />
+                  </Link>
+
+                  <a
+                    href={emailLink(resolvedEmailMessage)}
+                    className="gut-hero-wa-btn"
+                  >
+                    <Mail size={18} aria-hidden="true" />
+                    <span>{emailLabel}</span>
+                  </a>
+                </div>
+
+                <div className="condition-trust-strip">
+                  {resolvedTrustItems.map((item) => (
+                    <div className="trust-item" key={item}>
+                      <CheckCircle2 size={16} className="text-leaf" />
+                      <span>{item}</span>
+                    </div>
+                  ))}
+                </div>
+              </>
+            )}
           </div>
 
           <div className="condition-hero-visual">

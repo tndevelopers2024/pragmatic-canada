@@ -4,8 +4,10 @@ import MeetMeenu from '../components/MeetMeenu'
 import ProfessionalCredentials from '../components/ProfessionalCredentials'
 import PersonalPhilosophy from '../components/PersonalPhilosophy'
 import ThoughtfulNutrition from '../components/ThoughtfulNutrition'
+import NoteOnApproach from '../components/NoteOnApproach'
 import WhoIsThisFor from '../components/WhoIsThisFor'
 import ThinkingBehindPractice from '../components/ThinkingBehindPractice'
+import PersonBehindChoices from '../components/PersonBehindChoices'
 import InternationalPublications from '../components/InternationalPublications'
 import FeaturedMediaArticles from '../components/FeaturedMediaArticles'
 import Champions from '../components/Champions'
@@ -142,11 +144,17 @@ export default function AboutPage() {
       {/* Thoughtful Nutrition Starts with Understanding You */}
       <ThoughtfulNutrition />
 
+      {/* Understanding the Person Behind the Food Choices */}
+      <PersonBehindChoices />
+
       {/* Who Is This For & What Working With Me Looks Like */}
       <WhoIsThisFor />
 
       {/* Thinking Behind the Practice */}
       <ThinkingBehindPractice />
+
+      {/* A Note on My Approach */}
+      <NoteOnApproach />
 
       {/* UK and International Health Publications */}
       <InternationalPublications />

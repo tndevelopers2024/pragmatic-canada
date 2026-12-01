@@ -926,23 +926,51 @@
     "faqs": [
       {
         "number": "01",
-        "question": "Can Nutrition Really Help kids with ADHD?",
+        "question": "Can nutrition treat ADHD?",
         "paragraphs": [
-          "Nutrition does not treat ADHD, but it can support brain health, behaviour regulation, appetite, and overall wellbeing."
+          "No. Nutrition is not a treatment or cure for ADHD. A balanced and varied diet supports general health, but it should not replace evidence-based ADHD care."
         ]
       },
       {
         "number": "02",
-        "question": "Are food colors and additives linked to hyperactivity?",
+        "question": "Does sugar cause ADHD or hyperactivity?",
         "paragraphs": [
-          "Certain artificial colours and additives have been associated with behavioural changes in some children. Nutrition guidance focuses on reducing unnecessary exposure."
+          "ADHD is a neurodevelopmental condition and is not caused by eating sugar. Children's responses to foods and eating occasions can vary, but sugar should not be presented as the cause of ADHD."
         ]
       },
       {
         "number": "03",
-        "question": "Is this suitable for teens?",
+        "question": "Should children with ADHD avoid food colours?",
         "paragraphs": [
-          "Yes. Nutrition strategies are adapted for adolescents, school demands, and social eating."
+          "Research has examined possible behavioural effects of certain artificial food colours in some children. This does not mean all children with ADHD need to avoid food colours or follow a restrictive diet."
+        ]
+      },
+      {
+        "number": "04",
+        "question": "Can omega-3 supplements help children with ADHD?",
+        "paragraphs": [
+          "Omega-3 supplements have been studied, but the evidence does not establish them as an ADHD treatment. Parents should discuss supplement use with their child's healthcare professional."
+        ]
+      },
+      {
+        "number": "05",
+        "question": "What if my child with ADHD is a very selective eater?",
+        "paragraphs": [
+          "Start by observing food preferences, accepted textures and everyday eating routines. Offer familiar foods alongside gradual opportunities to explore other foods without pressure. Persistent or severe food restriction, nutritional concerns or growth concerns should be assessed by an appropriately qualified healthcare professional."
+        ]
+      },
+      {
+        "number": "06",
+        "question": "What if ADHD medication affects my child's appetite?",
+        "paragraphs": [
+          "Some ADHD medications can affect appetite. Do not change medication or its timing independently. Discuss persistent appetite changes, weight concerns or difficulties maintaining adequate food intake with the prescribing professional."
+        ]
+      },
+      {
+        "number": "07",
+        "question": "Can I book an ADHD-specific nutrition consultation?",
+        "paragraphs": [
+          "Pragmatic Nutrition does not offer ADHD diagnosis, treatment or condition-specific dietary management in British Columbia. Families looking for general food education and practical meal-planning guidance can explore our Child & Teen Nutrition service."
         ]
       }
     ],

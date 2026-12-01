@@ -1,32 +1,675 @@
-.rp-rating { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 16px; margin: -8px 0 32px; }
-.rp-rating > strong { font-family: var(--font-display); font-size: 2rem; line-height: 1; color: var(--color-primary); }
-.rp-rating > span:last-child { font-size: .85rem; }
-.rp-stars { display: inline-flex; align-items: center; gap: 3px; color: var(--color-primary); flex-shrink: 0; }
-.rp-filters { display: flex; flex-wrap: wrap; gap: 10px; padding: 24px 0; margin-bottom: 24px; border-block: 1px solid var(--cn-border); }
-.rp-filters > button { display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border: 1px solid var(--cn-border); background: #fff; border-radius: 999px; color: var(--color-text-secondary); font: inherit; font-size: .85rem; cursor: pointer; }
-.rp-filters > button[aria-pressed="true"] { color: #fff; background: var(--color-primary); border-color: var(--color-primary); }
-.rp-filters > button > span { opacity: .7; font-size: .75rem; }
-.rp-filters > button:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 3px; }
-.rp-stories { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-.rp-story { display: flex; flex-direction: column; padding: 30px; }
-.rp-story-featured { grid-column: 1 / -1; background: #EDF5F1; }
-.rp-story-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 22px; }
-.rp-story > blockquote { margin: 0 0 26px; flex: 1; }
-.rp-story-featured > blockquote { max-width: 100ch; }
-.rp-story > footer { display: flex; align-items: center; gap: 14px; padding-top: 20px; border-top: 1px solid var(--cn-border); }
-.rp-story > footer h3 { font-size: 1rem; margin: 0 0 3px; }
-.rp-story > footer p { font-size: .8rem; margin: 0; }
-.rp-page .rp-disclaimer { font-size: .8rem; margin: 24px 0 0; color: var(--color-text-muted); }
-.rp-athletes { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 20px; }
-.rp-athlete { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
-.rp-athlete-photo { aspect-ratio: 3 / 4; background: #E8EFEB; }
-.rp-athlete-photo > img { display: block; width: 100%; height: 100%; object-fit: contain; }
-.rp-athlete-copy { padding: 22px; }
-.rp-athlete-copy > h3 { font-size: 1.1rem; margin: 16px 0; overflow-wrap: anywhere; }
-.rp-athlete-copy > p { font-size: .85rem; line-height: 1.7; margin-bottom: 12px; }
-@media (max-width: 1000px) { .rp-athletes { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 700px) { .rp-stories { grid-template-columns: 1fr; } .rp-story-featured { grid-column: auto; } .rp-story { padding: 24px; } .rp-rating { justify-content: flex-start; } }
-@media (max-width: 480px) { .rp-athletes { grid-template-columns: 1fr; } .rp-athlete-photo { aspect-ratio: auto; } .rp-athlete-photo > img { height: auto; } }
+/* --------------------------------------------------------------------------
+   Client Experiences & Testimonials Section (Results Page)
+   -------------------------------------------------------------------------- */
 
-.rp-all-stories > .rp-story:last-child { grid-column: 1 / -1; }
-.rp-single-story { grid-template-columns: 1fr; max-width: 1000px; margin-inline: auto; }
+.rp-page #client-testimonials .cn-section-heading,
+.rp-page #nutrition-services .cn-section-heading,
+.rp-page #about-meenu .cn-section-heading {
+  margin: 0 auto 36px;
+  text-align: center;
+}
+
+.rp-page #client-testimonials .cn-section-heading h2,
+.rp-page #nutrition-services .cn-section-heading h2,
+.rp-page #about-meenu .cn-section-heading h2 {
+  font-size: clamp(1.4rem, 1.1rem + 1.2vw, 2.25rem);
+  text-align: center;
+  line-height: 1.25;
+  width: 100%;
+  max-width: 100%;
+  white-space: normal;
+  text-wrap: wrap !important;
+}
+
+.rp-page #client-testimonials .cn-eyebrow,
+.rp-page #nutrition-services .cn-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 18px;
+  border-radius: 9999px;
+  background: rgba(72, 184, 150, 0.12);
+  color: #0E6258;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 1px solid rgba(72, 184, 150, 0.28);
+  margin: 0 auto 16px;
+  box-shadow: 0 2px 8px rgba(14, 98, 88, 0.04);
+}
+
+@media (max-width: 860px) {
+  .rp-page #client-testimonials .cn-section-heading,
+  .rp-page #nutrition-services .cn-section-heading,
+  .rp-page #about-meenu .cn-section-heading {
+    text-align: center;
+    margin-bottom: 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .rp-page #client-testimonials .cn-section-heading h2,
+  .rp-page #nutrition-services .cn-section-heading h2,
+  .rp-page #about-meenu .cn-section-heading h2 {
+    font-size: clamp(1.2rem, 5.5vw, 1.45rem);
+    line-height: 1.3;
+    padding: 0 8px;
+    box-sizing: border-box;
+  }
+  .rp-page #client-testimonials .cn-eyebrow,
+  .rp-page #nutrition-services .cn-eyebrow {
+    font-size: 0.72rem;
+    padding: 5px 14px;
+    letter-spacing: 0.03em;
+  }
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 16px;
+}
+
+.testimonial-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(14, 98, 88, 0.12);
+  border-radius: 20px;
+  padding: clamp(24px, 2.5vw, 32px);
+  box-shadow: 0 4px 20px rgba(14, 98, 88, 0.04);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  box-sizing: border-box;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 32px rgba(14, 98, 88, 0.09);
+  border-color: rgba(72, 184, 150, 0.4);
+}
+
+.testimonial-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.testimonial-category {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 14px;
+  border-radius: 9999px;
+  background: rgba(72, 184, 150, 0.12);
+  color: #0E6258;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  border: 1px solid rgba(72, 184, 150, 0.28);
+}
+
+.testimonial-quote-icon {
+  color: #48B896;
+  opacity: 0.85;
+  flex-shrink: 0;
+}
+
+.testimonial-quote {
+  margin: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.testimonial-quote p {
+  font-family: var(--font-body);
+  font-size: 0.98rem;
+  line-height: 1.68;
+  color: #2D3748;
+  margin: 0;
+}
+
+.testimonial-editorial-note {
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: #6B7280;
+  font-style: italic;
+  margin: 14px 0 0 0;
+  padding: 8px 12px;
+  background: rgba(14, 98, 88, 0.03);
+  border-left: 2px solid #48B896;
+  border-radius: 4px;
+}
+
+.testimonial-divider {
+  width: 100%;
+  border-top: 1px solid rgba(14, 98, 88, 0.09);
+  margin: 22px 0 18px 0;
+}
+
+.testimonial-footer {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.testimonial-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.testimonial-client-name {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #17332C;
+  margin: 0;
+}
+
+.testimonial-client-org {
+  font-size: 0.82rem;
+  color: #4A635D;
+  margin: 0;
+  font-weight: 500;
+}
+
+.testimonial-review-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #0E6258;
+  text-decoration: none;
+  margin-top: 4px;
+  transition: color 0.18s ease;
+}
+
+.testimonial-review-link:hover {
+  color: #48B896;
+  text-decoration: underline;
+}
+
+.testimonial-disclaimer {
+  font-size: 0.84rem;
+  line-height: 1.6;
+  color: #6B7280;
+  text-align: left;
+  width: 100%;
+  max-width: none;
+  margin: clamp(42px, 4.2vw, 56px) 0 0;
+  white-space: nowrap;
+}
+
+@media (max-width: 860px) {
+  .testimonial-disclaimer {
+    white-space: normal;
+    text-align: left;
+    margin-top: 32px;
+    font-size: 0.8rem;
+    line-height: 1.55;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Athlete Cards Layout (Preserved)
+   -------------------------------------------------------------------------- */
+.rp-athletes {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.rp-athlete {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.rp-athlete-photo {
+  aspect-ratio: 3 / 4;
+  background: #E8EFEB;
+}
+
+.rp-athlete-photo > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.rp-athlete-copy {
+  padding: 22px;
+}
+
+.rp-athlete-copy > h3 {
+  font-size: 1.1rem;
+  margin: 16px 0;
+  overflow-wrap: anywhere;
+}
+
+.rp-athlete-copy > p {
+  font-size: 0.85rem;
+  line-height: 1.65;
+  margin-bottom: 8px;
+  color: #374151;
+}
+
+.rp-athlete-copy > p:last-child {
+  margin-bottom: 0;
+}
+
+.rp-athletes-disclaimer {
+  font-family: 'Lora', Georgia, 'Times New Roman', serif;
+  font-size: clamp(0.95rem, 1.05vw, 1.12rem);
+  font-weight: 600;
+  line-height: 1.8;
+  color: #0E6258;
+  border-left: 3px solid #C07130;
+  padding-left: 14px;
+  margin: clamp(52px, 5.5vw, 72px) 0 0;
+  text-align: left;
+  width: 100%;
+  max-width: none;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1180px) {
+  .rp-athletes-disclaimer {
+    white-space: normal;
+    font-size: clamp(0.98rem, 1.2vw, 1.08rem);
+    margin-top: 24px;
+  }
+}
+
+/* Responsive Rules */
+@media (max-width: 1000px) {
+  .rp-athletes {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .testimonials-grid {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .testimonial-card {
+    padding: 24px 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .rp-athletes {
+    grid-template-columns: 1fr;
+  }
+  .rp-athlete-photo {
+    aspect-ratio: auto;
+  }
+  .rp-athlete-photo > img {
+    height: auto;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Nutrition Support Across Different Needs Section (Results Page)
+   -------------------------------------------------------------------------- */
+.rp-services-chapter {
+  position: relative;
+}
+
+.rp-page #nutrition-services .cn-section-lead {
+  text-align: center;
+  font-size: clamp(1rem, 0.95rem + 0.3vw, 1.12rem);
+  line-height: 1.6;
+  color: #4A635D;
+  max-width: 680px;
+  margin: -16px auto 36px;
+}
+
+.rp-services-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.rp-service-card {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(24px, 2.4vw, 32px);
+  border-radius: 20px;
+  background-color: var(--color-primary-soft);
+  border: 1px solid var(--color-border-subtle);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, box-shadow 0.25s, border-color 0.25s, background-color 0.2s;
+  box-sizing: border-box;
+}
+
+.rp-service-card:nth-child(n+4) {
+  grid-column: span 3;
+}
+
+.rp-service-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary);
+  background-color: var(--color-surface);
+}
+
+.rp-service-card .cn-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.rp-service-card .cn-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-subtle);
+  color: var(--color-primary);
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  margin-bottom: 0;
+  box-shadow: 0 1px 3px rgba(14, 98, 88, 0.04);
+}
+
+.rp-service-card .cn-icon svg {
+  color: var(--color-primary);
+  stroke: var(--color-primary);
+  display: block;
+}
+
+.rp-service-card .cn-number {
+  color: var(--color-primary);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.rp-service-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-text-main);
+  margin: 0 0 12px 0;
+  line-height: 1.35;
+}
+
+.rp-service-card p {
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--color-text-secondary);
+  margin: 0;
+  flex: 1;
+}
+
+.rp-services-closing {
+  font-family: 'Lora', Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.04rem, 1.25vw, 1.16rem);
+  font-weight: 600;
+  line-height: 1.8;
+  color: #0E6258;
+  border-left: 3px solid #C07130;
+  padding-left: 14px;
+  margin: clamp(36px, 4vw, 48px) 0 0;
+  text-align: left;
+  max-width: 980px;
+}
+
+@media (max-width: 992px) {
+  .rp-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .rp-service-card,
+  .rp-service-card:nth-child(n+4) {
+    grid-column: span 1;
+  }
+  .rp-service-card:last-child {
+    grid-column: 1 / -1;
+    max-width: 540px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .rp-page #nutrition-services .cn-section-lead {
+    margin: -8px auto 24px;
+    font-size: 0.92rem;
+    padding: 0 10px;
+  }
+  .rp-services-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .rp-service-card,
+  .rp-service-card:nth-child(n+4),
+  .rp-service-card:last-child {
+    grid-column: auto;
+    max-width: none;
+    margin: 0;
+    padding: 22px 20px;
+  }
+  .rp-services-closing {
+    font-size: 0.98rem;
+    line-height: 1.65;
+    margin-top: 28px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   About Meenu Balaji Section (Results Page)
+   -------------------------------------------------------------------------- */
+.rp-about-meenu-section {
+  position: relative;
+}
+
+.rp-expert {
+  display: grid;
+  grid-template-columns: minmax(0, 380px) minmax(0, 1fr);
+  gap: clamp(36px, 5vw, 68px);
+  align-items: center;
+  margin-top: 16px;
+}
+
+.rp-expert > img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
+  box-shadow: 0 12px 36px rgba(14, 98, 88, 0.08);
+  border: 1px solid rgba(14, 98, 88, 0.1);
+}
+
+.rp-expert-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.rp-expert-body > p {
+  font-family: var(--font-body);
+  font-size: 1.02rem;
+  line-height: 1.78;
+  color: #2D3748;
+  margin: 0 0 16px 0;
+}
+
+.rp-expert-body .rp-expert-qualifications-intro {
+  font-weight: 600;
+  color: #17332C;
+  margin: 6px 0 14px 0;
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+.rp-expert-checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.rp-expert-checklist > li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-family: var(--font-body);
+  font-size: 0.98rem;
+  line-height: 1.55;
+  color: #17332C;
+}
+
+.rp-expert-checklist svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--color-primary);
+}
+
+.rp-expert-body .rp-expert-closing {
+  font-family: var(--font-body);
+  font-size: 1.02rem;
+  line-height: 1.78;
+  color: #2D3748;
+  margin: 6px 0 0 0;
+}
+
+@media (max-width: 900px) {
+  .rp-expert {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .rp-expert > img {
+    max-width: 360px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .rp-expert > img {
+    max-width: 290px;
+    border-radius: 16px;
+  }
+  .rp-expert-body > p,
+  .rp-expert-body .rp-expert-qualifications-intro,
+  .rp-expert-body .rp-expert-closing {
+    font-size: 0.94rem;
+    line-height: 1.68;
+  }
+  .rp-expert-checklist > li {
+    font-size: 0.92rem;
+    gap: 10px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Results Page Disclaimer Section (matching .about-practice-notes)
+   -------------------------------------------------------------------------- */
+.rp-disclaimer-section.section {
+  background-color: var(--color-surface, #FFFFFF);
+  padding: clamp(40px, 5vw, 64px) 0 clamp(48px, 6vw, 80px) 0;
+}
+
+.rp-disclaimer-section .working-card-editorial {
+  padding: clamp(24px, 3vw, 40px);
+}
+
+.rp-disclaimer-section .working-title {
+  font-size: clamp(1.6rem, 2vw, 2.1rem);
+  margin-bottom: 16px;
+}
+
+.rp-disclaimer-section .working-lead-paragraph {
+  font-family: inherit;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #1e293b;
+  margin: 0 0 16px 0;
+}
+
+.rp-disclaimer-section .working-lead-paragraph:last-child {
+  margin-bottom: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Start Your Nutrition Journey CTA Section (Results Page)
+   -------------------------------------------------------------------------- */
+.rp-journey-section .transform-health-eyebrow {
+  display: none !important;
+}
+
+.cn-page .rp-journey-section .transform-health-heading,
+.rp-journey-section .transform-health-heading {
+  font-family: 'Lora', Georgia, 'Times New Roman', serif;
+  color: #FFFFFF !important;
+}
+
+/* --------------------------------------------------------------------------
+   Results Page Disclaimer Section (matching .about-practice-notes)
+   -------------------------------------------------------------------------- */
+.rp-disclaimer-section.section {
+  background-color: var(--color-surface, #FFFFFF);
+  padding: clamp(40px, 5vw, 64px) 0 clamp(48px, 6vw, 80px) 0;
+}
+
+.rp-disclaimer-section .working-card-editorial {
+  padding: clamp(24px, 3vw, 40px);
+}
+
+.rp-disclaimer-section .working-title {
+  font-size: clamp(1.6rem, 2vw, 2.1rem);
+  margin-bottom: 16px;
+}
+
+.rp-disclaimer-section .working-lead-paragraph {
+  font-family: inherit;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #1e293b;
+  margin: 0 0 16px 0;
+}
+
+.rp-disclaimer-section .working-lead-paragraph:last-child {
+  margin-bottom: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Start Your Nutrition Journey CTA Section (Results Page)
+   -------------------------------------------------------------------------- */
+.rp-journey-section .transform-health-eyebrow {
+  display: none !important;
+}
+
+.cn-page .rp-journey-section .transform-health-heading,
+.rp-journey-section .transform-health-heading {
+  font-family: 'Lora', Georgia, 'Times New Roman', serif;
+  color: #FFFFFF !important;
+}

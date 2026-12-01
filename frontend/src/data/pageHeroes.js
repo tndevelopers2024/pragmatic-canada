@@ -31,17 +31,18 @@ export const PAGE_HEROES = {
 
   '/results': {
     breadcrumb: 'CLIENT & ATHLETE RESULTS',
-    badge: 'DOCUMENTED CLIENT & ATHLETE OUTCOMES',
-    title: 'Real Results: Clinical Gut Recovery, Metabolic Health & Podium Performance',
-    subtitle:
-      'From resolving chronic acidity and lowering HbA1c to national swimming records and international jiu-jitsu medals. Explore documented progress from clients across India and abroad.',
+    badge: 'DOCUMENTED CLIENT EXPERIENCES & SPORTING ACHIEVEMENTS',
+    title: 'Real Experiences. Individual Progress. Sporting Achievements.',
+    subtitle: [
+      "At Pragmatic Nutrition, we work with individuals and athletes across different nutrition needs and life stages. From gut health and women's nutrition to sustainable weight management, child and family nutrition, and sports performance, our approach focuses on practical, individualised food guidance.",
+      'Explore client experiences and the sporting achievements of athletes associated with Pragmatic Nutrition.'
+    ],
     primaryCta: { label: 'Book Free Discovery Call', action: 'book' },
     secondaryCta: { label: 'Explore Nutrition Plans', to: '/programs-pricing', icon: 'ClipboardList' },
     emailMessage: 'Hi Meenu, I saw your client results and would like to discuss my health goals.',
     trustItems: [
-      '4,500+ Clients Guided Globally',
-      '5.0 Client Satisfaction Rating',
-      'National & International Medalists'
+      '4,500+ Clients Guided',
+      '14+ Years of Nutrition Practice'
     ],
     image: '/images/heroes/stock/client-results.jpg',
     imageAlt: 'Endurance runner training outdoors in morning daylight',
@@ -286,18 +287,28 @@ export const PAGE_HEROES = {
   '/more-care/adhd-nutrition': {
     parent: { label: 'More Care', to: '/more-care' },
     breadcrumb: 'ADHD NUTRITION FOR CHILDREN',
-    badge: 'NEURODIVERSITY, GUT-BRAIN & FOCUS PROTOCOL',
-    title: 'ADHD Nutrition for Children: Steady Focus, Mood & Sensory-Safe Meals',
-    subtitle:
-      'Supporting attention, neurotransmitter synthesis, gut-brain balance, and medication-related appetite dips through calm, sensory-respectful Indian meals built around school routines.',
-    primaryCta: { label: 'Book Parent Discovery Call', action: 'book' },
-    secondaryCta: { label: 'View Child & Teen Nutrition', to: '/more-care/child-teen-nutrition', icon: 'Utensils' },
-    emailMessage: 'Hi Meenu, I am looking for personalised ADHD nutrition support for my child.',
-    trustItems: [
-      'Sensory-Friendly Food Progression',
-      'Iron, Zinc, Omega-3 & Gut-Brain Care',
-      'Appetite & School-Day Pacing'
-    ],
+    customHero: {
+      badge: 'NEURODIVERSITY, GUT-BRAIN & FOCUS PROTOCOL',
+      heading: 'ADHD and Nutrition: What Parents Should Know',
+      subheading: 'Understanding Food, Appetite and Mealtime Routines in Children with ADHD',
+      paragraphs: [
+        'Children with ADHD may have different eating routines and food preferences. Some have inconsistent appetites, forget meals, prefer a limited range of foods or find mealtimes difficult to navigate alongside school and other daily demands.',
+        'Nutrition is not a treatment for ADHD, and no single diet has been established as a way to manage or resolve the condition. However, parents can benefit from reliable information about everyday food choices, nutritional adequacy and practical family mealtime routines.',
+        "At Pragmatic Nutrition, we believe that food should be approached with flexibility, patience and respect for each child's preferences."
+      ],
+      guidanceLead: 'Explore practical guidance on:',
+      guidanceItems: [
+        'Food variety and selective eating',
+        'Regular meals and snack routines',
+        'Balanced everyday food choices',
+        'Sensory preferences around food',
+        'Making family mealtimes less stressful'
+      ],
+      cta: {
+        label: 'Explore Child & Teen Nutrition',
+        to: '/more-care/child-teen-nutrition'
+      }
+    },
     image: '/images/heroes/stock/adhd-nutrition.jpg',
     imageAlt: 'Whole walnuts rich in omega-3 fatty acids for cognitive and brain nutrition',
     imageCaption: 'Omega-3, Micronutrient & Gut-Brain Care'
@@ -346,21 +357,24 @@ export const PAGE_HEROES = {
   '/more-care/weight-loss': {
     parent: { label: 'More Care', to: '/more-care' },
     breadcrumb: 'SUSTAINABLE WEIGHT MANAGEMENT',
-    badge: 'METABOLIC FAT LOSS & HABIT ARCHITECTURE',
-    title: 'Sustainable Weight Loss: Lose Fat Without Rebound or Extreme Restriction',
-    subtitle:
-      'Crash diets strip muscle, slow thyroid metabolism, and guarantee weight regain. Build satiety-led meals that work through busy workdays, dining out, travel, and family cooking.',
-    primaryCta: { label: 'Book Free Discovery Call', action: 'book' },
-    secondaryCta: { label: 'Compare Weight Loss Plans', to: '/programs-pricing', icon: 'ClipboardList' },
-    emailMessage: 'Hi Meenu, I want to discuss a sustainable, personalised weight loss nutrition plan.',
+    badge: 'Practical Nutrition and Everyday Habits for Long-Term Wellbeing',
+    title: 'Sustainable Weight Management: Practical Food Choices Without Extreme Dieting',
+    subtitle: [
+      'Building healthier eating habits does not have to mean restrictive diets, complicated meal plans or giving up the foods you enjoy.',
+      'At Pragmatic Nutrition, we focus on practical food choices, balanced meals and sustainable everyday routines that fit your preferences, culture, work schedule and lifestyle.',
+      'Whether you eat at home, travel frequently, work long hours or regularly dine out, nutrition guidance should be realistic enough to follow in everyday life.'
+    ],
+    primaryCta: { label: 'Book a Discovery Call', action: 'book' },
+    secondaryCta: { label: 'Compare Nutrition Plans', to: '/programs-pricing', icon: 'ClipboardList' },
+    emailMessage: 'Hi Meenu, I want to discuss sustainable weight management and practical everyday nutrition guidance.',
     trustItems: [
-      'Muscle-Preserving Metabolic Plans',
-      'Dining-Out & Work-Travel Strategies',
-      'Lasting Habits Without Starvation'
+      'Practical, Individualised Food Guidance',
+      'Everyday Meal Planning and Food Choices',
+      'Sustainable Habits Without Extreme Restriction'
     ],
     image: '/images/heroes/stock/weight-loss.jpg',
     imageAlt: 'Roasted seasonal vegetables, sesame seeds and fresh herbs in ceramic bowl',
-    imageCaption: 'Satiety-Led Metabolic Fat Loss Without Crash Diets'
+    imageCaption: 'Practical Food Choices Without Extreme Dieting'
   },
 
   '/programs-pricing': {

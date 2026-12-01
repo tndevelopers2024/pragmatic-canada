@@ -76,6 +76,13 @@ export default function MeetMeenu({ profile, variant }) {
                   Pragmatic Nutrition is built for real life: non-extreme, flexible, and focused on long-term outcomes rather than quick fixes.
                 </p>
               </>
+            ) : profile?.paragraphs ? (
+              <>
+                <p className="lead-meenu">{profile.paragraphs[0]}</p>
+                {profile.paragraphs.slice(1).map((para, idx) => (
+                  <p key={idx} className="body-meenu">{para}</p>
+                ))}
+              </>
             ) : (
               <>
                 <p className="lead-meenu">
@@ -89,60 +96,57 @@ export default function MeetMeenu({ profile, variant }) {
             )}
           </div>
 
-          <div className="meenu-award-card">
-            <div className="award-trophy" aria-hidden="true">
-              <Trophy size={24} strokeWidth={2} className="text-secondary" />
-            </div>
-            <div className="award-text">
-              <div className="award-header-row">
-                <strong>BEST NUTRITIONIST &amp; DIETITIAN AWARD 2026</strong>
-                <span className="award-badge-pill">9th Edition Realistic Awards</span>
+          {(isHome || profile?.showAwardCard) && (
+            <div className="meenu-award-card">
+              <div className="award-trophy" aria-hidden="true">
+                <Trophy size={24} strokeWidth={2} className="text-secondary" />
               </div>
-              <p>
-                {isHome
-                  ? 'Meenu Balaji was presented with the Best Nutritionist & Dietitian Award at the Realistic Awards 2026, Chennai, alongside eminent women achievers from various fields. As featured in Republic News India.'
-                  : 'Honoured at Chennai for pioneering evidence-based gut health protocols and adolescent sports nutrition frameworks.'}
-              </p>
-              <div className="award-links-row" style={{ display: 'flex', gap: '16px', flexWrap: 'wrap', marginTop: '6px' }}>
-                <a
-                  href="https://republicnewsindia.com/9th-edition-realistic-awards-2026-an-evening-celebrating-the-power-and-grace-of-womanhood/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="award-press-link"
-                >
-                  <span>Read Feature on Republic News India</span>
-                  <ArrowRight size={13} strokeWidth={2.2} />
-                </a>
-                <a
-                  href="https://www.linkedin.com/posts/meenu-balaji_returning-to-chennai-after-21-years-felt-activity-7437005391835619329-tNPK"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="award-press-link"
-                >
-                  <span>View Post on LinkedIn</span>
-                  <ArrowRight size={13} strokeWidth={2.2} />
-                </a>
+              <div className="award-text">
+                <div className="award-header-row">
+                  <strong>BEST NUTRITIONIST &amp; DIETITIAN AWARD 2026</strong>
+                  <span className="award-badge-pill">9th Edition Realistic Awards</span>
+                </div>
+                <p>
+                  {isHome
+                    ? 'Meenu Balaji was presented with the Best Nutritionist & Dietitian Award at the Realistic Awards 2026, Chennai, alongside eminent women achievers from various fields. As featured in Republic News India.'
+                    : 'Honoured at Chennai for pioneering evidence-based gut health protocols and adolescent sports nutrition frameworks.'}
+                </p>
+                <div className="award-links-row" style={{ display: 'flex', gap: '16px', flexWrap: 'wrap', marginTop: '6px' }}>
+                  <a
+                    href="https://republicnewsindia.com/9th-edition-realistic-awards-2026-an-evening-celebrating-the-power-and-grace-of-womanhood/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="award-press-link"
+                  >
+                    <span>Read Feature on Republic News India</span>
+                    <ArrowRight size={13} strokeWidth={2.2} />
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/posts/meenu-balaji_returning-to-chennai-after-21-years-felt-activity-7437005391835619329-tNPK"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="award-press-link"
+                  >
+                    <span>View Post on LinkedIn</span>
+                    <ArrowRight size={13} strokeWidth={2.2} />
+                  </a>
+                </div>
               </div>
             </div>
-          </div>
+          )}
 
           <div className="meenu-badges-grid" aria-label="Credentials and achievements">
-            <div className="credential-badge">
-              <CheckCircle2 size={15} strokeWidth={2.5} className="badge-bullet text-primary" />
-              <span>14+ Years of Professional Nutrition Practice</span>
-            </div>
-            <div className="credential-badge">
-              <CheckCircle2 size={15} strokeWidth={2.5} className="badge-bullet text-primary" />
-              <span>M.H.Sc Food Science &amp; Nutrition</span>
-            </div>
-            <div className="credential-badge">
-              <CheckCircle2 size={15} strokeWidth={2.5} className="badge-bullet text-primary" />
-              <span>ICAR JRF &amp; UGC NET JRF Qualified</span>
-            </div>
-            <div className="credential-badge">
-              <CheckCircle2 size={15} strokeWidth={2.5} className="badge-bullet text-primary" />
-              <span>Peer Reviewer, European Journal of Nutrition</span>
-            </div>
+            {(profile?.badges || [
+              '14+ Years of Professional Nutrition Practice',
+              'M.H.Sc Food Science & Nutrition',
+              'ICAR JRF & UGC NET JRF Qualified',
+              'Peer Reviewer, European Journal of Nutrition'
+            ]).map((badge, idx) => (
+              <div key={idx} className="credential-badge">
+                <CheckCircle2 size={15} strokeWidth={2.5} className="badge-bullet text-primary" />
+                <span>{badge}</span>
+              </div>
+            ))}
           </div>
 
           <div className="meenu-cta-row">
