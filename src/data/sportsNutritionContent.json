@@ -1,0 +1,621 @@
+{
+  "source": {
+    "url": "https://www.pragmaticnutritionist.com/sports-nutritionist-india",
+    "retrievedAt": "2026-10-26T09:31:10.755078+00:00",
+    "sourceLineCount": 213,
+    "interfaceDuplicateLines": [
+      71,
+      72,
+      84,
+      85,
+      88,
+      97,
+      98,
+      102,
+      111,
+      112,
+      115,
+      171,
+      174,
+      177,
+      180,
+      183,
+      186,
+      190,
+      197,
+      200,
+      205,
+      208
+    ]
+  },
+  "pricing": {
+    "title": "Sports Nutrition & Athletic Performance Programmes",
+    "intro": "Evidence-led nutrition support for training, performance, recovery and competition preparation.",
+    "programmes": [
+      {
+        "title": "Sports Performance Foundations",
+        "price": "C$375",
+        "duration": "3 months · 12 weeks",
+        "features": [
+          "40-minute initial video consultation",
+          "15-minute video review every 10 days",
+          "Individualised sports nutrition assessment",
+          "Training-related energy and dietary requirements",
+          "Carbohydrate and protein guidance",
+          "Hydration and recovery fundamentals",
+          "Personalised meal and fuelling strategy",
+          "WhatsApp support when required"
+        ]
+      },
+      {
+        "title": "Sports Performance Progress",
+        "price": "C$650",
+        "duration": "6 months · 24 weeks",
+        "features": [
+          "40-minute initial video consultation",
+          "15-minute video review every 10 days",
+          "Detailed assessment of sport, training schedule and performance goals",
+          "Training-day and rest-day nutrition planning",
+          "Pre-training, during-training and post-training fuelling",
+          "Recovery nutrition and hydration strategies",
+          "Competition preparation guidance",
+          "Ongoing dietary adjustments based on training demands",
+          "WhatsApp support when required"
+        ]
+      },
+      {
+        "title": "Advanced Sports Performance & Recovery Programme",
+        "price": "C$850",
+        "duration": "6 months · 24 weeks",
+        "features": [
+          "40-minute initial comprehensive video consultation",
+          "15-minute video review every 10 days",
+          "Detailed sports nutrition and lifestyle assessment",
+          "Individualised fuelling strategies for different training phases",
+          "Carbohydrate periodisation and protein distribution",
+          "Competition-day nutrition and hydration planning",
+          "Recovery strategies and dietary adequacy review",
+          "5 guided yoga sessions",
+          "2 personalised fitness sessions",
+          "WhatsApp support when required"
+        ]
+      }
+    ]
+  },
+  "pages": {
+    "overview": {
+      "path": "/sports-nutrition",
+      "label": "Sports Nutrition",
+      "title": "Sports Nutritionist in India for Competitive Athletes: Evidence-Based & DNA-Informed",
+      "description": "Pragmatic Nutrition delivers evidence-based, DNA-informed sports nutrition for endurance athletes, swimmers, runners, cricketers, and teen athletes.",
+      "intro": [
+        "Looking for a sports nutritionist in India for competitive athletes?",
+        "Pragmatic Nutrition delivers evidence-based, DNA-informed sports nutrition for endurance athletes, swimmers, runners, cricketers, and teen athletes.",
+        "At the level you're competing, generic nutrition advice costs you performance. We build plans around your sport, your training load, your biology, and Indian food, so your nutrition works as hard as you do."
+      ],
+      "eyebrow": "TRUSTED BY COMPETITIVE ATHLETES",
+      "features": {
+        "title": "A Sports Nutrition Plan Built Around Your Sport, Your Body, and How You Train",
+        "subtitle": "Key Features of the Sports Nutrition Diet Plan",
+        "items": [
+          {
+            "title": "Macronutrient Programming",
+            "description": "Carbohydrates, protein, and fats periodised to your training block, competition phase, and off-season recovery"
+          },
+          {
+            "title": "Hydration & Electrolyte Strategy",
+            "description": "Sweat-rate-adjusted fluid targets, sodium and potassium planning suited to Indian heat and travel conditions"
+          },
+          {
+            "title": "Body Composition Monitoring",
+            "description": "lean mass support, performance weight management, and long-term stability, not crash cuts."
+          },
+          {
+            "title": "Indian Food-First Meal Plans",
+            "description": "All plans use locally available, culturally familiar foods. No generic Western protocols"
+          },
+          {
+            "title": "Meal Timing",
+            "description": "Precise meal timing for glycogen loading, peak performance, and muscle protein synthesis"
+          },
+          {
+            "title": "Supplementation",
+            "description": "Expert advice on safe, evidence-based supplements assessed against your sport, bloodwork, and goals."
+          },
+          {
+            "title": "Recovery Nutrition",
+            "description": "Post-exercise strategies to rebuild muscle and replenish glycogen stores."
+          },
+          {
+            "title": "Competition & Travel Day Nutrition",
+            "description": "Multi-day event fuelling, airport and hotel food strategies, time zone adaptation"
+          }
+        ]
+      },
+      "audience": {
+        "title": "Who Is This Sports Nutrition Programme For?",
+        "intro": "Built for athletes who compete seriously:",
+        "items": [
+          {
+            "title": "Competing at level",
+            "description": "Meenu works with national and state-level competitors, athletes on selection squads or preparing for trials, and athletes preparing for international competition or tours."
+          },
+          {
+            "title": "Endurance",
+            "description": "She provides sports nutrition for runners, swimmers, cyclists, triathletes, and Ironman/long-course competitors managing high training volumes."
+          },
+          {
+            "title": "Team sports",
+            "description": "Cricket, football, and hockey athletes turn to Pragmatic Nutrition to balance match demands with training load."
+          },
+          {
+            "title": "Strength & power",
+            "description": "Strength and power athletes work with Meenu on body composition, muscle gain, and performance weight management alongside heavy training."
+          },
+          {
+            "title": "Combat sports",
+            "description": "MMA, jiu-jitsu, boxing, and other weight-class or high-intensity combat-sport athletes get nutrition support from Meenu, where fuelling and weight management intersect."
+          }
+        ]
+      },
+      "about": {
+        "title": "About Meenu Balaji, M.H.Sc- India's Leading Sports Nutritionist for Competitive Athletes",
+        "paragraphs": [
+          "Meenu Balaji is one of India's leading sports nutritionists, specialising in performance nutrition for competitive and elite athletes across endurance, team, and strength sports.",
+          "With over 14 years of clinical and performance nutrition experience, Meenu has worked with swimmers, cricketers, track and field athletes, triathletes, and national-level competitors, building nutrition systems that hold up under the real demands of training camps, selection trials, multi-day tournaments, and international travel.",
+          "Her approach is built on three pillars that most sports nutrition practices in India don't offer together: evidence-based periodised nutrition, Indian food-first execution, and DNA-informed personalisation. This means every plan is grounded in sports science, practical for an Indian kitchen, and calibrated to your biology, not a template designed for a Western athlete eating foods you've never heard of.",
+          "Meenu holds advanced qualifications in sports nutrition and uses  DNA analyses in nutrition plans, one of a small number of nutrition professionals in India integrating genetic data into athletic performance planning.",
+          "She consults with athletes in Chennai and online across India, and has supported competitors preparing for national championships, international tours, and Olympic pathway programmes.",
+          "If you are looking for a sports nutritionist in India who understands what elite competition actually demands, physically, logistically, and nutritionally, this is that practice."
+        ]
+      },
+      "faqs": [
+        {
+          "question": "How to Get a Customised Sports Nutrition Plan in Chennai?",
+          "paragraphs": [
+            "At Pragmatic Nutrition, we create evidence-based sports nutrition plans tailored to athletes of all levels, including teenagers and competitive swimmers. Whether you’re training for endurance, muscle strength, or recovery, we personalize your meal timing, hydration, and performance strategies based on your sport, age, and goals.",
+            "Book your Sports Nutrition Consult today"
+          ]
+        },
+        {
+          "question": "Where can I get online nutrition coaching for sports nutrition in India?",
+          "paragraphs": [
+            "Most online sports nutrition coaching available in India is either too generic to be useful at a competitive level, built around Western food that Indian athletes don't eat, or designed for weight loss rather than performance.",
+            "Pragmatic Nutrition offers online sports nutrition coaching specifically for competitive and elite athletes across India. Programs are built around your sport, your training load, your competition calendar, and Indian food, and are periodised to change as your season changes.",
+            "Coaching includes meal planning, competition fueling, hydration strategy, supplement guidance, and direct access to Meenu throughout your program.",
+            "Sessions are conducted online, and athletes from across India, as well as Indian athletes competing internationally, are supported year-round.",
+            "Book a Sports Nutrition Session"
+          ]
+        },
+        {
+          "question": "Where can I find sports nutrition advice online in India?",
+          "paragraphs": [
+            "Pragmatic Nutrition offers online sports nutrition coaching for competitive athletes across India. Programmes include periodised meal planning, pre and post competition fueling, hydration strategies, supplement audits, and DNA-informed personalisation, all built around Indian food and delivered entirely online."
+          ]
+        }
+      ]
+    },
+    "youth": {
+      "path": "/sports-nutrition/youth-teen-athletes",
+      "label": "Youth & Teen Athletes",
+      "title": "Practical Sports Nutrition for School, Training & Competition",
+      "description": "Practical sports nutrition guidance for junior and adolescent athletes balancing school, demanding training schedules and competition.",
+      "intro": [
+        "Every sport has different physical demands, training schedules and competition requirements. Nutrition guidance needs to reflect these differences rather than follow a single template.",
+        "We are proud to have supported athletes competing at national and international levels across swimming, modern pentathlon, squash and Jiu-Jitsu."
+      ],
+      "eyebrow": "YOUTH & TEEN ATHLETES",
+      "recognition": {
+        "eyebrow": "INTERNATIONAL ACHIEVEMENTS & ATHLETE JOURNEYS",
+        "title": "Supporting Athletes Across Different Sports",
+        "disclaimer": "Athlete achievements are individual sporting results. They should not be interpreted as guaranteed outcomes of nutrition guidance.",
+        "athletes": [
+          {
+            "name": "Sai Ameya",
+            "image": "sai-ameya",
+            "achievements": [
+              "World Champion – Jiu-Jitsu",
+              "Abu Dhabi World Professional Jiu-Jitsu Championship 2026",
+              "Celebrating Sai Ameya's achievement as a World Champion in Jiu-Jitsu. Her journey reflects the commitment, preparation and consistency required in competitive sport."
+            ]
+          },
+          {
+            "name": "Charita Phanindranath",
+            "image": "charita",
+            "achievements": [
+              "National Record Holder – U17 50m Freestyle",
+              "26.04 seconds",
+              "52nd National Junior Aquatic Championships, 2026",
+              "Asian Age Group Championships 2026: 4th place, 50m freestyle – 26.62 seconds",
+              "Bahrain International: Silver Medal",
+              "SGFI National Gold, 2025"
+            ]
+          },
+          {
+            "name": "Dhairya Samahita Naveen",
+            "image": "dhairya",
+            "achievements": [
+              "International Modern Pentathlete",
+              "UIPM World Championship: Silver Medal",
+              "National Biathle/Triathle Championship: Silver Medal"
+            ]
+          },
+          {
+            "name": "Aahana Singh",
+            "image": "aahana",
+            "achievements": [
+              "GU17 Squash Champion",
+              "Winner, Bengal Junior Open 2026"
+            ]
+          },
+          {
+            "name": "Niralya Satheesh Kumar",
+            "image": "niralya",
+            "achievements": [
+              "Competitive Swimmer",
+              "Gold Medal, 50m Backstroke, Tamil Nadu State Championship"
+            ]
+          }
+        ]
+      },
+      "testimonials": {
+        "title": "What Parents and Athletes Say",
+        "items": [
+          {
+            "sport": "Parent of an International Competitive Swimmer",
+            "paragraphs": [
+              "\"Meenu has been a constant guide and a major contributor to Charita's journey. From motivating her to follow her schedule to managing nutrition during competitions, she has been a continuous support. Her patience, consistency, and deep knowledge have truly made her a backbone for us.\""
+            ],
+            "initial": "S",
+            "name": "Dr. Smriti",
+            "role": "Parent of Charita Phanindranath"
+          },
+          {
+            "sport": "Parent of an International Pentathlete",
+            "paragraphs": [
+              "\"We had a wonderful experience with Meenu from Pragmatic Nutrition during our nutrition consultation for Dhairya, an international Modern Pentathlete.",
+              "Meenu took the time to understand Dhairya’s demanding training schedule, multiple sporting disciplines, performance goals, recovery requirements, and the nutritional needs of an international-level athlete. Her approach was highly professional, personalised, and practical.",
+              "The guidance she provided has given us much better clarity on how to fuel Dhairya’s training, support recovery, maintain energy levels, and build a strong nutritional foundation for his sports career.",
+              "We truly appreciate Meenu’s knowledge, patience, and commitment. It is reassuring to have the right nutritional guidance while supporting Dhairya’s journey in international Modern Pentathlon.",
+              "Highly recommended for athletes and anyone looking for personalised, professional, and practical nutrition guidance. Thank you, Meenu and Pragmatic Nutrition, for your excellent support!\""
+            ],
+            "initial": "U",
+            "name": "Uma",
+            "role": "Parent of Dhairya Samahita Naveen"
+          },
+          {
+            "sport": "Sports Nutrition – New Zealand",
+            "paragraphs": [
+              "\"Meenu is a highly competent nutritionist. We were very impressed with her detail in adolescent nutrition and its relation to exercise. We have used her presentation and knowledge to great effect in the adolescent population.\""
+            ],
+            "initial": "V",
+            "name": "Vijay Vallabh",
+            "role": "New Zealand"
+          },
+          {
+            "sport": "Parent of a State-Level Swimmer",
+            "paragraphs": [
+              "\"We have been consulting Meenu for my daughter's swimming performance and overall health... The diet plan provided is very well balanced, practical, and perfectly suited to a growing child who is actively training..Meenu takes the time to understand her routine, preferences, and competition schedule, and gives clear, easy-to-follow guidance. Highly recommend for sports kids\""
+            ],
+            "initial": "B",
+            "name": "Bhumiga Satheesh",
+            "role": "Parent of Niralya Satheesh Kumar"
+          }
+        ]
+      },
+      "results": {
+        "title": "Experience Across Sports and Countries",
+        "items": [
+          {
+            "title": "Wellington, New Zealand",
+            "paragraphs": [
+              "Meenu's adolescent sports nutrition educational framework was adopted at Proactive Healthcare in New Zealand, addressing the relationship between nutrition and exercise in adolescents."
+            ]
+          },
+          {
+            "title": "Competitive Swimming",
+            "paragraphs": [
+              "Nutrition guidance for junior swimmers, with attention to training schedules, daily energy needs, recovery and competition preparation."
+            ]
+          },
+          {
+            "title": "Modern Pentathlon",
+            "paragraphs": [
+              "Food and fuelling guidance for athletes managing multiple sporting disciplines and demanding training schedules."
+            ]
+          },
+          {
+            "title": "Squash and Jiu-Jitsu",
+            "paragraphs": [
+              "Practical nutrition considerations for athletes participating in technically demanding, high-intensity sports and competitive events."
+            ]
+          }
+        ]
+      },
+      "programmes": {
+        "eyebrow": "SPORTS NUTRITION PROGRAMMES",
+        "title": "Nutrition Guidance for Training, Performance & Competition",
+        "intro": "Sports nutrition is not simply about eating more protein or taking supplements. Training volume, sport, session timing, competition schedules, food preferences and individual requirements all influence an athlete's nutrition needs.",
+        "subheading": "Our guidance may cover:",
+        "ctaLabel": "View Sports Nutrition Programmes & Pricing",
+        "items": [
+          {
+            "title": "Everyday Training Fuelling",
+            "description": "Practical meal and snack ideas to provide energy for regular training sessions and school-day activities."
+          },
+          {
+            "title": "Pre-Training and Pre-Competition Nutrition",
+            "description": "Appropriate carbohydrate-rich food choices, meal timing and familiar snacks to help athletes prepare for training and competition."
+          },
+          {
+            "title": "Recovery Nutrition",
+            "description": "Practical combinations of carbohydrates, protein and fluids after training, with attention to the athlete's schedule and next session."
+          },
+          {
+            "title": "Hydration",
+            "description": "Understanding everyday fluid requirements and planning hydration around training duration, intensity, environmental conditions and individual needs."
+          },
+          {
+            "title": "Competition-Day Planning",
+            "description": "Planning meals, snacks and fluids around travel, warm-ups, event schedules and the availability of familiar foods."
+          },
+          {
+            "title": "School and Academy Meals",
+            "description": "Practical breakfast, lunchbox and snack ideas that fit school timings and training routines."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "01. What should a young athlete eat before training or a game?",
+          "paragraphs": [
+            "The choice depends on the time available before exercise, the sport and the athlete's individual tolerance. A familiar carbohydrate-rich meal or snack can provide useful energy. Examples include banana, toast, oats, idli or other suitable everyday foods. Larger meals generally need more time to digest than smaller snacks."
+          ]
+        },
+        {
+          "question": "02. What is a suitable post-training meal?",
+          "paragraphs": [
+            "A meal containing carbohydrates and protein, alongside fluids, is a practical starting point. Examples include rice with dal and curd, idli with sambar, eggs with toast, or other combinations suited to the athlete's preferences and dietary needs."
+          ]
+        },
+        {
+          "question": "03. How much protein does a young athlete need?",
+          "paragraphs": [
+            "Protein requirements vary with age, body size, sport, training demands and overall energy intake. It is important to consider total food intake and meal distribution rather than automatically adding protein supplements. Individual requirements should be assessed appropriately, especially for younger athletes."
+          ]
+        },
+        {
+          "question": "04. How should young athletes stay hydrated?",
+          "paragraphs": [
+            "Hydration needs vary according to exercise duration, intensity, temperature, humidity and individual sweat losses. Regular access to fluids and appropriate drinking opportunities during training are important. Longer or more demanding sessions may require a more specific hydration and electrolyte strategy."
+          ]
+        },
+        {
+          "question": "05. Should young athletes follow weight-loss diets?",
+          "paragraphs": [
+            "Restrictive weight-loss diets are not an appropriate default approach for young athletes. Nutrition should prioritise adequate food intake, training demands, recovery and a healthy relationship with food. Any concerns about weight, body composition or weight-category requirements should involve the appropriate healthcare and sports professionals."
+          ]
+        },
+        {
+          "question": "06. Are sports supplements necessary for junior athletes?",
+          "paragraphs": [
+            "Most young athletes should begin with a balanced food-based approach. Supplements should not be introduced automatically. Their suitability, safety, quality and potential anti-doping implications need careful consideration, with appropriate professional guidance and parental involvement."
+          ]
+        },
+        {
+          "question": "07. Can school meals be planned around early-morning training?",
+          "paragraphs": [
+            "Yes. Meal and snack choices can be organised around school timings, training sessions and the time available to eat. The aim is to make fuelling practical without relying on complicated recipes or unnecessary products."
+          ]
+        }
+      ],
+      "cta": {
+        "eyebrow": "START WITH A PARENT DISCOVERY CALL",
+        "headline": "Practical Nutrition Guidance for Your Young Athlete",
+        "text": "Discuss your child's sport, training routine, school schedule and nutrition goals with Meenu Balaji. The initial conversation helps establish whether the sports nutrition programme is suitable for the athlete's needs.",
+        "primaryCtaText": "Book a Parent Discovery Call",
+        "secondaryCtaText": "Email Meenu",
+        "trustStatement": "Evidence-Informed Sports Nutrition • Vancouver, BC • Online Consultations"
+      },
+      "whatToExpect": {
+        "title": "What to Expect",
+        "items": [
+          {
+            "title": "Athlete Nutrition Discussion",
+            "description": "Review the sport, training schedule, food preferences and nutrition goals with the parent and athlete."
+          },
+          {
+            "title": "Practical Food Guidance",
+            "description": "Explore suitable meals, snacks, hydration and competition-day food choices."
+          },
+          {
+            "title": "Ongoing Nutrition Education",
+            "description": "Receive guidance to help organise everyday eating around training and competition."
+          }
+        ]
+      },
+      "aboutPractice": {
+        "eyebrow": "ABOUT PRAGMATIC NUTRITION",
+        "title": "Meenu Balaji, M.H.Sc. Food Science & Nutrition",
+        "role": "Founder & Chief Nutritionist, Pragmatic Nutrition",
+        "paragraphs": [
+          "14+ years of nutrition practice across India, the UK and New Zealand.",
+          "Pragmatic Nutrition provides evidence-informed nutrition education and practical food guidance, with a focus on gut health and sports nutrition."
+        ]
+      },
+      "importantInfo": {
+        "eyebrow": "IMPORTANT INFORMATION",
+        "paragraphs": [
+          "Sports nutrition information on this website is for general educational purposes. It does not replace medical assessment or treatment. Nutrition requirements vary between individuals and depend on age, sport, training demands, dietary preferences and other relevant factors.",
+          "For young athletes with medical conditions, food allergies, nutritional deficiencies, disordered eating concerns or other health-related needs, appropriate healthcare assessment is important. Parents and guardians should be involved in nutrition decisions for minors."
+        ]
+      }
+    },
+    "competitive": {
+      "path": "/sports-nutrition/competitive-athletes",
+      "label": "Competitive Athletes",
+      "title": "Practical Sports Nutrition for Training, Recovery & Competition",
+      "description": "Individualised sports nutrition guidance for athletes around training, competition and recovery.",
+      "intro": [],
+      "eyebrow": "COMPETITIVE ATHLETES",
+      "disciplines": {
+        "title": "Nutrition guidance for athletes across different sports",
+        "subtitle": "Our experience includes working with:",
+        "items": [
+          {
+            "title": "Swimmers",
+            "description": "Nutrition guidance around pool training, strength sessions, competition schedules and recovery."
+          },
+          {
+            "title": "Marathon and distance runners",
+            "description": "Everyday fuelling, meal timing, long-run preparation, hydration and post-training meals."
+          },
+          {
+            "title": "National-level shooters",
+            "description": "Practical nutrition guidance that considers training routines, competition schedules and the demands of the sport."
+          },
+          {
+            "title": "Jiu-Jitsu and combat-sport athletes",
+            "description": "Food choices and meal planning around demanding training sessions, competition preparation and recovery."
+          },
+          {
+            "title": "Triathletes and multi-discipline athletes",
+            "description": "Nutrition planning around varied training loads and competition schedules."
+          }
+        ],
+        "experienceNote": "Our athlete experience includes national-level shooters such as Sandeep Ramakrishnan, marathon and distance runners, competitive swimmers, and Jiu-Jitsu athletes including Sai Ameya, a Jiu-Jitsu World Champion.",
+        "disclaimer": "Sporting achievements are presented as the athletes' achievements; they should not be interpreted as outcomes caused or guaranteed by nutrition support."
+      },
+      "coverage": {
+        "title": "What does competitive athlete nutrition guidance cover?",
+        "items": [
+          {
+            "title": "Everyday training nutrition",
+            "description": "Food intake needs to reflect the athlete's training schedule, sport, age and individual requirements. We work on practical meal structures, adequate food intake and appropriate choices from familiar foods."
+          },
+          {
+            "title": "Pre-training and pre-competition meals",
+            "description": "Meal timing and food choices can influence how comfortable and prepared an athlete feels during training or competition. Guidance considers the timing, duration and intensity of the activity, as well as the athlete's food preferences and tolerance."
+          },
+          {
+            "title": "Recovery nutrition",
+            "description": "Meals and snacks after training can help athletes meet their overall energy and nutrient requirements. We focus on practical food combinations, meal timing and consistency across the training week."
+          },
+          {
+            "title": "Hydration habits",
+            "description": "Fluid requirements vary with the sport, environment, session duration and individual circumstances. We provide general hydration education and practical strategies for training and competition. Medical concerns relating to hydration or electrolyte balance require appropriate healthcare assessment."
+          },
+          {
+            "title": "Competition and travel nutrition",
+            "description": "Competition days and travel can disrupt normal eating routines. We help athletes plan practical food options, meal timing and familiar choices when training or competing away from home."
+          },
+          {
+            "title": "Food planning around the athlete's lifestyle",
+            "description": "School, work, travel, training and family routines all influence food choices. Plans are designed to be realistic and adaptable rather than relying on rigid meal charts or unnecessary restrictions."
+          }
+        ]
+      },
+      "approach": {
+        "title": "A practical approach to sports nutrition",
+        "intro": "We do not believe every athlete needs the same meal plan. A swimmer, marathon runner, shooter and Jiu-Jitsu athlete have different sporting routines and food-planning considerations.",
+        "subheading": "Our approach prioritises:",
+        "items": [
+          "Familiar foods and culturally appropriate meal choices.",
+          "Adequate and consistent food intake.",
+          "Practical meal timing around training.",
+          "Food variety and nutritional adequacy.",
+          "Sustainable routines that fit the athlete's schedule.",
+          "Responsible supplement education, including awareness of anti-doping requirements."
+        ],
+        "closing": "We do not promote crash diets, unnecessary food restrictions, fat burners or unverified performance supplements."
+      },
+      "testimonials": {
+        "title": "What athletes and clients say",
+        "items": [
+          {
+            "sport": "Google review",
+            "title": "Prashanth Ganesh – Distance Runner",
+            "paragraphs": [
+              "\"I've been working with Meenu for the past couple of months, and I'm genuinely happy with the experience. As someone who runs regularly and is training for long-distance events, I wanted a nutrition plan that would support my running without making food complicated.",
+              "What I really appreciate about Meenu is how practical her approach is. The plan fits into my regular South Indian food habits, and I don't feel like I'm constantly dieting or restricting myself.",
+              "I've become much more conscious of what I eat, especially around my workouts, and I've noticed a positive difference in my energy levels and recovery.",
+              "There's still a lot for me to work on, but I'm happy with the progress so far. Thanks, Meenu, for helping me make changes that I can actually stick to. Would definitely recommend her, especially to runners looking to improve their nutrition.\""
+            ],
+            "initial": "P",
+            "name": "Prashanth Ganesh",
+            "role": "Distance Runner",
+            "note": "Published as an excerpt from Prashanth's Google review, with the blood-test outcome statement omitted."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Is sports nutrition guidance only for professional athletes?",
+          "paragraphs": [
+            "No. It can be useful for competitive athletes, serious recreational runners, swimmers, triathletes and people following structured training programmes. Guidance is adapted to the individual's sport and routine."
+          ]
+        },
+        {
+          "question": "Do you work with marathon runners?",
+          "paragraphs": [
+            "Yes. Nutrition guidance for distance runners can cover everyday food intake, meal timing around runs, long-run preparation, hydration habits and practical post-training meals."
+          ]
+        },
+        {
+          "question": "Do you work with national-level shooters?",
+          "paragraphs": [
+            "Yes. Nutrition guidance can be adapted to the routines of competitive shooters, including their training schedules, competition days and practical meal requirements."
+          ]
+        },
+        {
+          "question": "Can you help with pre-competition meals?",
+          "paragraphs": [
+            "Yes. We can help athletes plan familiar, practical meals and snacks around competition schedules, taking account of the sport, event timing and individual food preferences."
+          ]
+        },
+        {
+          "question": "Do you recommend sports supplements?",
+          "paragraphs": [
+            "Supplement use requires careful consideration. We prioritise food-first nutrition and discuss supplement safety, product quality, contamination risks and applicable anti-doping rules. No supplement is recommended as a guaranteed performance enhancer."
+          ]
+        },
+        {
+          "question": "Do you provide weight-cutting or weight-loss programmes for competitive athletes?",
+          "paragraphs": [
+            "This service focuses on sports nutrition education and practical food planning, not rapid weight loss or unsupervised weight manipulation. Athletes competing in weight-class sports should seek appropriately qualified medical and sports-nutrition support for weight-related decisions."
+          ]
+        }
+      ],
+      "cta": {
+        "eyebrow": "START WITH A CONVERSATION",
+        "headline": "Start with a conversation",
+        "text": "If you are training regularly or competing at a high level, your food routine should reflect the demands of your sport and your everyday schedule. Contact Pragmatic Nutrition to discuss whether our sports nutrition guidance is appropriate for your needs.",
+        "primaryCtaText": "Book Your Free Discovery Call",
+        "secondaryCtaText": "Email Meenu"
+      },
+      "aboutPractice": {
+        "eyebrow": "ABOUT PRAGMATIC NUTRITION",
+        "title": "Meenu Balaji, M.H.Sc. Food Science & Nutrition",
+        "role": "Founder & Chief Nutritionist, Pragmatic Nutrition",
+        "paragraphs": [
+          "14+ years of nutrition practice across India, the UK and New Zealand.",
+          "Pragmatic Nutrition provides food and lifestyle education within the practitioner's qualifications and scope of practice. This service is not a substitute for medical assessment, diagnosis or treatment. Athletes with medical conditions, injuries or specific clinical nutrition needs should consult an appropriately regulated healthcare professional."
+        ]
+      }
+    }
+  },
+  "shared": {
+    "faqTitle": "Frequently asked questions",
+    "heroCta": "Book Your Free Discovery Call",
+    "discoveryCta": "Book A Free Discovery Call",
+    "cta": {
+      "title": "Take Control of Your Nutrition for Peak Performance!",
+      "description": "Book your Sports Nutrition Plan today and unlock the power of strategic eating to fuel your fitness goals.",
+      "button": "Get Started Now!"
+    },
+    "contact": {
+      "title": "Have More Questions?",
+      "button": "CONTACT US"
+    }
+  }
+}
