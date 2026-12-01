@@ -453,6 +453,7 @@ export const SUB_PAGES_DATA = {
     headline: 'Acidity & Digestive Discomfort: Food-First Nutrition Guidance',
     subtitle:
       'Experiencing a burning sensation after meals, upper abdominal discomfort, sour burps or digestive uneasiness? Understanding your eating patterns, food choices and individual tolerance can help you make more informed decisions about digestive wellness.',
+    emailBody: 'Hi Meenu, I would like to discuss nutrition guidance for Acidity & Digestive Discomfort.',
     trustItems: [
       '14+ Years of Nutrition Practice',
       'Evidence-Informed Nutrition',
@@ -513,24 +514,26 @@ export const SUB_PAGES_DATA = {
         step: '01',
         timeline: 'Phase 1',
         phase: 'Understand Your Eating Patterns',
-        title: 'Review habits and routines',
         desc: 'Review your food preferences, meal timings, portion sizes, hydration and daily routines. Identify areas where practical dietary adjustments may be useful.'
       },
       {
         step: '02',
         timeline: 'Phase 2',
         phase: 'Personalised Nutrition Guidance',
-        title: 'Balanced meal composition',
         desc: 'Explore balanced meal composition, suitable food choices and individual eating patterns while maintaining nutritional adequacy and dietary variety.'
       },
       {
         step: '03',
         timeline: 'Phase 3',
         phase: 'Build Sustainable Eating Habits',
-        title: 'Varied, practical eating pattern',
         desc: 'Review progress, refine food choices and develop a varied, practical eating pattern that fits your lifestyle and cultural preferences.'
       }
     ],
+    programmesTitle: 'Explore Digestive Wellness Programmes',
+    programmesSubtitle:
+      'Discover our broader gut health nutrition services and practical approaches to food and lifestyle guidance.',
+    programmesCtaText: 'View Programmes & Pricing',
+    showProgrammeSecondaryCta: false,
     faqTitle: 'Questions About Acidity and Digestive Discomfort',
     faq: [
       {
@@ -558,8 +561,46 @@ export const SUB_PAGES_DATA = {
         a: 'Frequent, persistent or unexplained symptoms should be evaluated by a healthcare professional. Difficulty swallowing, unexplained weight loss, persistent vomiting, blood in vomit or black stools require prompt medical attention. Chest pain or pressure accompanied by breathlessness, sweating or other possible heart attack symptoms requires emergency assessment.'
       }
     ],
+    crosslinksEyebrow: 'RELATED AREAS',
+    crosslinksTitle: 'Explore Other Areas of Gut Health',
+    crosslinksSubtitle:
+      'Discover our nutrition education resources covering digestive health, food choices and everyday eating habits.',
+    crosslinksItems: [
+      {
+        to: '/gut-health',
+        tag: 'Gut Health Hub',
+        title: 'All Gut Health Programmes & Methodology',
+        desc: 'Explore our progressive nutrition approach, digestive wellness programmes and core dietary pillars.',
+        ctaLabel: 'View Gut Health Programmes',
+        isHub: true
+      },
+      {
+        to: '/gut-health/ibs-bloating',
+        tag: 'IBS & BLOATING NUTRITION SUPPORT',
+        title: 'IBS & Bloating Nutrition Support',
+        desc: 'Understanding dietary patterns, fibre intake and individual food tolerance for IBS and bloating.',
+        ctaLabel: 'Explore Guidance'
+      },
+      {
+        to: '/gut-health/constipation-digestion',
+        tag: 'CONSTIPATION & BOWEL REGULARITY',
+        title: 'Constipation & Digestive Wellness',
+        desc: 'Food-first nutrition guidance on dietary fibre, hydration and everyday bowel regularity.',
+        ctaLabel: 'Explore Guidance'
+      },
+      {
+        to: '/gut-health/sibo-gluten-intolerance',
+        tag: 'FOOD SENSITIVITIES & GLUTEN-FREE EATING',
+        title: 'Nutrition Education for Food Sensitivities',
+        desc: 'Practical food guidance for navigating food sensitivities and balanced gluten-free meals.',
+        ctaLabel: 'Explore Guidance'
+      }
+    ],
     ctaHeadline: 'Looking for Practical Nutrition Guidance?',
+    ctaHeadlineHighlight: '',
     ctaText: 'Speak with Meenu Balaji about your food preferences, nutritional goals and lifestyle. Explore practical, evidence-informed nutrition guidance built around your individual needs and familiar foods.',
+    ctaPrimaryText: 'Book a Free Discovery Call',
+    ctaSecondaryText: '',
     disclaimer: [
       'Pragmatic Nutrition provides nutrition education, general wellness guidance and food and lifestyle recommendations. Our services do not include medical diagnosis or treatment of digestive disorders. Nutrition guidance is not a substitute for medical assessment or care. Individuals experiencing persistent or concerning digestive symptoms should consult an appropriate healthcare professional.',
       'Individual experiences and responses to dietary changes vary. No specific health outcome is guaranteed.'
@@ -575,6 +616,7 @@ export const SUB_PAGES_DATA = {
     headline: 'Constipation & Bowel Regularity: Food-First Nutrition Guidance',
     subtitle:
       'Hard stools, infrequent bowel movements, straining or a feeling of incomplete evacuation can affect everyday comfort. Understanding your fibre intake, food choices, hydration and daily routines can help you make more informed decisions about bowel health.',
+    emailBody: 'Hi Meenu, I would like to discuss nutrition guidance for Constipation & Bowel Regularity.',
     trustItems: [
       '14+ Years of Nutrition Practice',
       'Practical Indian Food Guidance',
@@ -635,24 +677,26 @@ export const SUB_PAGES_DATA = {
         step: '01',
         timeline: 'Phase 1',
         phase: 'Review Your Existing Food Patterns',
-        title: 'Explore current fibre and routines',
         desc: 'Explore current fibre intake, fluid consumption, food preferences, meal patterns and lifestyle routines. Identify areas where dietary variety and consistency could be improved.'
       },
       {
         step: '02',
         timeline: 'Phase 2',
         phase: 'Build a Balanced Eating Pattern',
-        title: 'Suitable fibre and meal combinations',
         desc: 'Explore suitable fibre-containing foods, portion sizes, hydration and practical meal combinations that fit your preferences and individual tolerance.'
       },
       {
         step: '03',
         timeline: 'Phase 3',
         phase: 'Maintain Dietary Variety and Consistency',
-        title: 'Sustainable everyday habits',
         desc: 'Develop sustainable eating habits with a varied selection of vegetables, fruits, whole grains, pulses, nuts and seeds, while reviewing individual food tolerance.'
       }
     ],
+    programmesTitle: 'Explore Digestive Wellness Programmes',
+    programmesSubtitle:
+      'Discover our broader gut health nutrition services and practical approaches to food and lifestyle guidance.',
+    programmesCtaText: 'View Programmes & Pricing',
+    showProgrammeSecondaryCta: false,
     faqTitle: 'Questions About Constipation and Bowel Regularity',
     faq: [
       {
@@ -680,8 +724,46 @@ export const SUB_PAGES_DATA = {
         a: 'Persistent or unexplained constipation should be discussed with a healthcare professional. Blood in stools, unexplained weight loss, persistent abdominal pain, vomiting, anaemia or a sudden change in bowel habits require medical evaluation.'
       }
     ],
+    crosslinksEyebrow: 'RELATED AREAS',
+    crosslinksTitle: 'Explore Other Areas of Gut Health',
+    crosslinksSubtitle:
+      'Discover our nutrition education resources covering digestive health, food choices and everyday eating habits.',
+    crosslinksItems: [
+      {
+        to: '/gut-health',
+        tag: 'Gut Health Hub',
+        title: 'All Gut Health Programmes & Methodology',
+        desc: 'Explore our progressive nutrition approach, digestive wellness programmes and core dietary pillars.',
+        ctaLabel: 'View Gut Health Programmes',
+        isHub: true
+      },
+      {
+        to: '/gut-health/ibs-bloating',
+        tag: 'IBS & BLOATING NUTRITION SUPPORT',
+        title: 'IBS & Bloating Nutrition Support',
+        desc: 'Understanding dietary patterns, fibre intake and individual food tolerance for IBS and bloating.',
+        ctaLabel: 'Explore Guidance'
+      },
+      {
+        to: '/gut-health/acidity-gerd',
+        tag: 'ACIDITY & DIGESTIVE COMFORT',
+        title: 'Acidity & Digestive Comfort',
+        desc: 'Food-first nutrition guidance for heartburn, acidity and post-meal digestive uneasiness.',
+        ctaLabel: 'Explore Guidance'
+      },
+      {
+        to: '/gut-health/sibo-gluten-intolerance',
+        tag: 'FOOD SENSITIVITIES & GLUTEN-FREE EATING',
+        title: 'Nutrition Education for Food Sensitivities',
+        desc: 'Practical food guidance for navigating food sensitivities and balanced gluten-free meals.',
+        ctaLabel: 'Explore Guidance'
+      }
+    ],
     ctaHeadline: 'Looking for Practical Nutrition Guidance?',
+    ctaHeadlineHighlight: '',
     ctaText: 'Speak with Meenu Balaji about your food preferences, nutritional goals and lifestyle. Explore practical, evidence-informed nutrition guidance built around your individual needs and familiar foods.',
+    ctaPrimaryText: 'Book a Free Discovery Call',
+    ctaSecondaryText: '',
     disclaimer: [
       'Pragmatic Nutrition provides nutrition education, general wellness guidance and food and lifestyle recommendations. Our services do not include medical diagnosis or treatment of digestive disorders. Persistent, unexplained or concerning bowel symptoms should be assessed by an appropriate healthcare professional.',
       'Individual experiences and responses to dietary changes vary. No particular health outcome is guaranteed.'
@@ -696,7 +778,13 @@ export const SUB_PAGES_DATA = {
     heroBadge: 'FOOD SENSITIVITIES & GLUTEN-FREE EATING',
     headline: 'Practical food guidance for greater confidence in everyday eating',
     subtitle:
-      'Experiencing discomfort after certain foods or finding it difficult to navigate a gluten-free diet? Understanding food ingredients, dietary patterns and individual tolerance can make everyday food choices less confusing. At Pragmatic Nutrition, the focus is on practical nutrition education, balanced food choices and culturally familiar meals.',
+      'Experiencing discomfort after certain foods or finding it difficult to navigate a gluten-free diet? Understanding food ingredients, dietary patterns and individual tolerance can make everyday food choices less confusing.',
+    heroParagraphs: [
+      'Experiencing discomfort after certain foods or finding it difficult to navigate a gluten-free diet? Understanding food ingredients, dietary patterns and individual tolerance can make everyday food choices less confusing.',
+      'At Pragmatic Nutrition, the focus is on practical nutrition education, balanced food choices and culturally familiar meals. We help you understand food labels, explore suitable alternatives and maintain dietary variety while respecting your preferences and nutritional needs.'
+    ],
+    heroPrimaryCtaText: 'Book a Free Discovery Call',
+    showHeroSecondaryActions: false,
     trustItems: [
       '14+ Years of Nutrition Practice',
       'Evidence-Informed Food Guidance',
@@ -712,19 +800,31 @@ export const SUB_PAGES_DATA = {
     rootCauses: [
       {
         title: 'Gluten and Coeliac Disease',
-        desc: 'Gluten is a group of proteins found in wheat, barley and rye. People with coeliac disease must follow a strict gluten-free diet because gluten triggers an immune response that damages the small intestine. Coeliac disease requires medical assessment and appropriate testing before removing gluten.'
+        desc: [
+          'Gluten is a group of proteins found in wheat, barley and rye. People with coeliac disease must follow a strict gluten-free diet because gluten triggers an immune response that damages the small intestine.',
+          'Coeliac disease requires medical assessment and appropriate testing. If you suspect coeliac disease, speak with your healthcare professional before removing gluten, as dietary changes can affect test results.'
+        ]
       },
       {
         title: 'Non-Coeliac Gluten or Wheat Sensitivity',
-        desc: 'Some people report symptoms after eating wheat or gluten-containing foods despite not having coeliac disease. Similar symptoms can also be associated with other wheat components, including fermentable carbohydrates. Medical assessment is important to exclude coeliac disease and wheat allergy.'
+        desc: [
+          'Some people report symptoms after eating wheat or gluten-containing foods despite not having coeliac disease. Similar symptoms can also be associated with other wheat components, including fermentable carbohydrates.',
+          'There is no single symptom or food reaction that confirms non-coeliac gluten sensitivity. Medical assessment is important to exclude coeliac disease, wheat allergy and other possible explanations.'
+        ]
       },
       {
         title: 'Food Intolerance and Individual Food Responses',
-        desc: 'Some foods may be difficult for an individual to tolerate in particular quantities or combinations. Responses can vary with portion size, preparation, overall dietary pattern and individual circumstances. A food causing discomfort on one occasion does not automatically mean permanent exclusion.'
+        desc: [
+          'Some foods may be difficult for an individual to tolerate in particular quantities or combinations. Responses can vary with portion size, preparation, overall dietary pattern and individual circumstances.',
+          'A food causing discomfort on one occasion does not automatically mean it needs to be permanently excluded.'
+        ]
       },
       {
         title: 'Maintaining Nutritional Variety',
-        desc: 'Avoiding multiple food groups can make it harder to obtain adequate fibre, protein, iron, calcium, B vitamins and other nutrients. A varied diet using suitable alternatives can help maintain nutritional balance while accommodating established dietary restrictions.'
+        desc: [
+          'Avoiding multiple food groups can make it harder to obtain adequate fibre, protein, iron, calcium, B vitamins and other nutrients.',
+          'A varied diet using suitable alternatives can help maintain nutritional balance while accommodating established dietary restrictions and personal food preferences.'
+        ]
       }
     ],
     protocolEyebrow: 'FOOD-FIRST NUTRITION EDUCATION',
@@ -734,21 +834,25 @@ export const SUB_PAGES_DATA = {
     protocolPoints: [
       {
         step: '1',
+        badge: '01',
         title: 'Food and Ingredient Awareness',
         desc: 'Learn how to identify gluten-containing ingredients, understand food labels and recognise suitable naturally gluten-free foods such as rice, millets, quinoa, pulses, vegetables, fruit and nuts.'
       },
       {
         step: '2',
+        badge: '02',
         title: 'Balanced Gluten-Free Meal Choices',
         desc: 'Explore practical ways to combine carbohydrates, protein, vegetables and healthy fats. We consider nutrient variety rather than relying heavily on packaged gluten-free substitutes.'
       },
       {
         step: '3',
+        badge: '03',
         title: 'Food Preparation and Cross-Contact Awareness',
         desc: 'For people who need to follow a strict gluten-free diet, understanding food preparation and cross-contact is important. This includes shared cooking surfaces, utensils, storage and food preparation practices.'
       },
       {
         step: '4',
+        badge: '04',
         title: 'Dietary Variety and Food Confidence',
         desc: 'Explore suitable food alternatives and ways to maintain variety within your dietary preferences. The aim is to make everyday meals practical, satisfying and nutritionally balanced.'
       }
@@ -756,30 +860,37 @@ export const SUB_PAGES_DATA = {
     roadmapEyebrow: 'A PRACTICAL, INDIVIDUALISED APPROACH',
     roadmapTitle: 'Building Confidence in Everyday Food Choices',
     roadmapSubtitle:
-      'There is no universal elimination or reintroduction schedule that works for everyone. Food choices should reflect the reason for avoiding a food, medical guidance where relevant, nutritional needs and personal preferences. The stages describe areas of nutrition education, not a treatment schedule or a promised recovery timeline.',
+      'There is no universal elimination or reintroduction schedule that works for everyone. Food choices should reflect the reason for avoiding a food, medical guidance where relevant, nutritional needs and personal preferences.',
     roadmapPhases: [
       {
         step: '01',
         timeline: 'Stage 01',
         phase: 'Understand Your Food Choices',
-        title: 'Discuss preferences and goals',
         desc: 'Discuss your food preferences, dietary restrictions, eating patterns and goals. Where symptoms or a diagnosed condition require medical assessment, we encourage appropriate healthcare support.'
       },
       {
         step: '02',
         timeline: 'Stage 02',
         phase: 'Explore Suitable Food Options',
-        title: 'Naturally gluten-free alternatives',
         desc: 'Identify naturally gluten-free foods, practical alternatives and ways to maintain dietary variety. Consider meal preparation, ingredient choices and nutritional adequacy.'
       },
       {
         step: '03',
         timeline: 'Stage 03',
         phase: 'Maintain a Balanced Eating Pattern',
-        title: 'Varied, manageable meals',
         desc: 'Build practical meals that fit your routine, food culture and preferences. Review whether your dietary choices remain varied, manageable and nutritionally balanced.'
       }
     ],
+    roadmapFootnote:
+      'The stages describe areas of nutrition education, not a treatment schedule or a promised recovery timeline.',
+    programmesEyebrow: '',
+    programmesTitle: 'Explore Digestive Wellness Programmes',
+    programmesSubtitle:
+      'Looking for broader nutrition guidance for digestive comfort, food choices and everyday eating habits?',
+    programmesCtaText: 'View Nutrition Programmes & Pricing',
+    programmesSecondaryCtaText: 'Book a Free Discovery Call',
+    showProgrammeSecondaryCta: true,
+    faqEyebrow: 'COMMON QUESTIONS',
     faqTitle: 'Questions About Food Sensitivities and Gluten-Free Eating',
     faq: [
       {
@@ -807,8 +918,74 @@ export const SUB_PAGES_DATA = {
         a: 'SIBO is a medical diagnosis that requires assessment and management by an appropriately qualified healthcare professional. This page does not offer SIBO diagnosis, antimicrobial treatment or a bacterial overgrowth management protocol. General food education and balanced eating guidance should be coordinated with your treating healthcare professional where relevant.'
       }
     ],
+    crosslinksEyebrow: '',
+    crosslinksTitle: 'Explore Other Gut Health Topics',
+    crosslinksItems: [
+      {
+        to: '/gut-health/ibs-bloating',
+        tag: 'IBS & BLOATING',
+        title: 'IBS & Bloating',
+        desc: 'Learn about food patterns, dietary variety and practical approaches to digestive comfort.',
+        ctaLabel: 'Explore IBS & Bloating'
+      },
+      {
+        to: '/gut-health/acidity-gerd',
+        tag: 'ACIDITY & DIGESTIVE DISCOMFORT',
+        title: 'Acidity & Digestive Discomfort',
+        desc: 'Explore food choices and everyday eating habits that may influence upper digestive comfort.',
+        ctaLabel: 'Explore Acidity & Digestive Discomfort'
+      },
+      {
+        to: '/gut-health/constipation-digestion',
+        tag: 'CONSTIPATION & BOWEL REGULARITY',
+        title: 'Constipation & Bowel Regularity',
+        desc: 'Read about dietary fibre, hydration, food variety and everyday bowel habits.',
+        ctaLabel: 'Explore Constipation & Bowel Regularity'
+      },
+      {
+        to: '/gut-health',
+        tag: 'GUT HEALTH HUB',
+        title: 'All Gut Health Resources',
+        desc: 'Explore all digestive wellness programmes, guidance and nutrition education resources.',
+        ctaLabel: 'View All Gut Health Resources',
+        isHub: true
+      }
+    ],
+    ctaEyebrow: 'GET STARTED',
     ctaHeadline: 'Practical Nutrition Guidance Starts with Everyday Food Choices',
+    ctaHeadlineHighlight: '',
     ctaText: 'Speak with Meenu Balaji about your nutrition goals, dietary preferences and the type of food guidance you are looking for.',
+    ctaPrimaryText: 'Book a Free 10-Minute Discovery Call',
+    ctaSecondaryText: '',
+    whatToExpect: {
+      title: 'What to Expect',
+      items: [
+        {
+          step: '01',
+          title: 'Personalised Nutrition Discussion',
+          desc: 'Discuss your food preferences, dietary habits and nutrition goals.'
+        },
+        {
+          step: '02',
+          title: 'Practical Food Guidance',
+          desc: 'Explore suitable food choices, ingredient alternatives and balanced meal ideas.'
+        },
+        {
+          step: '03',
+          title: 'Ongoing Nutrition Education',
+          desc: 'Receive guidance to help make everyday food choices more manageable and sustainable.'
+        }
+      ]
+    },
+    aboutSection: {
+      title: 'About Pragmatic Nutrition',
+      name: 'Meenu Balaji, M.H.Sc. Food Science & Nutrition',
+      role: 'Founder & Chief Nutritionist, Pragmatic Nutrition',
+      experience: '14+ years of nutrition practice across India, the UK and New Zealand.',
+      summary:
+        'Pragmatic Nutrition provides evidence-informed nutrition education and practical food guidance, with an emphasis on gut health, sports nutrition and culturally familiar eating patterns.'
+    },
+    disclaimerTitle: 'Important Information',
     disclaimer: [
       'Pragmatic Nutrition provides general nutrition education and food-related wellness guidance. This service does not diagnose or treat coeliac disease, SIBO, food allergies, intestinal disorders or other medical conditions. It does not replace medical assessment, diagnosis or treatment.',
       'If you experience symptoms that may indicate coeliac disease, a food allergy or another medical condition, consult an appropriately qualified healthcare professional. Do not undertake extensive food exclusions or delay medical testing based on information on this website.'

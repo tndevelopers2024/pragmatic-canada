@@ -55,14 +55,16 @@ export default function CtaBand({
                 <ArrowRight size={16} strokeWidth={2.2} aria-hidden="true" className="cta-arrow-icon" />
               </button>
 
-              <a
-                className="clinical-btn-secondary"
-                href={emailLink('Hi Meenu, I would like to explore your nutrition consultation programs.')}
-                aria-label={secondaryCtaText}
-              >
-                <Mail size={17} aria-hidden="true" />
-                <span>{secondaryCtaText}</span>
-              </a>
+              {secondaryCtaText && (
+                <a
+                  className="clinical-btn-secondary"
+                  href={emailLink('Hi Meenu, I would like to explore your nutrition consultation programs.')}
+                  aria-label={secondaryCtaText}
+                >
+                  <Mail size={17} aria-hidden="true" />
+                  <span>{secondaryCtaText}</span>
+                </a>
+              )}
             </div>
 
             {trustStatement && (
