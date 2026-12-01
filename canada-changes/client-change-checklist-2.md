@@ -1179,3 +1179,64 @@
 <!-- approval: pending -->
 
 ---
+<a id="website-edits-adhd-hero-badge-remove"></a>
+
+> Website edits.docx — Remove ADHD Hero Badge Pill (/more-care/adhd-nutrition)  
+> Removed the `.condition-badge-wrap` pill containing `NEURODIVERSITY, GUT-BRAIN & FOCUS PROTOCOL` from the ADHD Nutrition hero (`frontend/src/components/PageHero.jsx`, `frontend/src/data/pageHeroes.js`):
+> - Component & Config: Guarded `config.customHero.badge` rendering in `PageHero.jsx` and removed `badge: 'NEURODIVERSITY, GUT-BRAIN & FOCUS PROTOCOL'` from `/more-care/adhd-nutrition` in `pageHeroes.js` so `<div class="condition-badge-wrap">...</div>` is omitted from the rendered hero.
+> - Preservation: Left the H1, H2, body copy, guidance list, Child & Teen Nutrition CTA, hero image, and all other pages unchanged.
+
+<a id="website-edits-adhd-hero-badge-remove-before-and-after"></a>
+
+| Before | After |
+| --- | --- |
+| ![Before](screenshots/2026-12-01-docx-adhd-badge-remove-before.png) | ![After](screenshots/2026-12-01-docx-adhd-badge-remove-after.png) |
+
+`/more-care/adhd-nutrition`
+
+- [x] Done · 2026-12-01
+
+<!-- approval: pending -->
+
+---
+<a id="website-edits-adhd-hero-h1-remove"></a>
+
+> Website edits.docx — Remove ADHD Hero H1 Heading (/more-care/adhd-nutrition)  
+> Removed `<h1 class="condition-hero-title">ADHD and Nutrition: What Parents Should Know</h1>` from the ADHD Nutrition hero (`frontend/src/components/PageHero.jsx`, `frontend/src/data/pageHeroes.js`):
+> - Component & Config: Guarded `config.customHero.heading` rendering in `PageHero.jsx` and removed `heading: 'ADHD and Nutrition: What Parents Should Know'` from `/more-care/adhd-nutrition` in `pageHeroes.js` so `<h1 class="condition-hero-title">...</h1>` is omitted from the rendered hero.
+> - Preservation: Kept the breadcrumbs, `Understanding Food, Appetite and Mealtime Routines in Children with ADHD` subheading, body paragraphs, guidance list, Child & Teen Nutrition CTA, hero image, and all other pages unchanged.
+
+<a id="website-edits-adhd-hero-h1-remove-before-and-after"></a>
+
+| Before | After |
+| --- | --- |
+| ![Before](screenshots/2026-12-01-docx-adhd-h1-remove-before.png) | ![After](screenshots/2026-12-01-docx-adhd-h1-remove-after.png) |
+
+`/more-care/adhd-nutrition`
+
+- [x] Done · 2026-12-01
+
+<!-- approval: pending -->
+
+---
+<a id="website-edits-adhd-hero-title-update"></a>
+
+> Website edits.docx — Promote ADHD Hero Subheading to `<h1>` Hero Title (/more-care/adhd-nutrition)  
+> Replaced `<h2 class="adhd-hero-subheading">Understanding Food, Appetite and Mealtime Routines in Children with ADHD</h2>` with `<h1 class="condition-hero-title">Understanding Food, Appetite and Mealtime Routines in Children with ADHD</h1>` matching the Child & Teen Nutrition reference hero title (`frontend/src/components/PageHero.jsx`, `frontend/src/data/pageHeroes.js`, `frontend/src/index.css`):
+> - Semantic Tag & Class Update: Removed `<h2 className="adhd-hero-subheading">` in `PageHero.jsx` and moved `Understanding Food, Appetite and Mealtime Routines in Children with ADHD` to `customHero.heading` in `pageHeroes.js`, rendering `<h1 className="condition-hero-title">...</h1>`.
+> - Typography & Spacing Alignment: Removed the legacy `.condition-hero-content--adhd .condition-hero-title` (`margin-bottom: 12px`) override and unused `.adhd-hero-subheading` styles from `frontend/src/index.css` so the heading inherits the exact font family (`var(--font-serif)`), fluid size (`clamp(1.85rem, 3.1vw, 2.75rem)`), weight (`700`), line height (`1.18`), color (`#17332C`), and `16px` bottom margin of the reference Child & Teen Nutrition `.condition-hero-title`.
+> - Responsive Verification: Verified clean desktop (`1440px`), tablet (`820px`), and mobile (`515px`) rendering with no other content, sections, or layouts modified.
+
+<a id="website-edits-adhd-hero-title-update-before-and-after"></a>
+
+| Before | After |
+| --- | --- |
+| ![Before](screenshots/2026-12-01-docx-adhd-hero-title-update-before.png) | ![After](screenshots/2026-12-01-docx-adhd-hero-title-update-after.png) |
+
+`/more-care/adhd-nutrition`
+
+- [x] Done · 2026-12-01
+
+<!-- approval: pending -->
+
+---
