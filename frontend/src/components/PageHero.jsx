@@ -69,12 +69,17 @@ export default function PageHero({
   const resolvedSubtitle = dynamic
     ? subtitle || blurb || config?.subtitle
     : config?.subtitle || subtitle || blurb
-  const resolvedBadge =
-    badge ||
-    config?.badge ||
-    (typeof resolvedTitle === 'string'
-      ? resolvedTitle.split(':')[0].toUpperCase()
-      : 'PRAGMATIC NUTRITION')
+  const hasExplicitEmptyBadge =
+    badge === null ||
+    badge === '' ||
+    (badge === undefined && (config?.badge === null || config?.badge === ''))
+  const resolvedBadge = hasExplicitEmptyBadge
+    ? null
+    : badge ||
+      config?.badge ||
+      (typeof resolvedTitle === 'string'
+        ? resolvedTitle.split(':')[0].toUpperCase()
+        : 'PRAGMATIC NUTRITION')
   const resolvedBreadcrumb =
     breadcrumb ||
     config?.breadcrumb ||
@@ -145,10 +150,12 @@ export default function PageHero({
 
         <div className="condition-hero-grid">
           <div className="condition-hero-content">
-            <div className="condition-badge-wrap">
-              <span className="condition-badge-dot" aria-hidden="true" />
-              <span className="condition-badge-text">{resolvedBadge}</span>
-            </div>
+            {resolvedBadge && (
+              <div className="condition-badge-wrap">
+                <span className="condition-badge-dot" aria-hidden="true" />
+                <span className="condition-badge-text">{resolvedBadge}</span>
+              </div>
+            )}
 
             <h1 className="condition-hero-title">{resolvedTitle}</h1>
             {resolvedSubtitle && (

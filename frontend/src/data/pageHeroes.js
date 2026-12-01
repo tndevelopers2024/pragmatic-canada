@@ -128,16 +128,16 @@ export const PAGE_HEROES = {
   '/gut-health-recipes': {
     parent: { label: 'Gut Health', to: '/gut-health' },
     breadcrumb: 'GUT HEALTH RECIPES',
-    badge: 'DIETITIAN-CRAFTED GUT-FRIENDLY KITCHEN',
-    title: 'Gut Health Recipes: Nourishing Whole-Food Dishes for Calm Digestion',
+    badge: null,
+    title: 'Practical, Whole-Food Recipes for Everyday Eating',
     subtitle:
-      'Wholesome gluten-free, plant-based, lactose-free, and refined-sugar-free recipes formulated to feed beneficial gut bacteria without triggering post-meal bloating or heaviness.',
-    primaryCta: { label: 'Book Free Discovery Call', action: 'book' },
-    secondaryCta: { label: 'Check Your Gut Score', to: '/gut-health-checker', icon: 'Activity' },
+      'Explore simple, nourishing recipes made with familiar ingredients and practical preparation methods. From gluten-free Indian dishes and plant-based alternatives to homemade spreads and breakfast ideas, find inspiration for everyday meals that suit different food preferences. Our recipes focus on variety, accessible ingredients and enjoyable home cooking, with options for people exploring gluten-free, dairy-free, vegan and other dietary preferences.',
+    primaryCta: { label: 'Book a Free Discovery Call', action: 'book' },
+    secondaryCta: { label: 'Explore the Gut Health Checker', to: '/gut-health-checker', icon: 'Activity' },
     emailMessage: 'Hi Meenu, I explored your gut health recipes and want a personalised gut-friendly meal plan.',
     trustItems: [
-      '8 Dietitian-Tested Whole-Food Recipes',
-      'Gluten-Free & Microbiome-Friendly',
+      '8 Practical Whole-Food Recipes',
+      'Gluten-Free and Plant-Based Options',
       'Simple Everyday Ingredients'
     ],
     image: '/images/heroes/stock/gut-recipes-hub.jpg',
@@ -207,30 +207,31 @@ export const PAGE_HEROES = {
   '/sports-nutrition/youth-teen-athletes': {
     parent: { label: 'Sports Nutrition', to: '/sports-nutrition' },
     breadcrumb: 'YOUTH & TEEN ATHLETE NUTRITION',
-    badge: 'ADOLESCENT & JUNIOR ATHLETE FUELLING',
-    title: 'Youth & Teen Athletes: Growth-Safe Fuelling for School & Academy Sport',
+    badge: null,
+    title: 'Practical Sports Nutrition for School, Training & Competition',
     subtitle:
-      'Young athletes cannot train hard on adult calorie-cutting diets. We protect linear height growth, bone density, immunity, and exam focus while fuelling early-morning sessions and tournaments.',
-    primaryCta: { label: 'Book Parent Discovery Call', action: 'book' },
-    secondaryCta: { label: 'Explore Competitive Athlete Care', to: '/sports-nutrition/competitive-athletes', icon: 'Trophy' },
+      "Young athletes balance school, demanding training schedules, competitions and everyday life. Their food choices need to provide sufficient energy, carbohydrates, protein, fluids and a variety of nutrients to support training demands and recovery. At Pragmatic Nutrition, we provide practical sports nutrition guidance for junior and adolescent athletes. From early-morning swimming sessions and academy training to tournament preparation, the focus is on appropriate fuelling, balanced meals and realistic food choices that fit the athlete's schedule. We work with athletes and parents to make nutrition manageable, using familiar foods and practical meal ideas rather than restrictive diets or unnecessary supplements.",
+    primaryCta: { label: 'Book a Parent Discovery Call', action: 'book' },
+    secondaryCta: { label: 'Explore Sports Nutrition Programmes', to: '/sports-nutrition', icon: 'Trophy' },
     emailMessage: 'Hi Meenu, I am looking for sports nutrition guidance for my child or teen athlete.',
     trustItems: [
-      'Growth, Bone & Puberty Safe',
-      'School Tiffin & Early-Training Plans',
-      'Trusted by National Junior Champions'
+      'Age-appropriate sports nutrition guidance',
+      'School meals and early-training fuelling',
+      'Competition and recovery nutrition',
+      'Experience supporting junior competitive athletes'
     ],
     image: '/images/heroes/stock/youth-athletes.jpg',
     imageAlt: 'Competitive swimmers training in lane pool during practice session',
-    imageCaption: 'Growth-Safe Adolescent Athletic Fuelling'
+    imageCaption: 'Practical Adolescent Athletic Fuelling'
   },
 
   '/sports-nutrition/competitive-athletes': {
     parent: { label: 'Sports Nutrition', to: '/sports-nutrition' },
     breadcrumb: 'COMPETITIVE ATHLETE PROTOCOL',
-    badge: 'ELITE & TOURNAMENT PERFORMANCE PROTOCOL',
-    title: 'Competitive Athletes: Precision Macros, Sweat Strategy & Peak Taper',
+    badge: null,
+    title: 'Practical Sports Nutrition for Training, Recovery & Competition',
     subtitle:
-      'When fractions of a second or weight-class discipline decide podiums, guesswork costs medals. Precision carbohydrate loading, sweat-electrolyte calibration, travel nutrition, and GI-safe race fuelling.',
+      "Competitive sport places specific demands on energy intake, meal timing, hydration and recovery. Nutrition needs also vary considerably between sports, training schedules and individual athletes. At Pragmatic Nutrition, we provide individualised sports nutrition guidance for athletes who want to make their everyday food choices work better around training, competition and recovery. Our approach combines evidence-informed nutrition principles with practical meal planning, familiar foods and the realities of an athlete's training schedule. The aim is to help athletes build consistent eating habits that support their sporting commitments without unnecessary restriction or complicated food rules.",
     primaryCta: { label: 'Book Performance Consultation', action: 'book' },
     secondaryCta: { label: 'See Champion Case Studies', to: '/results', icon: 'Trophy' },
     emailMessage: 'Hi Meenu, I am preparing for upcoming competitions and need an elite sports nutrition strategy.',
@@ -266,17 +267,20 @@ export const PAGE_HEROES = {
   '/more-care/child-teen-nutrition': {
     parent: { label: 'More Care', to: '/more-care' },
     breadcrumb: 'CHILD & TEEN NUTRITION',
-    badge: 'PAEDIATRIC & ADOLESCENT NUTRITION CARE',
-    title: 'Child & Teen Nutrition: Stress-Free Meals for Growth, Immunity & Focus',
+    badge: null,
+    title: 'Child & Teen Nutrition: Practical Food Guidance for Stress-Free Mealtimes',
     subtitle:
-      'From picky eating and slow weight gain to teenage energy slumps and micronutrient gaps. Practical, kid-approved Indian tiffin and family meal strategies without dinner-table battles.',
-    primaryCta: { label: 'Book Parent Discovery Call', action: 'book' },
-    secondaryCta: { label: 'Explore ADHD Child Nutrition', to: '/more-care/adhd-nutrition', icon: 'HeartHandshake' },
+      'Helping children develop a positive relationship with food starts with everyday family routines. From selective eating and limited food variety to school lunches, after-school snacks and teenage eating habits, parents often need practical guidance that works in real life. At Pragmatic Nutrition, we help families make everyday food choices more varied, balanced and manageable, using familiar foods, including Indian meals. Our approach is centred on stress-free mealtimes, practical family food habits and age-appropriate nutrition education without unnecessary food rules or pressure at the table.',
+    primaryCta: { label: 'Book a Parent Discovery Call', action: 'book' },
+    secondaryCta: { label: 'Explore Child & Teen Nutrition', to: '/more-care/child-teen-nutrition#who-is-this-for', icon: 'HeartHandshake' },
     emailMessage: 'Hi Meenu, I would like personalised nutrition support for my child or teenager.',
     trustItems: [
-      'Picky Eating & Growth Milestones',
-      'Practical School Tiffin Frameworks',
-      'Zero Food Guilt or Mealtime Pressure'
+      'Selective and picky eating',
+      'School tiffin and lunchbox ideas',
+      'Balanced family meals',
+      'Food variety and introducing new foods',
+      'Everyday nutrition for active children and teenagers',
+      'Practical meal routines for busy families'
     ],
     image: '/images/heroes/stock/child-teen.jpg',
     imageAlt: 'Smiling young child enjoying a nutritious plate of beans and rice',
