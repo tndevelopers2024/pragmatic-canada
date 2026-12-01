@@ -65,52 +65,246 @@
   "weight-loss": {
     "label": "Weight Loss",
     "description": "Sustainable weight management without crash diets.",
+    "practicalApproach": {
+      "title": "A Practical Approach to Weight Management",
+      "paragraphs": [
+        "Weight management is influenced by several factors, including eating patterns, food preferences, daily routines, activity, sleep and individual circumstances.",
+        "There is no single meal plan that works for everyone. Our approach focuses on helping you understand your everyday food choices and develop habits that are realistic and sustainable.",
+        "We consider:"
+      ],
+      "considerations": [
+        "Your usual eating patterns and food preferences.",
+        "Cultural and regional food habits.",
+        "Work schedules, travel and dining-out routines.",
+        "Meal structure and food variety.",
+        "Everyday activity and lifestyle habits.",
+        "Your personal nutrition goals."
+      ],
+      "closing": "The emphasis is on building consistency rather than following short-term diets.",
+      "ctaText": "Book a Discovery Call"
+    },
+    "realLife": {
+      "title": "Nutrition That Fits Real Life",
+      "items": [
+        {
+          "title": "Eating at Work",
+          "description": "Plan practical meals and snacks around busy workdays, meetings and unpredictable schedules."
+        },
+        {
+          "title": "Dining Out",
+          "description": "Learn how to make balanced food choices at restaurants without avoiding social occasions."
+        },
+        {
+          "title": "Indian Food and Family Meals",
+          "description": "Build practical meals around familiar Indian ingredients, regional cuisines and family cooking habits."
+        },
+        {
+          "title": "Travel and Changing Routines",
+          "description": "Think ahead about meal options when travelling, attending events or managing irregular schedules."
+        },
+        {
+          "title": "Food Preferences",
+          "description": "Develop a flexible approach that considers the foods you enjoy rather than relying on rigid meal charts."
+        }
+      ]
+    },
+    "testimonial": {
+      "heading": "What People Say About Working with Meenu",
+      "quote": "\"I lost 14 kg in 12 weeks. As a working professional, I eat out every day. But Meenu gave me practical strategies that actually worked. I would recommend her to anyone wanting real, sustainable weight loss.\"",
+      "name": "Ankit",
+      "role": "Media Design Professional, Chennai",
+      "disclaimer": "Individual client experience. Results vary according to individual circumstances and are not guaranteed."
+    },
+    "closingConsultation": {
+      "heading": "Start with a Conversation",
+      "lead": "Your food choices should work with your everyday life.",
+      "description": "If you are looking for practical guidance to build more balanced eating habits and work towards your personal nutrition goals, get in touch with Pragmatic Nutrition.",
+      "buttonText": "Book a Discovery Call",
+      "disclaimer": "Nutrition education complements, but does not replace, medical care. Individuals with diagnosed medical conditions or specific therapeutic dietary requirements should consult an appropriately regulated healthcare professional."
+    },
     "intro": [
-      "Practical nutrition support for people aiming for sustainable weight loss and better overall health.",
-      "Food preferences, cultural eating habits, daily routines and weight goals are considered when developing your nutrition strategy."
+      "Weight management is influenced by several factors, including eating patterns, food preferences, daily routines, activity, sleep and individual circumstances.",
+      "There is no single meal plan that works for everyone. Our approach focuses on helping you understand your everyday food choices and develop habits that are realistic and sustainable.",
+      "We consider:"
     ],
     "sections": [
       {
-        "title": "A personalised approach",
+        "title": "Individualised Nutrition Guidance",
         "paragraphs": [
-          "Your plan is built around your health history, food habits, lifestyle and relevant health data. Rather than prescribing the same meal plan to everyone with diabetes, the strategy can evolve as your needs change.",
-          "The emphasis is on:",
-          "Understand → Personalise → Implement → Review → Adjust",
-          "This allows nutrition recommendations to become more practical and sustainable over time."
+          "A practical nutrition plan should fit into your existing lifestyle rather than requiring you to reorganise your entire life around food.",
+          "Our approach follows five stages:"
+        ],
+        "stages": [
+          {
+            "step": 1,
+            "title": "Understand",
+            "description": "Discuss your food preferences, daily routines, lifestyle and nutrition goals."
+          },
+          {
+            "step": 2,
+            "title": "Personalise",
+            "description": "Develop practical food and meal-planning suggestions that reflect your preferences and everyday circumstances."
+          },
+          {
+            "step": 3,
+            "title": "Implement",
+            "description": "Put realistic changes into practice using familiar foods and manageable routines."
+          },
+          {
+            "step": 4,
+            "title": "Review",
+            "description": "Discuss what is working, what is difficult and where you need additional guidance."
+          },
+          {
+            "step": 5,
+            "title": "Adjust",
+            "description": "Refine everyday food choices and routines as your circumstances and preferences change."
+          }
         ]
       },
       {
-        "title": "Weight management and metabolic health",
+        "title": "Everyday Nutrition for Sustainable Weight Management",
+        "intro": "A balanced eating pattern involves more than simply reducing portion sizes or avoiding certain foods.",
+        "leadIn": "Our food education approach focuses on:",
+        "checklist": [
+          {
+            "term": "Balanced meals:",
+            "description": "Including appropriate combinations of grains, protein-rich foods, vegetables and other food groups."
+          },
+          {
+            "term": "Food variety:",
+            "description": "Making room for different foods and ingredients across the week."
+          },
+          {
+            "term": "Fibre-rich choices:",
+            "description": "Including vegetables, fruits, pulses, legumes and whole grains as appropriate."
+          },
+          {
+            "term": "Meal structure:",
+            "description": "Developing eating routines that suit your workday, appetite and lifestyle."
+          },
+          {
+            "term": "Practical portions:",
+            "description": "Understanding portions in the context of individual preferences and everyday meals."
+          },
+          {
+            "term": "Dining out:",
+            "description": "Making informed food choices when eating at restaurants or ordering meals."
+          },
+          {
+            "term": "Consistency:",
+            "description": "Building habits that can be maintained beyond a short-term programme."
+          }
+        ],
+        "closing": "The goal is to make everyday eating more manageable, balanced and sustainable without unnecessary restrictions.",
         "paragraphs": [
-          "Metabolic health is not one condition. It is the foundation that connects blood sugar control, hormonal balance, lipid levels, digestion, and body composition.",
-          "Nutrition support focuses on:",
-          "Improving insulin response",
-          "Supporting hormonal regulation",
-          "Reducing metabolic stress",
-          "Enhancing nutrient absorption",
-          "Creating sustainable eating patterns",
-          "Weight changes are addressed as a result of improved metabolic function, not through restrictive or short-term dieting."
+          "A balanced eating pattern involves more than simply reducing portion sizes or avoiding certain foods.",
+          "Our food education approach focuses on:",
+          "Balanced meals: Including appropriate combinations of grains, protein-rich foods, vegetables and other food groups.",
+          "Food variety: Making room for different foods and ingredients across the week.",
+          "Fibre-rich choices: Including vegetables, fruits, pulses, legumes and whole grains as appropriate.",
+          "Meal structure: Developing eating routines that suit your workday, appetite and lifestyle.",
+          "Practical portions: Understanding portions in the context of individual preferences and everyday meals.",
+          "Dining out: Making informed food choices when eating at restaurants or ordering meals.",
+          "Consistency: Building habits that can be maintained beyond a short-term programme.",
+          "The goal is to make everyday eating more manageable, balanced and sustainable without unnecessary restrictions."
         ]
       },
       {
-        "title": "Work with Meenu Balaji",
-        "paragraphs": [
-          "Meenu Balaji, Founder & Chief Nutritionist, Pragmatic Nutrition, brings more than 14 years of nutrition practice to personalised nutrition care. Credentials and experience include:",
+        "title": "Meet Meenu Balaji",
+        "intro": [
+          "Meenu Balaji, M.H.Sc. Food Science & Nutrition, is the Founder & Chief Nutritionist of Pragmatic Nutrition.",
+          "With over 14 years of nutrition practice across India, the UK and New Zealand, she brings an evidence-informed and practical approach to food education and everyday nutrition."
+        ],
+        "qualificationsLead": "Her qualifications and professional experience include:",
+        "qualifications": [
           "M.H.Sc. Food Science & Nutrition",
           "UGC NET JRF",
           "ICAR JRF",
-          "14+ years of professional practice",
           "ISSA Certified Sports Nutritionist",
           "Peer Reviewer, European Journal of Nutrition since 2017",
           "Harvard Medical School CME in Lifestyle Medicine",
-          "4,500+ clients",
-          "Experience working with clients in India and internationally",
-          "Her approach combines evidence-based nutrition with the practical realities of Indian food, family life, work and long-term adherence."
+          "Experience supporting clients across India and internationally"
+        ],
+        "closing": "Her approach combines nutrition science with the practical realities of Indian food, family meals, work schedules, travel and individual food preferences.",
+        "paragraphs": [
+          "Meenu Balaji, M.H.Sc. Food Science & Nutrition, is the Founder & Chief Nutritionist of Pragmatic Nutrition.",
+          "With over 14 years of nutrition practice across India, the UK and New Zealand, she brings an evidence-informed and practical approach to food education and everyday nutrition.",
+          "Her qualifications and professional experience include:",
+          "M.H.Sc. Food Science & Nutrition",
+          "UGC NET JRF",
+          "ICAR JRF",
+          "ISSA Certified Sports Nutritionist",
+          "Peer Reviewer, European Journal of Nutrition since 2017",
+          "Harvard Medical School CME in Lifestyle Medicine",
+          "Experience supporting clients across India and internationally",
+          "Her approach combines nutrition science with the practical realities of Indian food, family meals, work schedules, travel and individual food preferences."
         ]
       }
     ],
     "programs": [],
-    "faqs": [],
-    "resultCategory": "Weight Loss"
+    "faqs": [
+      {
+        "number": "01",
+        "question": "Can nutrition guidance help with weight management?",
+        "paragraphs": [
+          "General nutrition education can help people understand food choices, meal structure, food variety and everyday eating habits. Individual outcomes vary, and no particular amount of weight loss can be promised."
+        ]
+      },
+      {
+        "number": "02",
+        "question": "Do I need to follow a restrictive diet?",
+        "paragraphs": [
+          "No. Our approach focuses on practical food choices and balanced eating patterns rather than unnecessary food restrictions or crash diets."
+        ]
+      },
+      {
+        "number": "03",
+        "question": "Can I follow an Indian food-based plan?",
+        "paragraphs": [
+          "Yes. Food guidance can incorporate familiar Indian meals, regional ingredients, home cooking and individual food preferences."
+        ]
+      },
+      {
+        "number": "04",
+        "question": "Can I eat out while working towards my nutrition goals?",
+        "paragraphs": [
+          "Yes. Everyday food planning can include restaurant meals, workplace lunches, travel and social occasions. The aim is to develop practical choices that fit your routine."
+        ]
+      },
+      {
+        "number": "05",
+        "question": "Will I receive a personalised meal plan?",
+        "paragraphs": [
+          "Depending on the programme, you may receive individualised food guidance and practical meal-planning suggestions based on your preferences, routines and goals."
+        ]
+      },
+      {
+        "number": "06",
+        "question": "Do you provide medical weight-loss or obesity treatment?",
+        "paragraphs": [
+          "No. This service provides general nutrition education and food-planning guidance. It does not provide medical assessment, diagnosis, obesity treatment or therapeutic dietary management for medical conditions."
+        ]
+      },
+      {
+        "number": "07",
+        "question": "Can I book an online consultation from outside Canada?",
+        "paragraphs": [
+          "Availability depends on the programme and location. Contact Pragmatic Nutrition to discuss online consultation options."
+        ]
+      }
+    ],
+    "resultCategory": "Weight Loss",
+    "faqTail": [
+      "Have More Questions?",
+      "CONTACT US"
+    ],
+    "aboutPragmatic": {
+      "heading": "About Pragmatic Nutrition",
+      "practitioner": "Meenu Balaji, M.H.Sc. Food Science & Nutrition",
+      "designation": "Founder & Chief Nutritionist, Pragmatic Nutrition",
+      "experience": "14+ years of nutrition practice across India, the UK and New Zealand.",
+      "scopeStatement": "Pragmatic Nutrition provides general food and lifestyle education within the practitioner's qualifications and applicable professional scope. This service does not replace medical assessment, diagnosis or treatment."
+    }
   }
 }

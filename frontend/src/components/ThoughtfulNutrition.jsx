@@ -2,12 +2,20 @@ import { Link } from 'react-router-dom'
 import { ChevronRight, HeartHandshake } from 'lucide-react'
 import bgImage from '../assets/thoughtful-nutrition-bg.jpg'
 
+const THOUGHTFUL_PARAGRAPHS = [
+  'I believe good nutrition starts with understanding the person, not simply looking at a list of foods or handing out a meal plan.',
+  'People have different food preferences, health histories, routines, stress levels, sleep patterns and nutritional needs. Even when two people have similar concerns, the factors influencing their food choices and responses may be quite different.',
+  'My work involves understanding these differences and translating nutrition science into practical recommendations that make sense for the individual.',
+  'I also believe that nutrition advice should be proportionate. Not every concern requires an elaborate protocol, a long list of supplements or multiple interventions. Recommendations should have a clear purpose, be supported by appropriate evidence and fit the person\'s circumstances.',
+  'The aim is to make informed changes that people can understand, follow and adapt over time.'
+]
+
 export default function ThoughtfulNutrition() {
   return (
     <section
       className="thoughtful-nutrition-section"
       id="thoughtful-nutrition"
-      aria-label="Thoughtful Nutrition Starts with Understanding You"
+      aria-label="A Thoughtful, Individualised Approach to Nutrition"
     >
       <div className="thoughtful-nutrition-bg-wrap" aria-hidden="true">
         <img
@@ -26,14 +34,14 @@ export default function ThoughtfulNutrition() {
           <div className="thoughtful-nutrition-header">
             <span className="thoughtful-eyebrow">
               <HeartHandshake size={15} className="thoughtful-eyebrow-icon" />
-              EMPATHETIC, EVIDENCE-FIRST CARE
+              <span>EMPATHETIC, EVIDENCE-FIRST CARE</span>
             </span>
             <h2 className="thoughtful-title">
-              Thoughtful Nutrition Starts with Understanding You
+              A Thoughtful, Individualised Approach to Nutrition
             </h2>
           </div>
 
-          {/* Golden Pill CTA Button matching reference */}
+          {/* Golden Pill CTA Button */}
           <div className="thoughtful-cta-row">
             <Link
               to="/programs-pricing"
@@ -45,12 +53,19 @@ export default function ThoughtfulNutrition() {
             </Link>
           </div>
 
-          {/* Verbatim Body Paragraph */}
+          {/* Dotted Divider */}
+          <div className="thoughtful-nutrition-divider" aria-hidden="true" />
+
+          {/* Body Paragraphs */}
           <div className="thoughtful-body">
-            <p className="thoughtful-body-text">
-              <strong className="thoughtful-opening-prompt">Why work with me? </strong>
-              Because I've been where you might be right now. I've dealt with my own health struggles — weight, gut issues, a chronic condition I've managed for over 16 years. If diet and lifestyle changes could bring me back to feeling like myself, I believe they can do the same for you.
-            </p>
+            {THOUGHTFUL_PARAGRAPHS.map((p, idx) => (
+              <p
+                key={idx}
+                className={idx === 0 ? 'thoughtful-body-lead' : 'thoughtful-body-text'}
+              >
+                {p}
+              </p>
+            ))}
           </div>
 
         </div>

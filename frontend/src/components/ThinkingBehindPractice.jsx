@@ -1,48 +1,70 @@
-import { BookOpen, Sparkles, Leaf, Activity } from 'lucide-react'
+import { BookOpen, Search, Leaf, UserRound, House, Activity } from 'lucide-react'
 
 const PILLARS = [
   {
     id: 'evidence',
-    title: 'Evidence, without losing practicality',
+    title: 'Evidence Informed, With Room for Individual Differences',
     icon: BookOpen,
     iconTheme: 'teal',
     number: '01',
     paragraphs: [
-      'I use peer-reviewed nutrition research to inform my work, but research alone does not tell you what a person should eat on Tuesday morning in an Indian household.',
-      "My role is to interpret the evidence, consider the individual's circumstances, and translate it into practical decisions."
+      'I use peer-reviewed nutrition research to inform my work. However, research findings need to be interpreted in context.',
+      'A recommendation that is useful for one person may not be appropriate for another. I consider the strength and limitations of the available evidence alongside individual circumstances before applying it to everyday food choices.'
     ]
   },
   {
-    id: 'personalisation',
-    title: 'Personalisation, not templates',
-    icon: Sparkles,
+    id: 'understanding',
+    title: 'Understanding Before Recommending',
+    icon: Search,
     iconTheme: 'amber',
     number: '02',
     paragraphs: [
-      'There is no universal "gut diet" or athlete meal plan. Two people with the same symptom, diagnosis or sport may have very different nutritional requirements.',
-      'Plans are therefore built around the individual rather than selected from a fixed template.'
+      'Symptoms, food preferences and nutritional needs can have different contributing factors. I avoid assuming that one food, supplement or dietary approach is the answer for everyone.',
+      "Understanding the person's history and circumstances helps make recommendations more relevant."
     ]
   },
   {
-    id: 'real-life',
-    title: 'Built for Real Life',
+    id: 'food-first',
+    title: 'Food-First and Practical',
     icon: Leaf,
     iconTheme: 'mint',
     number: '03',
     paragraphs: [
-      'Nutrition has to work outside the consultation room.',
-      'I adapt recommendations to Indian food patterns, family routines, work schedules, travel, training and the foods people actually enjoy and can access.'
+      'I prioritise food choices, dietary variety and nutritional adequacy. Supplements may be considered when there is a reasonable nutritional basis for doing so, but they are not automatically included in every plan.',
+      "Recommendations should be useful, accessible and compatible with the person's usual eating habits."
+    ]
+  },
+  {
+    id: 'personalisation',
+    title: 'Personalisation Rather Than Templates',
+    icon: UserRound,
+    iconTheme: 'teal',
+    number: '04',
+    paragraphs: [
+      'There is no single gut-health diet or universal athlete meal plan.',
+      'Two people with similar concerns or training demands may have different nutritional requirements. Plans are adapted to individual preferences, food tolerance, activity, routines and practical needs.'
+    ]
+  },
+  {
+    id: 'real-life',
+    title: 'Built Around Real Life',
+    icon: House,
+    iconTheme: 'amber',
+    number: '05',
+    paragraphs: [
+      'Nutrition needs to work beyond the consultation.',
+      "I consider Indian food patterns, family meals, work schedules, travel, training commitments, food availability and the individual's ability to make changes consistently."
     ]
   },
   {
     id: 'behaviour',
-    title: 'Behaviour Based Change & Habit Modification',
+    title: 'Sustainable Behaviour Change',
     icon: Activity,
-    iconTheme: 'teal',
-    number: '04',
+    iconTheme: 'mint',
+    number: '06',
     paragraphs: [
-      'Building sustainable nutrition habits through personalised, behaviour-based strategies that address eating patterns, routines, and barriers to change.',
-      'Translating nutrition knowledge into practical, consistent actions that support long-term gut health, sports performance, and overall well-being.'
+      'Knowing what to eat and being able to follow it consistently are not always the same thing.',
+      'I consider eating patterns, daily routines, practical barriers and individual preferences when helping people make changes. The focus is on building habits that can be maintained rather than relying on short-term motivation or rigid rules.'
     ]
   }
 ]
@@ -63,7 +85,7 @@ export default function ThinkingBehindPractice() {
           <p className="thinking-practice-lead">Nutrition should work in real life.</p>
         </div>
 
-        {/* 4-Pillar Modern Card Grid */}
+        {/* 6-Pillar Modern Card Grid */}
         <div className="thinking-practice-grid">
           {PILLARS.map((pillar) => {
             const Icon = pillar.icon
@@ -83,16 +105,7 @@ export default function ThinkingBehindPractice() {
 
                 <div className="thinking-card-body">
                   {pillar.paragraphs.map((p, idx) => (
-                    <p
-                      key={idx}
-                      className={
-                        idx === 0 && pillar.id === 'real-life'
-                          ? 'thinking-lead-sentence'
-                          : ''
-                      }
-                    >
-                      {p}
-                    </p>
+                    <p key={idx}>{p}</p>
                   ))}
                 </div>
               </article>

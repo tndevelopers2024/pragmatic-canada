@@ -1,103 +1,84 @@
 {
   "sourceUrl": "https://www.pragmaticnutritionist.com/",
-  "testimonialsTitle": "What People Say About Working with Meenu",
   "testimonialsEyebrow": "REAL CLIENTS REAL OUTCOMES",
-  "rating": "4.9",
-  "ratingLabel": "4500 + verified clients",
+  "testimonialsTitle": "Client Experiences & Testimonials",
+  "disclaimer": "Testimonials reflect individual experiences and opinions. They do not guarantee similar outcomes for others.",
   "testimonials": [
     {
+      "category": "Sustainable Weight Management",
+      "initials": "SB",
+      "client": "Sadhika Bhogapurapu",
       "paragraphs": [
-        "\"Meenu is a highly competent nutritionist, who has the ability to convey complex information into education material that patients can understand and will endeavour to comply with.",
-        "Meenu's knowledge in the field is outstanding and its relationship with exercise has been beneficial.",
-        "We were very impressed with her depth of knowledge in adolescent nutrition and its direct relation to athletic performance. We have applied her frameworks with great effect in our adolescent population.\""
+        "I had a wonderful experience with Meenu throughout my weight loss journey. She guided me with great care and provided meal plans perfectly tailored to my needs and lifestyle. Her approach was practical, easy to follow, and very motivating. Thanks to her guidance, I was able to stay consistent and see positive results. She is extremely supportive, knowledgeable, and always available to clarify doubts. Highly recommended for anyone looking for a healthy and sustainable weight loss journey!"
       ],
-      "category": "Sports Nutrition",
+      "reviewLink": {
+        "label": "View Google Review",
+        "url": "https://www.google.com/maps/contrib/103421507814799779806/reviews?hl=en-GB"
+      }
+    },
+    {
+      "category": "Gut Health & Everyday Nutrition",
+      "initials": "KK",
+      "client": "Komal Kankaria",
+      "paragraphs": [
+        "Meenu has been very considerate of my Jain background and gave me simple dietary changes, along with useful insights on meal timings and a few lifestyle changes. The experience has been an eye-opener, and I am very grateful to have connected with her."
+      ],
+      "editorialNote": "Edited for length and to focus on the client's experience of nutrition guidance."
+    },
+    {
+      "category": "Child & Family Nutrition",
+      "initials": "PC",
+      "client": "Parent of a child client",
+      "paragraphs": [
+        "We are grateful for your support and expertise. You made us feel comfortable, answered all our questions patiently, and created a nutrition plan that suited our child's needs perfectly. Your encouragement has given us confidence in building healthier eating habits. Thank you so much ma'am!"
+      ]
+    },
+    {
+      "category": "Sports Nutrition & Professional Feedback",
       "initials": "VV",
-      "name": "Vijay Vallabh",
-      "role": "Wellington Sports Medicine,  New Zealand"
-    },
-    {
+      "client": "Vijay Vallabh",
+      "organisation": "Wellington Sports Medicine, New Zealand",
       "paragraphs": [
-        "\"I lost 14 kg in 12 weeks. As a working professional, I eat out every day. But Meenu gave me practical strategies that actually worked. I would recommend her to anyone wanting real, sustainable weight loss.\""
-      ],
-      "category": "Weight Loss",
-      "initials": "AK",
-      "name": "Ankit",
-      "role": "Media Design Professional, Chennai"
-    },
-    {
-      "paragraphs": [
-        "\"Consulted Meenu for severe acidity and gut issues. She gave a tailor-made 12-week plan around my preferences,  the changes were minimal but the results were remarkable.\""
-      ],
-      "category": "Gut Health",
-      "initials": "SM",
-      "name": "Shobha Manoharan",
-      "role": "Chennai"
-    },
-    {
-      "paragraphs": [
-        "\"My PCOS symptoms improved in just 5–6 weeks. No more migraines. My menstrual health is better, acne reduced, and the plan was completely flexible around my life.",
-        "My foods craving reduce too.\""
-      ],
-      "category": "PCOS",
-      "initials": "AK",
-      "name": "Amirtha",
-      "role": "Software Professional, Bengaluru"
-    },
-    {
-      "paragraphs": [
-        "\"HbA1C reduced from 7.1 to 6.8 in just 4 weeks. I joined the 3 months diabetes plan with Meenu.",
-        "I'm very happy with the results. The diet was simple and easy."
-      ],
-      "category": "Diabetes",
-      "initials": "VP",
-      "name": "Prabhakaran",
-      "role": "Trichy"
-    },
-    {
-      "paragraphs": [
-        "\"Meenu has been a constant guide and a major contributor to Charitha's national gold. Her nutrition strategy helped improve Charitha's PB from 27.8s to 27.02s, outperforming Olympic-level swimmers\""
-      ],
-      "category": "Sports Nutrition",
-      "initials": "SM",
-      "name": "Dr. Smriti",
-      "role": "Homeopathy Doctor, Bangalore"
+        "Meenu is a highly competent nutritionist, who has the ability to convey complex information into education material that patients can understand and will endeavour to comply with. Meenu's knowledge in the field is outstanding and its relationship with exercise has been beneficial.",
+        "We were very impressed with her depth of knowledge in adolescent nutrition and its direct relation to athletic performance. We have applied her frameworks with great effect in our adolescent population."
+      ]
     }
   ],
-  "athletesTitle": "Performance That Speaks",
-  "athletesIntro": "Nutrition Support for Athletes competing at National & International events",
+  "athletesTitle": "Sporting Achievements",
+  "athletesIntro": "We are proud to showcase the dedication and achievements of athletes associated with Pragmatic Nutrition.",
+  "athletesDisclaimer": "These achievements reflect the athletes' dedication, training and competitive performance. They are not attributed solely to nutrition guidance.",
   "athletes": [
     {
       "sport": "Jiu-Jitsu",
-      "name": "SAI AMEYA",
+      "name": "Sai Ameya",
       "achievements": [
-        "Gold medal, IBJJF, Kuala Lampur International Open",
-        "Silver at AJP, Saudi Arabia"
+        "Gold medal – IBJJF Kuala Lumpur International Open",
+        "Silver medal – AJP Saudi Arabia"
       ],
       "image": "sai"
     },
     {
       "sport": "Swimming",
-      "name": "CHARITA PHANINDRANATH",
+      "name": "Charita Phanindranath",
       "achievements": [
-        "U17 National record holder-50m Freestyle- 26.04s",
-        "Asian Age group Championship 2026- 4th place, 50m free style"
+        "U17 National Record Holder – 50m Freestyle, 26.04 seconds",
+        "Fourth place – 50m Freestyle, Asian Age Group Championship 2026"
       ],
       "image": "charita"
     },
     {
       "sport": "Squash",
-      "name": "AAHANA SINGH",
+      "name": "Aahana Singh",
       "achievements": [
-        "GU17 Champion — Bengal Junior Open 2026"
+        "GU17 Champion – Bengal Junior Open 2026"
       ],
       "image": "aahana"
     },
     {
-      "sport": "UIPM-Pentathlon",
-      "name": "DHAIRYA SAMAHITA NAVEEN",
+      "sport": "UIPM Pentathlon",
+      "name": "Dhairya Samahita Naveen",
       "achievements": [
-        "2025 Silver Medal holder at the International Championship"
+        "Silver medal – International Championship 2025, UIPM Pentathlon"
       ],
       "image": "dhairya"
     }
@@ -107,5 +88,70 @@
     "Their nutrition matters as much as their training.",
     "Book A Free Discovery Call"
   ],
-  "disclaimer": "Results are based on client self-reported goal achievement and vary between individuals."
+  "servicesEyebrow": "NUTRITION SERVICES",
+  "servicesTitle": "Nutrition Support Across Different Needs",
+  "servicesIntro": "Our work includes practical nutrition guidance across several areas:",
+  "servicesClosing": "Explore our nutrition services to learn more about the guidance available in each area.",
+  "services": [
+    {
+      "number": "01",
+      "title": "Gut Health & Digestive Wellbeing",
+      "description": "Food choices, dietary variety, fibre intake and everyday digestive wellbeing.",
+      "icon": "Apple"
+    },
+    {
+      "number": "02",
+      "title": "Hormonal Wellness & Menopause Support",
+      "description": "Nutrition education around changing nutritional needs during perimenopause and menopause.",
+      "icon": "Heart"
+    },
+    {
+      "number": "03",
+      "title": "Sustainable Weight Management",
+      "description": "Balanced food choices and practical habits without extreme dieting.",
+      "icon": "Scale"
+    },
+    {
+      "number": "04",
+      "title": "Child & Teen Nutrition",
+      "description": "Family food guidance, food variety and stress-free mealtimes.",
+      "icon": "Users"
+    },
+    {
+      "number": "05",
+      "title": "Sports Nutrition",
+      "description": "Training nutrition, competition preparation, hydration and recovery nutrition.",
+      "icon": "Trophy"
+    }
+  ],
+  "aboutMeenu": {
+    "title": "About Meenu Balaji",
+    "intro": [
+      "Meenu Balaji, M.H.Sc. Food Science & Nutrition, is the Founder & Chief Nutritionist of Pragmatic Nutrition.",
+      "With over 14 years of nutrition practice across India, the UK and New Zealand, she brings an evidence-informed and practical approach to nutrition."
+    ],
+    "qualificationsIntro": "Her qualifications and professional experience include:",
+    "qualifications": [
+      "M.H.Sc. Food Science & Nutrition",
+      "UGC NET JRF",
+      "ICAR JRF",
+      "ISSA Certified Sports Nutritionist",
+      "Harvard Medical School CME in Lifestyle Medicine",
+      "Peer Reviewer, European Journal of Nutrition since 2017"
+    ],
+    "closing": "Her approach combines nutrition science with the practical realities of food preferences, cultural eating habits, family routines and sporting demands."
+  },
+  "journeyCta": {
+    "eyebrow": "Start Your Nutrition Journey",
+    "heading": "Start Your Nutrition Journey",
+    "description": "Whether you are looking for guidance around gut health, menopause nutrition, family food habits or sports nutrition, Pragmatic Nutrition focuses on practical food choices that fit your individual needs and everyday life.",
+    "buttonText": "Book a Discovery Call"
+  },
+  "disclaimerSection": {
+    "title": "Disclaimer",
+    "paragraphs": [
+      "Pragmatic Nutrition provides nutrition education and food guidance within the practitioner's qualifications and applicable professional scope. This does not replace medical assessment, diagnosis or treatment. Individuals requiring therapeutic diets or management of diagnosed medical conditions should consult an appropriately regulated healthcare professional.",
+      "Client testimonials reflect individual experiences and opinions, not guaranteed or typical outcomes. Sporting achievements are those of the athletes and are not presented as outcomes caused by nutrition guidance."
+    ]
+  }
 }

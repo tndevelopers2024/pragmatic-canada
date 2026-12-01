@@ -6,10 +6,19 @@
     "headingEnd": "Grounded in Real Life",
     "name": "MEENU BALAJI",
     "qualification": "M.H.Sc. Food Science & Nutrition",
-    "role": "Founder & Chief Nutritionist",
-    "practice": "14+ years of clinical practice across India, the UK & New Zealand",
-    "description": "Evidence-led practical nutrition for gut health and sports performance, shaped around Indian foods, individual needs and sustainable changes.",
-    "stats": "4,500+ clients | 14+ years of practice | 350+ nutritionists trained"
+    "paragraphs": [
+      "Meenu Balaji, M.H.Sc. Food Science & Nutrition, is the Founder & Chief Nutritionist of Pragmatic Nutrition.",
+      "\u00A0",
+      "With over 14 years of professional nutrition practice across India, the UK and New Zealand, Meenu brings together nutrition science, individual food preferences and practical lifestyle considerations to make nutrition more meaningful and manageable.",
+      "\u00A0",    
+      "Her work focuses on gut health, sports nutrition, child and family nutrition, and everyday dietary habits. Her approach is evidence-informed, individualised and shaped around the realities of how people eat and live."
+    ],
+    "badges": [
+      "M.H.Sc. Food Science & Nutrition",
+      "Peer Reviewer, European Journal of Nutrition",
+      "14+ Years of Professional Nutrition Practice"
+    ],
+    "showAwardCard": false
   },
   "expertise": {
     "title": "Two Areas of Focused Expertise",
