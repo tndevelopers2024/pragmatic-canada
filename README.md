@@ -5,7 +5,6 @@ React + Vite static frontend for Pragmatic Nutrition.
 ```text
 src/            Pages, components, data, styles and assets
 public/         Static website assets
-tests/          Frontend utility tests
 index.html      App entry HTML
 vite.config.js  Vite configuration
 ```
@@ -24,7 +23,6 @@ The development server runs at `http://127.0.0.1:5174`.
 ## Checks and build
 
 ```sh
-npm test
 npm run lint
 npm run build
 ```
