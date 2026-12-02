@@ -10774,19 +10774,6 @@ a.media-read-badge:hover {
 }
 
 /* Custom ADHD Parent-Friendly Hero Content */
-.condition-hero-content--adhd .condition-hero-title {
-  margin-bottom: 12px;
-}
-
-.condition-hero-content--adhd .adhd-hero-subheading {
-  font-family: var(--font-display, var(--font-serif));
-  font-size: clamp(1.12rem, 1.45vw, 1.32rem);
-  font-weight: 600;
-  line-height: 1.4;
-  color: #0E6258;
-  margin: 0 0 18px;
-}
-
 .condition-hero-content--adhd .adhd-hero-body {
   display: flex;
   flex-direction: column;

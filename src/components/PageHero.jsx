@@ -152,12 +152,15 @@ export default function PageHero({
           <div className={`condition-hero-content${config?.customHero ? ' condition-hero-content--adhd' : ''}`}>
             {config?.customHero ? (
               <>
-                <div className="condition-badge-wrap">
-                  <span className="condition-badge-dot" aria-hidden="true" />
-                  <span className="condition-badge-text">{config.customHero.badge}</span>
-                </div>
-                <h1 className="condition-hero-title">{config.customHero.heading}</h1>
-                <h2 className="adhd-hero-subheading">{config.customHero.subheading}</h2>
+                {config.customHero.badge && (
+                  <div className="condition-badge-wrap">
+                    <span className="condition-badge-dot" aria-hidden="true" />
+                    <span className="condition-badge-text">{config.customHero.badge}</span>
+                  </div>
+                )}
+                {config.customHero.heading && (
+                  <h1 className="condition-hero-title">{config.customHero.heading}</h1>
+                )}
                 <div className="adhd-hero-body">
                   {config.customHero.paragraphs.map((paragraph, idx) => (
                     <p key={idx}>{paragraph}</p>
