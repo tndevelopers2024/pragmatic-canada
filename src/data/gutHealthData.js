@@ -354,7 +354,7 @@ export const SUB_PAGES_DATA = {
       }
     ],
     protocolEyebrow: 'EVIDENCE-INFORMED NUTRITION',
-    protocolTitle: 'Food-First Nutrition Strategies',
+    protocolTitle: 'Food and Lifestyle Strategies for Digestive Comfort',
     protocolSubtitle:
       'Nutrition guidance considers your existing dietary patterns, food preferences, cultural background and individual tolerance. The objective is to support dietary adequacy and variety without unnecessary food restrictions.',
     protocolPoints: [
@@ -423,7 +423,7 @@ export const SUB_PAGES_DATA = {
         }
       ]
     },
-    ctaHeadline: 'Ready to Explore Nutrition Support?',
+    ctaHeadline: 'Looking for Nutrition Support for Digestive Discomfort?',
     ctaHeadlineHighlight: 'Book Your Discovery Call.',
     consultationItems: [
       { num: '01', title: 'Personalised Nutrition Review', desc: 'Review your goals, food preferences and daily routines.' },

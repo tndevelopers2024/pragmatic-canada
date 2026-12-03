@@ -161,6 +161,26 @@
   border-top: 1px solid var(--color-border-subtle);
 }
 
+@media (min-width: 981px) {
+  @supports (grid-template-rows: subgrid) {
+    .recipe-card,
+    .recipe-card-body {
+      display: grid;
+      grid-template-rows: subgrid;
+      align-items: start;
+    }
+
+    .recipe-card {
+      grid-row: span 5;
+      row-gap: 0;
+    }
+
+    .recipe-card-body {
+      grid-row: span 4;
+    }
+  }
+}
+
 .recipe-card-cta {
   display: inline-flex;
   align-items: center;
@@ -590,6 +610,17 @@
   border: 1px solid var(--color-border-subtle);
   border-radius: 20px;
   background: var(--color-surface);
+}
+
+@media (min-width: 981px) {
+  @supports (grid-template-rows: subgrid) {
+    .guide-dual-grid > .guide-panel {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: span 4;
+      align-items: start;
+    }
+  }
 }
 
 .guide-panel-warn {

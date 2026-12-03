@@ -292,7 +292,8 @@ export const PAGE_HEROES = {
     parent: { label: 'More Care', to: '/more-care' },
     breadcrumb: 'ADHD NUTRITION FOR CHILDREN',
     customHero: {
-      heading: 'Understanding Food, Appetite and Mealtime Routines in Children with ADHD',
+      heading: 'ADHD and Nutrition: What Parents Should Know',
+      subheading: 'Understanding Food, Appetite and Mealtime Routines in Children with ADHD',
       paragraphs: [
         'Children with ADHD may have different eating routines and food preferences. Some have inconsistent appetites, forget meals, prefer a limited range of foods or find mealtimes difficult to navigate alongside school and other daily demands.',
         'Nutrition is not a treatment for ADHD, and no single diet has been established as a way to manage or resolve the condition. However, parents can benefit from reliable information about everyday food choices, nutritional adequacy and practical family mealtime routines.',
@@ -312,8 +313,8 @@ export const PAGE_HEROES = {
       }
     },
     image: '/images/heroes/stock/adhd-nutrition.jpg',
-    imageAlt: 'Whole walnuts rich in omega-3 fatty acids for cognitive and brain nutrition',
-    imageCaption: 'Omega-3, Micronutrient & Gut-Brain Care'
+    imageAlt: 'Whole walnuts',
+    imageCaption: 'Food, Appetite and Mealtime Routines'
   },
 
   '/more-care/diabetes': {

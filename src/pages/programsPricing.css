@@ -2,6 +2,22 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+@media (min-width: 981px) {
+  @supports (grid-template-rows: subgrid) {
+    .pricing-plans-grid > .gut-program-card {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: span 4;
+      row-gap: 0;
+      align-items: start;
+    }
+
+    .pricing-plans-grid .program-action {
+      align-self: end;
+    }
+  }
+}
+
 .pricing-plans-grid .program-price-box {
   flex: 1;
   margin-top: 16px;

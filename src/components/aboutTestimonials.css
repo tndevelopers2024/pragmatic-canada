@@ -15,6 +15,36 @@
   box-sizing: border-box;
 }
 
+@media (min-width: 981px) {
+  @supports (grid-template-rows: subgrid) {
+    .about-testimonials-track > .about-testimonials-slide {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: span 3;
+      row-gap: 16px;
+      align-items: start;
+    }
+
+    .about-testimonials-slide .featured-card-footer {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      grid-template-rows: subgrid;
+      grid-row: span 2;
+      row-gap: 0;
+      align-items: start;
+    }
+
+    .about-testimonials-slide :is(.featured-author-seal, .featured-author-meta) {
+      grid-row: span 2;
+    }
+
+    .about-testimonials-slide .featured-author-meta {
+      display: grid;
+      grid-template-rows: subgrid;
+    }
+  }
+}
+
 @media (max-width: 900px) {
   .about-testimonials-track { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-testimonials-slide:nth-child(3) { display: none; }

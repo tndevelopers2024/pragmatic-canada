@@ -285,7 +285,7 @@ export default function GutHealthPage() {
               <span className="method-tag method-tag-alt">WHAT’S INCLUDED</span>
             </div>
             <h3 className="inclusions-card-title">Included in Every Digestive Wellness Programme</h3>
-            
+
             <div className="inclusions-pill-grid">
               <div className="inclusion-item">
                 <CheckCircle2 size={16} className="inclusion-check" />

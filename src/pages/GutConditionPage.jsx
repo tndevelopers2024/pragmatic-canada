@@ -156,15 +156,17 @@ export default function GutConditionPage({ conditionSlug }) {
             <div key={idx} className="cause-card">
               <div className="cause-card-num">0{idx + 1}</div>
               <h3 className="cause-title">{cause.title}</h3>
-              {Array.isArray(cause.desc) ? (
-                cause.desc.map((p, pIdx) => (
-                  <p key={pIdx} className="cause-desc" style={pIdx > 0 ? { marginTop: 10 } : undefined}>
-                    {p}
-                  </p>
-                ))
-              ) : (
-                <p className="cause-desc">{cause.desc}</p>
-              )}
+              <div>
+                {Array.isArray(cause.desc) ? (
+                  cause.desc.map((p, pIdx) => (
+                    <p key={pIdx} className="cause-desc" style={pIdx > 0 ? { marginTop: 10 } : undefined}>
+                      {p}
+                    </p>
+                  ))
+                ) : (
+                  <p className="cause-desc">{cause.desc}</p>
+                )}
+              </div>
             </div>
           ))}
         </div>
@@ -209,8 +211,10 @@ export default function GutConditionPage({ conditionSlug }) {
                 <span className="cond-phase-timeline">{ph.timeline}</span>
               </div>
               <h3 className="cond-phase-title">{ph.phase}</h3>
-              {ph.title && <h4 className="cond-phase-subtitle">{ph.title}</h4>}
-              <p className="cond-phase-desc">{ph.desc}</p>
+              <div>
+                {ph.title && <h4 className="cond-phase-subtitle">{ph.title}</h4>}
+                <p className="cond-phase-desc">{ph.desc}</p>
+              </div>
             </div>
           ))}
         </div>

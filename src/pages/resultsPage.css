@@ -257,15 +257,41 @@
   overflow-wrap: anywhere;
 }
 
-.rp-athlete-copy > p {
+.rp-athlete-achievements > p {
   font-size: 0.85rem;
   line-height: 1.65;
   margin-bottom: 8px;
   color: #374151;
 }
 
-.rp-athlete-copy > p:last-child {
+.rp-athlete-achievements > p:last-child {
   margin-bottom: 0;
+}
+
+@media (min-width: 981px) {
+  @supports (grid-template-rows: subgrid) {
+    .testimonials-grid > .testimonial-card,
+    .rp-athletes > .rp-athlete,
+    .rp-athlete-copy {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: span 4;
+      row-gap: 0;
+      align-items: start;
+    }
+
+    .rp-athlete-copy {
+      grid-row: span 3;
+    }
+
+    .rp-athlete-copy > .cn-tag {
+      justify-self: start;
+    }
+
+    .testimonial-footer {
+      align-items: flex-start;
+    }
+  }
 }
 
 .rp-athletes-disclaimer {

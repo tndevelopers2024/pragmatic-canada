@@ -54,7 +54,7 @@ export function SignatureContent() {
       <p className="signature-results-note">{lines[66]}</p>
     </Section>
     <Section width="wide" bg="base" title={lines[67]} className="signature-inclusions-section">
-      <div className="signature-card-grid signature-inclusions">{inclusions.map(([start, end]) => <article className="signature-card" key={start}><h3>{lines[start]}</h3><TextLines start={start + 1} end={end} /></article>)}</div>
+      <div className="signature-card-grid signature-inclusions">{inclusions.map(([start, end]) => <article className="signature-card" key={start}><h3>{lines[start]}</h3><div><TextLines start={start + 1} end={end} /></div></article>)}</div>
       <div className="signature-investment"><div><h3>{lines[97]}</h3><TextLines start={98} end={100} /></div><div className="signature-investment-action"><ApplyLink /><p>Send an enquiry to learn about the application process. Intake is selective and is not an automatic booking.</p></div></div>
     </Section>
     <Section width="wide" bg="white" title={lines[110]} className="signature-faq-section">

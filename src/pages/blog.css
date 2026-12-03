@@ -163,6 +163,26 @@
   text-underline-offset: 3px;
 }
 
+@media (min-width: 981px) {
+  @supports (grid-template-rows: subgrid) {
+    .blog-card,
+    .blog-card-body {
+      display: grid;
+      grid-template-rows: subgrid;
+      align-items: start;
+    }
+
+    .blog-card {
+      grid-row: span 5;
+      row-gap: 0;
+    }
+
+    .blog-card-body {
+      grid-row: span 4;
+    }
+  }
+}
+
 /* Empty Search State */
 .blog-empty-state {
   text-align: center;

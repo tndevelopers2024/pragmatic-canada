@@ -123,6 +123,17 @@
   }
 }
 
+@media (min-width: 981px) {
+  .about-us-page .about-expertise .who-for-card-content {
+    align-self: stretch;
+    justify-content: flex-start;
+  }
+
+  .about-us-page .about-expertise .who-for-card-content .subtopic-action {
+    margin-top: auto;
+  }
+}
+
 /* Mobile: Stack cards vertically, full width */
 @media (max-width: 768px) {
   .about-us-page .about-expertise .who-for-cards-grid {

@@ -61,6 +61,11 @@ function Testimonials({ items }) {
 }
 
 export default function MoreCarePage({ slug }) {
+  if (slug === 'adhd-nutrition' || slug === 'adhd') return <AdhdNutritionPage />
+  return <MoreCareContent slug={slug} />
+}
+
+function MoreCareContent({ slug }) {
   const page = content[slug]
   useSeo(page ? `${page.label} | Meenu Balaji` : 'More Care | Pragmatic Nutrition', page?.description || 'Personalised nutrition support for children, teens and weight management.')
   if (!page) return <div className="care-pages">
@@ -82,7 +87,6 @@ export default function MoreCarePage({ slug }) {
   </div>
 
   if (slug === 'child-teen-nutrition') return <ChildNutritionPage />
-  if (slug === 'adhd-nutrition' || slug === 'adhd') return <AdhdNutritionPage />
   if (slug === 'weight-loss') return <PcosPage variant="weight-loss" />
 
   const testimonials = page.testimonials || RESULTS.filter(item => item.t === (page.resultCategory || 'Diabetes'))

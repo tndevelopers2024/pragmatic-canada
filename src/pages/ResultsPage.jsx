@@ -97,9 +97,11 @@ export default function ResultsPage() {
               <div className="rp-athlete-copy">
                 <span className="cn-tag">{athlete.sport}</span>
                 <h3>{athlete.name}</h3>
-                {athlete.achievements.map((text) => (
-                  <p key={text}>{text}</p>
-                ))}
+                <div className="rp-athlete-achievements">
+                  {athlete.achievements.map((text) => (
+                    <p key={text}>{text}</p>
+                  ))}
+                </div>
               </div>
             </article>
           ))}

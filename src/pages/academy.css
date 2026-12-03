@@ -132,6 +132,28 @@
 .academy-faq summary::after { flex: none; color: #0E6258; content: '+'; font-size: 1.4rem; font-weight: 600; line-height: 1; transition: transform 0.2s; }
 .academy-faq[open] summary::after { content: '−'; }
 .academy-faq p { margin: 14px 0 0; font-family: var(--font-sans); font-size: 1.02rem; line-height: 1.75; color: #374151; }
+@media (min-width: 981px) {
+  @supports (grid-template-rows: subgrid) {
+    .academy-curriculum-grid > .academy-card,
+    .academy-editorial-grid > div:has(> h3 + p) {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: span 2;
+      row-gap: 0;
+      align-items: start;
+    }
+
+    .academy-curriculum-grid > .academy-card {
+      grid-row: span 5;
+      row-gap: 16px;
+    }
+
+    .academy-curriculum-grid > .academy-card > span:first-child {
+      justify-self: start;
+    }
+  }
+}
+
 @media (max-width: 900px) {
   .academy-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .academy-detail-overview { grid-template-columns: 1fr; }

@@ -161,6 +161,9 @@ export default function PageHero({
                 {config.customHero.heading && (
                   <h1 className="condition-hero-title">{config.customHero.heading}</h1>
                 )}
+                {config.customHero.subheading && (
+                  <p className="condition-hero-subtitle">{config.customHero.subheading}</p>
+                )}
                 <div className="adhd-hero-body">
                   {config.customHero.paragraphs.map((paragraph, idx) => (
                     <p key={idx}>{paragraph}</p>
