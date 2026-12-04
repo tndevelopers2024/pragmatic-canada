@@ -361,44 +361,24 @@ export const SUB_PAGES_DATA = {
       {
         step: '1',
         title: 'Indian Food and Low-FODMAP Education',
-        desc: 'Understand how fermentable carbohydrates in common foods can influence symptoms in some individuals. Explore suitable cooking methods, portion considerations and alternatives for commonly used ingredients such as onion, garlic and certain pulses.'
+        desc: 'Understand how fermentable carbohydrates in common foods can influence symptoms in some individuals. Explore suitable cooking methods, portion considerations and alternatives for commonly used ingredients such as onion, garlic and certain pulses.',
+        image: '/images/gut-health/ibs-step-1-low-fodmap.jpg',
+        imageAlt: 'Indian low-FODMAP meal on a banana leaf with rice, chapati, yellow dal, green bean sabzi and yogurt alongside oats, lentils, zucchini, carrots, coriander and fresh ginger'
       },
       {
         step: '2',
         title: 'Fibre, Hydration and Eating Patterns',
-        desc: 'Explore appropriate fibre sources, meal composition, fluid intake and eating patterns. Fibre choices and amounts should be individualised, particularly when constipation, diarrhoea or bloating are present.'
+        desc: 'Explore appropriate fibre sources, meal composition, fluid intake and eating patterns. Fibre choices and amounts should be individualised, particularly when constipation, diarrhoea or bloating are present.',
+        image: '/images/gut-health/ibs-step-2-fibre-hydration.jpeg',
+        imageAlt: 'Balanced Indian thali with brown rice, whole-wheat rotis, dal, leafy greens, carrot-bean stir-fry, paneer, cucumber-tomato salad, yogurt raita and a glass of water',
+        imagePosition: 'right center'
       },
       {
         step: '3',
         title: 'Gradual Food Reintroduction and Dietary Variety',
-        desc: 'Avoid unnecessary long-term elimination. Where appropriate, work with a registered dietitian or healthcare professional on structured dietary approaches and food reintroduction, helping maintain nutritional adequacy and dietary variety.'
-      }
-    ],
-    roadmapEyebrow: 'RECOVERY TIMELINE',
-    roadmapTitle: 'How Your Gut Restores Progressively',
-    roadmapSubtitle:
-      'Healing takes place in structured stages to avoid overwhelming an inflamed digestive tract.',
-    roadmapPhases: [
-      {
-        step: '01',
-        timeline: 'Stage 01',
-        phase: 'Understanding Your Dietary Patterns',
-        title: 'Establishing Comfortable Eating Patterns',
-        desc: 'Review food preferences, eating routines, fibre intake, hydration, lifestyle factors and reported digestive experiences. Identify areas where practical dietary adjustments may be useful.'
-      },
-      {
-        step: '02',
-        timeline: 'Stage 02',
-        phase: 'Individualised Nutrition Guidance',
-        title: 'Supporting Nutritional Adequacy and Digestive Well-being',
-        desc: 'We rebuild the gut lining, support natural stomach acid and pancreatic enzyme production.'
-      },
-      {
-        step: '03',
-        timeline: 'Stage 03',
-        phase: 'Building Dietary Variety and Confidence',
-        title: 'Expanding Food Variety and Dietary Diversity',
-        desc: 'Review progress, reassess food choices and work towards a sustainable, varied eating pattern without unnecessary restrictions.'
+        desc: 'Avoid unnecessary long-term elimination. Where appropriate, work with a registered dietitian or healthcare professional on structured dietary approaches and food reintroduction, helping maintain nutritional adequacy and dietary variety.',
+        image: '/images/gut-health/ibs-step-3-food-reintroduction.jpeg',
+        imageAlt: 'Flat lay of diverse foods including vegetables, legumes, rice, fruit, salmon, eggs, cheese and herbs surrounding a food journal notebook and pen'
       }
     ],
     nutritionJourney: {
@@ -492,17 +472,23 @@ export const SUB_PAGES_DATA = {
       {
         step: '1',
         title: 'Understanding Food Choices and Tolerance',
-        desc: 'Explore how meal composition, portion sizes, cooking methods and individual food preferences relate to your reported digestive experiences. Common dietary triggers can vary considerably between individuals.'
+        desc: 'Explore how meal composition, portion sizes, cooking methods and individual food preferences relate to your reported digestive experiences. Common dietary triggers can vary considerably between individuals.',
+        image: '/images/gut-health/understanding-food-choices-and-tolerance.png',
+        imageAlt: 'Person writing in a food journal beside fresh vegetables, cut fruit, yogurt, salad and a glass of water'
       },
       {
         step: '2',
         title: 'Balanced Meal Patterns',
-        desc: 'Consider meal timing, portion distribution, food variety and hydration. Practical adjustments can help establish more comfortable and consistent eating routines without unnecessarily restricting familiar foods.'
+        desc: 'Consider meal timing, portion distribution, food variety and hydration. Practical adjustments can help establish more comfortable and consistent eating routines without unnecessarily restricting familiar foods.',
+        image: '/images/gut-health/balanced-meal-patterns.jpg',
+        imageAlt: 'Portioned ceramic plate with grain pilaf, spiced chickpeas, grilled protein, fresh salad, yogurt, kiwi and apple beside bowls of nuts, berries, soup and spiced buttermilk'
       },
       {
         step: '3',
         title: 'Indian Food Adaptations',
-        desc: 'Retain familiar Indian meals while considering individual food preferences and tolerance. Explore suitable combinations of grains, vegetables, protein sources and cooking methods without automatically eliminating spices or traditional foods.'
+        desc: 'Retain familiar Indian meals while considering individual food preferences and tolerance. Explore suitable combinations of grains, vegetables, protein sources and cooking methods without automatically eliminating spices or traditional foods.',
+        image: '/images/gut-health/indian-food-adaptations.jpg',
+        imageAlt: 'Adapted Indian meal spread featuring red rice, whole-wheat roti, yellow dal, vegetable sabzi, fresh salad, raita, steamed idlis with sambar, khichdi, oat bowl, fresh fruit and spiced buttermilk'
       }
     ],
     roadmapEyebrow: 'YOUR NUTRITION JOURNEY',
@@ -655,17 +641,23 @@ export const SUB_PAGES_DATA = {
       {
         step: '1',
         title: 'Building Dietary Fibre Gradually',
-        desc: 'Explore fibre-containing foods such as oats, vegetables, fruits, whole grains, lentils, beans, nuts and seeds. Consider both soluble and insoluble fibre sources, adjusting food choices and portions according to individual tolerance.'
+        desc: 'Explore fibre-containing foods such as oats, vegetables, fruits, whole grains, lentils, beans, nuts and seeds. Consider both soluble and insoluble fibre sources, adjusting food choices and portions according to individual tolerance.',
+        image: '/images/gut-health/constipation-step-1-fibre.jpeg',
+        imageAlt: 'Wooden bowls of fibre-rich whole foods including red lentils, rolled oats, mixed beans, apple, pear, figs, broccoli, sweet potato, nuts and seeds'
       },
       {
         step: '2',
         title: 'Hydration and Balanced Food Choices',
-        desc: 'Review fluid intake alongside dietary fibre. Include a variety of water-rich foods, vegetables, fruits and balanced meals. Adequate fluid intake is particularly important when increasing fibre.'
+        desc: 'Review fluid intake alongside dietary fibre. Include a variety of water-rich foods, vegetables, fruits and balanced meals. Adequate fluid intake is particularly important when increasing fibre.',
+        image: '/images/gut-health/constipation-step-2-fibre.jpeg',
+        imageAlt: 'Balanced Indian meal plate with whole-wheat rotis, spinach lentil dal, fresh cucumber, radish and tomato salad, and water'
       },
       {
         step: '3',
         title: 'Consistent Eating and Bowel Habits',
-        desc: 'Establish practical daily routines, regular meals and opportunities for comfortable bowel movements. Physical activity and responding to the natural urge to pass stools can also support regular habits.'
+        desc: 'Establish practical daily routines, regular meals and opportunities for comfortable bowel movements. Physical activity and responding to the natural urge to pass stools can also support regular habits.',
+        image: '/images/gut-health/constipation-step-3-fibre.jpeg',
+        imageAlt: 'Morning bowl of ripe papaya cubes with prunes and chia seeds alongside a glass of water with lemon on a sunlit wooden table'
       }
     ],
     roadmapEyebrow: 'YOUR NUTRITION JOURNEY',
@@ -797,6 +789,8 @@ export const SUB_PAGES_DATA = {
     causesTitle: 'Understanding Food Choices and Digestive Comfort',
     causesSubtitle:
       'Food-related symptoms can have different explanations. A reaction after eating does not necessarily mean that a particular food is harmful or that you have an intolerance. Understanding the context, frequency and nature of symptoms is important.',
+    causesImage: '/images/gut-health/sibo-gluten-food-variety.jpg',
+    causesImageAlt: 'Naturally gluten-free food spread with millet flatbreads, quinoa, yellow lentils and chickpeas, sauteed greens with roasted sweet potato and carrots, sesame seeds, almonds, yogurt and fruit',
     rootCauses: [
       {
         title: 'Gluten and Coeliac Disease',
@@ -831,6 +825,8 @@ export const SUB_PAGES_DATA = {
     protocolTitle: 'Making Gluten-Free and Food Choices More Practical',
     protocolSubtitle:
       'Our approach focuses on everyday food knowledge rather than restrictive food lists or supplement-led programmes.',
+    protocolImage: '/images/gut-health/sibo-gluten-practical-prep.jpg',
+    protocolImageAlt: 'Glass pantry jars of basmati rice, millet, quinoa and lentils beside a clean wooden cutting board with stainless knife, measuring spoons, fresh vegetables, chickpeas, nuts, fruit and olive oil',
     protocolPoints: [
       {
         step: '1',

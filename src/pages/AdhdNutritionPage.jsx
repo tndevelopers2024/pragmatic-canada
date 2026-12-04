@@ -26,6 +26,22 @@ import './childNutrition.css'
 const adhd = source['adhd-nutrition']
 const a = adhd.sections
 const adhdHeroImage = '/images/more-care/adhd-nutrition.webp'
+const adhdEatingPatternsImage = '/images/heroes/adhd.webp'
+const adhdFamilyImage = '/images/more-care/adhd-family-food-education.jpg'
+const BRAIN_TOPIC_MEDIA = [
+  {
+    src: '/images/more-care/adhd-biological-pathways.jpg',
+    alt: 'Balanced whole-food spread with yogurt, berries and walnuts, Indian moong dal, paneer, brown rice, millet roti, sauteed spinach, boiled eggs, sprouted chickpeas and orange slices'
+  },
+  {
+    src: '/images/more-care/adhd-gut-brain-axis.jpg',
+    alt: 'Gut-brain supportive breakfast bowl of soaked oats and chia topped with kiwi, blueberries and pumpkin seeds alongside cucumber-lemon-mint water, flaxseeds and walnuts'
+  },
+  {
+    src: '/images/more-care/family-nutrition-generated.jpg',
+    alt: 'Mother and child preparing a colourful, balanced Indian meal together at a sunlit table'
+  }
+]
 
 const clean = (text) => text.replace(/[\p{Extended_Pictographic}\uFE0F\u200D]/gu, '').trim()
 
@@ -309,6 +325,14 @@ export default function AdhdNutritionPage() {
           <p className="cn-eyebrow">FOOD &amp; EVERYDAY ROUTINES</p>
           <h2>ADHD and Everyday Eating Patterns</h2>
         </div>
+        <div className="adhd-root-media-frame">
+          <img
+            src={adhdEatingPatternsImage}
+            alt="Mother and child smiling together at a sunlit wooden table while adding pumpkin seeds to a nourishing oat and fruit breakfast bowl"
+            className="adhd-root-img"
+            loading="lazy"
+          />
+        </div>
         <div className="cn-reading">
           <p className="placeholder-desc">
             ADHD can affect daily routines in different ways. Some children may become distracted during meals, forget to eat, struggle with transitions or have strong preferences around food textures, tastes and presentation.
@@ -461,11 +485,21 @@ export default function AdhdNutritionPage() {
                 </Link>
               </div>
             </div>
-            <div className="adhd-family-scope">
-              <Info size={18} strokeWidth={2} aria-hidden="true" />
-              <p>
-                This service does not provide ADHD assessment, diagnosis, treatment or condition-specific dietary management.
-              </p>
+            <div className="adhd-family-aside">
+              <div className="adhd-family-media-frame">
+                <img
+                  src={adhdFamilyImage}
+                  alt="Indian school tiffin box packed with mini vegetable uttapam, paratha triangles, cucumber and carrot sticks, cut fruit, roasted makhana and almonds beside yogurt, oat energy bites and a water bottle"
+                  className="adhd-family-img"
+                  loading="lazy"
+                />
+              </div>
+              <div className="adhd-family-scope">
+                <Info size={18} strokeWidth={2} aria-hidden="true" />
+                <p>
+                  This service does not provide ADHD assessment, diagnosis, treatment or condition-specific dietary management.
+                </p>
+              </div>
             </div>
           </div>
         </div>
@@ -477,6 +511,7 @@ export default function AdhdNutritionPage() {
           {groups.map((group, index) => {
             const isGut = index === 1
             const isChallenges = index === 2
+            const media = BRAIN_TOPIC_MEDIA[index]
 
             return (
               <article className="cn-topic" key={group.title}>
@@ -487,6 +522,16 @@ export default function AdhdNutritionPage() {
                     {index === 2 && 'EVERYDAY CHALLENGES'}
                   </span>
                   <h3>{group.title}</h3>
+                  {media && (
+                    <div className="adhd-topic-media-frame">
+                      <img
+                        src={media.src}
+                        alt={media.alt}
+                        className="adhd-topic-img"
+                        loading="lazy"
+                      />
+                    </div>
+                  )}
                 </div>
 
                 <div>

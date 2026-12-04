@@ -361,11 +361,55 @@
 .adhd-dedicated-page .cn-topic { grid-template-columns: minmax(220px, .8fr) minmax(0, 1.7fr); gap: clamp(24px, 4vw, 48px); }
 .adhd-dedicated-page .cn-topic > div { min-width: 0; }
 .adhd-dedicated-page .cn-topic h3, .adhd-dedicated-page .cn-topic p:first-child { margin-top: 0; }
+.adhd-dedicated-page .adhd-topic-media-frame {
+  margin-top: 16px;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #E8F0ED;
+  border: 1px solid rgba(14, 98, 88, 0.14);
+  box-shadow: 0 8px 20px rgba(14, 98, 88, 0.06);
+}
+.adhd-dedicated-page .adhd-topic-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
 .adhd-dedicated-page .cn-topic .cn-bullet-list { list-style: disc outside; padding-left: 1.25rem; margin: 12px 0 16px; gap: 8px; }
 .adhd-dedicated-page .cn-topic .cn-bullet-list li { padding-left: 4px; }
 .adhd-dedicated-page #root-cause .cn-section-heading,
 .adhd-dedicated-page #root-cause .cn-reading { max-width: 1100px; margin-left: auto; margin-right: auto; text-align: left; }
 .adhd-dedicated-page #root-cause .cn-section-heading { margin-bottom: 20px; }
+.adhd-dedicated-page .adhd-root-media-frame {
+  max-width: 1100px;
+  margin: 0 auto 24px;
+  aspect-ratio: 16 / 8;
+  max-height: 440px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #E8F0ED;
+  border: 1px solid rgba(14, 98, 88, 0.14);
+  box-shadow: 0 14px 34px -10px rgba(14, 98, 88, 0.14);
+}
+.adhd-dedicated-page .adhd-root-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+@media (max-width: 640px) {
+  .adhd-dedicated-page .adhd-root-media-frame {
+    aspect-ratio: 16 / 10;
+    border-radius: 16px;
+  }
+  .adhd-dedicated-page .adhd-root-img {
+    object-position: 65% center;
+  }
+}
 .adhd-dedicated-page #root-cause .cn-reading .placeholder-desc { max-width: 76ch; font-size: 1.02rem; line-height: 1.78; margin: 0 0 14px; }
 .adhd-dedicated-page #root-cause .adhd-root-lead { font-weight: 600; color: var(--color-primary-dark); font-size: 1.02rem; margin: 20px 0 24px; }
 
@@ -685,7 +729,7 @@
 }
 .adhd-dedicated-page .adhd-family-card {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr);
   gap: clamp(24px, 4vw, 48px);
   align-items: center;
   background: var(--color-surface, #FFFFFF);
@@ -693,6 +737,28 @@
   border-radius: 22px;
   padding: clamp(28px, 3.6vw, 44px);
   box-shadow: 0 10px 30px rgba(14, 98, 88, 0.06);
+}
+.adhd-dedicated-page .adhd-family-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.adhd-dedicated-page .adhd-family-media-frame {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #E8F0ED;
+  border: 1px solid rgba(14, 98, 88, 0.14);
+  box-shadow: 0 10px 24px rgba(14, 98, 88, 0.08);
+}
+.adhd-dedicated-page .adhd-family-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
 }
 .adhd-dedicated-page .adhd-family-content .cn-eyebrow {
   margin-bottom: 12px;
