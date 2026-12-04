@@ -20,7 +20,10 @@ import {
   Globe,
   Clock,
   Compass,
-  MessageCircle
+  MessageCircle,
+  ChefHat,
+  WheatOff,
+  Leaf
 } from 'lucide-react'
 import { useSeo } from '../components/Seo'
 import Section from '../components/Section'
@@ -49,6 +52,30 @@ const ICON_MAP = {
   Pill: Pill,
   ShieldCheck: ShieldCheck
 }
+
+const PRACTICAL_RESOURCES = [
+  {
+    title: 'Gut Health Recipes',
+    desc: 'Explore 8 dietitian-crafted gluten-free, plant-based, and refined-sugar-free Indian recipes built for everyday digestive comfort.',
+    to: '/gut-health-recipes',
+    cta: 'Browse all recipes',
+    Icon: ChefHat
+  },
+  {
+    title: 'Gluten-Free Diet Guide',
+    desc: 'Understand celiac disease, non-celiac gluten sensitivity, hidden gluten sources, and balanced Indian gluten-free meal planning.',
+    to: '/gluten-free-diet',
+    cta: 'Read gluten-free guide',
+    Icon: WheatOff
+  },
+  {
+    title: 'Liver Detox Foods',
+    desc: 'Learn how everyday cruciferous vegetables, garlic, citrus, and healthy fats support natural liver and gut clearance pathways.',
+    to: '/liver-detox-foods',
+    cta: 'Explore liver-supporting foods',
+    Icon: Leaf
+  }
+]
 
 export default function GutHealthPage() {
   useSeo(
@@ -516,21 +543,16 @@ export default function GutHealthPage() {
 
       <Section width="wide" bg="base" eyebrow="PRACTICAL RESOURCES" title="Gut Health Recipes & Dietary Guides">
         <div className="subtopics-grid">
-          <article className="subtopic-card">
-            <h3 className="subtopic-name">Gut Health Recipes</h3>
-            <p className="subtopic-blurb">Explore 8 dietitian-crafted gluten-free, plant-based, and refined-sugar-free Indian recipes built for everyday digestive comfort.</p>
-            <Link className="subtopic-action" to="/gut-health-recipes">Browse all recipes<ArrowRight size={14} aria-hidden="true" /></Link>
-          </article>
-          <article className="subtopic-card">
-            <h3 className="subtopic-name">Gluten-Free Diet Guide</h3>
-            <p className="subtopic-blurb">Understand celiac disease, non-celiac gluten sensitivity, hidden gluten sources, and balanced Indian gluten-free meal planning.</p>
-            <Link className="subtopic-action" to="/gluten-free-diet">Read gluten-free guide<ArrowRight size={14} aria-hidden="true" /></Link>
-          </article>
-          <article className="subtopic-card">
-            <h3 className="subtopic-name">Liver Detox Foods</h3>
-            <p className="subtopic-blurb">Learn how everyday cruciferous vegetables, garlic, citrus, and healthy fats support natural liver and gut clearance pathways.</p>
-            <Link className="subtopic-action" to="/liver-detox-foods">Explore liver-supporting foods<ArrowRight size={14} aria-hidden="true" /></Link>
-          </article>
+          {PRACTICAL_RESOURCES.map(({ title, desc, to, cta, Icon }) => (
+            <article key={to} className="subtopic-card">
+              <div className="pillar-icon-box" aria-hidden="true">
+                <Icon size={20} className="pillar-icon" />
+              </div>
+              <h3 className="subtopic-name">{title}</h3>
+              <p className="subtopic-blurb">{desc}</p>
+              <Link className="subtopic-action" to={to}>{cta}<ArrowRight size={14} aria-hidden="true" /></Link>
+            </article>
+          ))}
         </div>
       </Section>
 

@@ -19,6 +19,8 @@ import source from '../data/moreCareSourceContent.json'
 import './childNutrition.css'
 
 const adhd = source['adhd-nutrition']
+const adhdEatingPatternsImage = '/images/heroes/adhd.webp'
+const adhdFamilyImage = '/images/more-care/adhd-family-food-education.jpg'
 const EVERYDAY_EATING_TOPICS = [
   {
     number: '01',
@@ -219,6 +221,14 @@ export default function AdhdNutritionPage() {
           <p className="cn-eyebrow">FOOD &amp; EVERYDAY ROUTINES</p>
           <h2>ADHD and Everyday Eating Patterns</h2>
         </div>
+        <div className="adhd-root-media-frame">
+          <img
+            src={adhdEatingPatternsImage}
+            alt="Mother and child smiling together at a sunlit wooden table while adding pumpkin seeds to a nourishing oat and fruit breakfast bowl"
+            className="adhd-root-img"
+            loading="lazy"
+          />
+        </div>
         <div className="cn-reading">
           <p className="placeholder-desc">
             ADHD can affect daily routines in different ways. Some children may become distracted during meals, forget to eat, struggle with transitions or have strong preferences around food textures, tastes and presentation.
@@ -371,11 +381,21 @@ export default function AdhdNutritionPage() {
                 </Link>
               </div>
             </div>
-            <div className="adhd-family-scope">
-              <Info size={18} strokeWidth={2} aria-hidden="true" />
-              <p>
-                This service does not provide ADHD assessment, diagnosis, treatment or condition-specific dietary management.
-              </p>
+            <div className="adhd-family-aside">
+              <div className="adhd-family-media-frame">
+                <img
+                  src={adhdFamilyImage}
+                  alt="Indian school tiffin box packed with mini vegetable uttapam, paratha triangles, cucumber and carrot sticks, cut fruit, roasted makhana and almonds beside yogurt, oat energy bites and a water bottle"
+                  className="adhd-family-img"
+                  loading="lazy"
+                />
+              </div>
+              <div className="adhd-family-scope">
+                <Info size={18} strokeWidth={2} aria-hidden="true" />
+                <p>
+                  This service does not provide ADHD assessment, diagnosis, treatment or condition-specific dietary management.
+                </p>
+              </div>
             </div>
           </div>
         </div>

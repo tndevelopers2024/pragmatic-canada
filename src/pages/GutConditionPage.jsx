@@ -151,6 +151,17 @@ export default function GutConditionPage({ conditionSlug }) {
           </p>
         </div>
 
+        {condition.causesImage && (
+          <div className="condition-causes-media-card">
+            <img
+              src={condition.causesImage}
+              alt={condition.causesImageAlt || condition.causesTitle || 'Understanding Food Choices and Digestive Comfort'}
+              className="condition-causes-img"
+              loading="lazy"
+            />
+          </div>
+        )}
+
         <div className="condition-causes-grid">
           {condition.rootCauses.map((cause, idx) => (
             <div key={idx} className="cause-card">
@@ -182,50 +193,74 @@ export default function GutConditionPage({ conditionSlug }) {
           </p>
         </div>
 
+        {condition.protocolImage && (
+          <div className="condition-causes-media-card condition-protocol-media-card">
+            <img
+              src={condition.protocolImage}
+              alt={condition.protocolImageAlt || condition.protocolTitle || 'Food-First Nutrition Guidance'}
+              className="condition-causes-img"
+              loading="lazy"
+            />
+          </div>
+        )}
+
         <div className={`protocol-steps-grid${condition.protocolPoints.length === 4 ? ' protocol-steps-grid-4' : ''}`}>
           {condition.protocolPoints.map((pt, i) => (
-            <div key={i} className="protocol-step-card">
-              <div className="step-badge">{pt.badge || `Step ${pt.step}`}</div>
-              <h3 className="step-title">{pt.title}</h3>
-              <p className="step-desc">{pt.desc}</p>
-            </div>
+            <article key={i} className={`protocol-step-card${pt.image ? ' has-protocol-image' : ''}`}>
+              {pt.image && (
+                <div className="protocol-step-visual-frame">
+                  <img
+                    src={pt.image}
+                    alt={pt.imageAlt || pt.title}
+                    className="protocol-step-img"
+                    style={pt.imagePosition ? { objectPosition: pt.imagePosition } : undefined}
+                    loading="lazy"
+                  />
+                </div>
+              )}
+              <div className="protocol-step-content">
+                <div className="step-badge">{pt.badge || `Step ${pt.step}`}</div>
+                <h3 className="step-title">{pt.title}</h3>
+                <p className="step-desc">{pt.desc}</p>
+              </div>
+            </article>
           ))}
         </div>
       </Section>
 
       {/* 4. 3-PHASE RECOVERY ROADMAP */}
-      <Section width="wide" bg="base" className="condition-roadmap-section">
-        <div className="gut-section-header">
-          <span className="gut-sec-eyebrow">{condition.roadmapEyebrow || 'YOUR NUTRITION JOURNEY'}</span>
-          <h2 className="gut-sec-title">{condition.roadmapTitle || 'A Progressive Approach to Digestive Wellness'}</h2>
-          <p className="gut-sec-subtitle">
-            {condition.roadmapSubtitle || 'Nutrition needs and symptom patterns vary. These stages describe possible areas of nutritional support, not a guaranteed treatment or recovery timeline.'}
-          </p>
-        </div>
+      {!nutritionJourney ? (
+        <Section width="wide" bg="base" className="condition-roadmap-section">
+          <div className="gut-section-header">
+            <span className="gut-sec-eyebrow">{condition.roadmapEyebrow || 'YOUR NUTRITION JOURNEY'}</span>
+            <h2 className="gut-sec-title">{condition.roadmapTitle || 'A Progressive Approach to Digestive Wellness'}</h2>
+            <p className="gut-sec-subtitle">
+              {condition.roadmapSubtitle || 'Nutrition needs and symptom patterns vary. These stages describe possible areas of nutritional support, not a guaranteed treatment or recovery timeline.'}
+            </p>
+          </div>
 
-        <div className="condition-phases-grid">
-          {(condition.roadmapPhases || THREE_PHASE_ROADMAP).map((ph) => (
-            <div key={ph.step} className="condition-phase-card">
-              <div className="cond-phase-header">
-                <span className="cond-step-num">{ph.step}</span>
-                <span className="cond-phase-timeline">{ph.timeline}</span>
+          <div className="condition-phases-grid">
+            {(condition.roadmapPhases || THREE_PHASE_ROADMAP).map((ph) => (
+              <div key={ph.step} className="condition-phase-card">
+                <div className="cond-phase-header">
+                  <span className="cond-step-num">{ph.step}</span>
+                  <span className="cond-phase-timeline">{ph.timeline}</span>
+                </div>
+                <h3 className="cond-phase-title">{ph.phase}</h3>
+                <div>
+                  {ph.title && <h4 className="cond-phase-subtitle">{ph.title}</h4>}
+                  <p className="cond-phase-desc">{ph.desc}</p>
+                </div>
               </div>
-              <h3 className="cond-phase-title">{ph.phase}</h3>
-              <div>
-                {ph.title && <h4 className="cond-phase-subtitle">{ph.title}</h4>}
-                <p className="cond-phase-desc">{ph.desc}</p>
-              </div>
-            </div>
-          ))}
-        </div>
+            ))}
+          </div>
 
-        {condition.roadmapFootnote && (
-          <p className="condition-roadmap-footnote">{condition.roadmapFootnote}</p>
-        )}
-      </Section>
-
-      {nutritionJourney && (
-        <Section id="nutrition-journey" width="wide" bg="alt" className="condition-roadmap-section">
+          {condition.roadmapFootnote && (
+            <p className="condition-roadmap-footnote">{condition.roadmapFootnote}</p>
+          )}
+        </Section>
+      ) : (
+        <Section id="nutrition-journey" width="wide" bg="base" className="condition-roadmap-section">
           <div className="gut-section-header">
             <span className="gut-sec-eyebrow">{nutritionJourney.eyebrow}</span>
             <h2 className="gut-sec-title">{nutritionJourney.title}</h2>
@@ -324,6 +359,17 @@ export default function GutConditionPage({ conditionSlug }) {
             </p>
           )}
         </div>
+
+        {condition.crosslinksImage && (
+          <div className="condition-causes-media-card condition-crosslinks-media-card">
+            <img
+              src={condition.crosslinksImage}
+              alt={condition.crosslinksImageAlt || condition.crosslinksTitle || 'Explore Other Areas of Gut Health'}
+              className="condition-causes-img"
+              loading="lazy"
+            />
+          </div>
+        )}
 
         <div className="crosslinks-grid">
           {condition.crosslinksItems ? (
