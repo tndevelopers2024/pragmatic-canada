@@ -216,12 +216,12 @@ function YouthContent({ page }) {
               <Utensils size={24} key="school" />
             ]}
           />
-          <p style={{ marginTop: '24px' }}>
-            <Link className="subtopic-action" to="/sports-nutrition#pricing">
-              {page.programmes.ctaLabel || 'View Sports Nutrition Programmes & Pricing'}
-              <ArrowRight size={14} aria-hidden="true" />
+          <div className="sports-programmes-cta">
+            <Link className="btn btn-primary sports-programmes-cta-btn" to="/sports-nutrition#pricing">
+              <span>{page.programmes.ctaLabel || 'View Sports Nutrition Programmes & Pricing'}</span>
+              <ArrowRight size={16} aria-hidden="true" />
             </Link>
-          </p>
+          </div>
         </ContentSection>
       )}
     </>

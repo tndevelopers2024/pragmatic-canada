@@ -14,11 +14,30 @@
 }
 
 .sports-content-pages .sports-content-flow > .sports-editorial-section:last-child {
-  padding-bottom: 0;
+  padding-bottom: clamp(48px, 6vw, 72px);
 }
 
 .sports-content-pages > .faq-section {
-  padding-top: 0;
+  padding-top: clamp(40px, 5vw, 64px);
+}
+
+.sports-programmes-cta {
+  display: flex;
+  justify-content: center;
+  margin-top: clamp(28px, 3.5vw, 40px);
+}
+
+.sports-content-pages a.sports-programmes-cta-btn {
+  box-sizing: border-box;
+  max-width: 100%;
+  height: auto;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.35;
+}
+
+.sports-content-pages a.sports-programmes-cta-btn svg {
+  flex-shrink: 0;
 }
 
 .sports-content-pages .gut-section-header .placeholder-icon {
@@ -228,6 +247,24 @@
   .sports-content-pages .sports-content-portrait {
     max-width: 320px;
     position: static;
+  }
+
+  .sports-programmes-cta {
+    margin-top: 24px;
+  }
+
+  .sports-content-pages a.sports-programmes-cta-btn {
+    width: 100%;
+    padding: 13px 18px;
+  }
+
+  .sports-content-pages .btn,
+  .sports-content-pages a.btn {
+    box-sizing: border-box;
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.35;
   }
 }
 

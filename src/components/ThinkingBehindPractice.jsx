@@ -74,14 +74,14 @@ export default function ThinkingBehindPractice() {
     <section
       className="thinking-practice-section"
       id="thinking-behind-practice"
-      aria-label="Thinking Behind the Practice"
+      aria-label="The Thinking Behind My Practice"
     >
       <div className="thinking-practice-container">
         
         {/* Centered Editorial Header */}
         <div className="thinking-practice-header">
           <span className="thinking-practice-eyebrow">CLINICAL PHILOSOPHY</span>
-          <h2 className="thinking-practice-title">Thinking Behind the Practice</h2>
+          <h2 className="thinking-practice-title">The Thinking Behind My Practice</h2>
           <p className="thinking-practice-lead">Nutrition should work in real life.</p>
         </div>
 
