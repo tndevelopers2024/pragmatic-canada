@@ -7,6 +7,7 @@ import NoiseOverlay from './components/NoiseOverlay'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import StickyCta from './components/StickyCta'
+import CookieBanner from './components/CookieBanner'
 import ResultsPage from './pages/ResultsPage'
 import TermsPage from './pages/TermsPage'
 import termsOfUse from './data/termsOfUseContent'
@@ -138,6 +139,7 @@ function PublicSite() {
         </main>
         <Footer />
         <StickyCta />
+        <CookieBanner />
       </BookProvider>
   )
 }
